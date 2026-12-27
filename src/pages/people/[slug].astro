@@ -54,15 +54,17 @@ const flowerLabel = flowerLabelMap[person.flower] || era.flowerLabel;
             <p>{cover.caption}</p>
             {cover.photographer && <p style="margin-top:8px;">摄影师：{cover.photographer}</p>}
             <p style="margin-top:8px;">权利归属：{cover.holder}</p>
-            <p style="margin-top:8px;">许可协议：<a href={cover.license.url || cover.sourcePage} target="_blank" rel="license noopener noreferrer">{cover.license.label} ↗</a></p>
+            <p style="margin-top:8px;">许可状态：{cover.license.url ? <a href={cover.license.url} target="_blank" rel="license noopener noreferrer">{cover.license.label} ↗</a> : <span>{cover.license.label}</span>}</p>
             <p style="margin-top:8px;">
               <a href={cover.sourcePage} target="_blank" rel="noopener noreferrer">前往来源页查看 ↗</a>
               {cover.referenceUrl && <> · <a href={cover.referenceUrl} target="_blank" rel="noopener noreferrer">剧照检索参考 ↗</a></>}
             </p>
             <p style="margin-top:8px;" class="small">
-              {isHostable(cover)
-                ? '原片经裁切转码为响应式 WebP 后托管于 Cloudflare R2，已按开放许可要求标注摄影师与许可协议。'
-                : '未获开放许可或授权的原片一律不上传 R2、不热链展示；当前用原创花谱版画作为象征卡片。'}
+              {cover.license.status === 'archival'
+                ? '本图采集自公开网络渠道并托管于 Cloudflare R2，仅作时代文化档案记录与美学评论之用，版权归原作者或机构所有（非开放许可）；如需补充署名或申请撤下，欢迎提交 Issue。'
+                : isHostable(cover)
+                  ? '原片经裁切转码为响应式 WebP 后托管于 Cloudflare R2，已按开放许可要求标注摄影师与许可协议。'
+                  : '未获开放许可或授权的原片一律不上传 R2、不热链展示；当前用原创花谱版画作为象征卡片。'}
             </p>
           </div>
         )}

@@ -142,9 +142,14 @@ EDGE_PATH="C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" pnpm sm
 
 ## 八、Cloudflare R2 影像托管
 
-代码仓库**不保存、不热链任何未授权真人照片**。R2 桶 `setsuna-media` 已开通公网读取（默认源 `https://pub-0ea77a8fecb04f13860aadfa8cd953dc.r2.dev`，可在仓库 Variables 设 `PUBLIC_MEDIA_BASE_URL` 覆盖为自定义域名）。
+原始图片与展示用 WebP **不进入 Git 代码仓库**，统一托管在 Cloudflare R2 桶 `setsuna-media`（已开通公网读取，默认源 `https://pub-0ea77a8fecb04f13860aadfa8cd953dc.r2.dev`，可在仓库 Variables 设 `PUBLIC_MEDIA_BASE_URL` 覆盖为自定义域名），不在前端热链第三方图床。
 
-当前已首批入藏 3 张 Wikimedia Commons 开放许可巅峰肖像（`cleared`）：北川景子（2015，CC BY 2.0）、石原里美（2016，CC BY 2.0）、白石麻衣（2014，CC BY-SA 4.0），详情页展示 R2 响应式 WebP 原片及摄影师/许可署名；其余 23 位人物暂以原创 SVG 花谱象征卡展示（保留 `reference-only` 出处链接）。后续取得授权或确认开放许可的原图通过一键脚本处理并上传到 R2（`--license-url` 建议一并传入）：
+目前已为 **全部 26 位入藏人物**上线巅峰期真人肖像/剧照（每人 3 档 480 / 960 / 1440 宽 WebP）：
+
+- **3 张开放许可肖像（`cleared`）**：北川景子（2015，CC BY 2.0）、石原里美（2016，CC BY 2.0）、白石麻衣（2014，CC BY-SA 4.0），标注摄影师与许可协议链接；
+- **23 张公开网络档案引用（`archival`，非开放许可）**：覆盖其余 23 位人物，逐张人工目检严格排除晚年/近况照、多人错位与水印遮挡，裁切为 3:4 构图托管至 R2，详情页明确标注「档案引用 · 版权归属原权利人」及来源页链接；仅在来源标题/封面明确给出年份且落在本人 `peakYears` 内时填写 `year`，否则省略年份字段。
+
+后续取得授权或确认开放许可的原图通过一键脚本处理并上传到 R2（`--license-url` 建议一并传入）：
 
 ```bash
 pnpm ingest:media -- \
@@ -159,8 +164,8 @@ pnpm ingest:media -- \
 
 脚本会自动：
 
-- **版权闸门拦截**：非 `cleared` / `permission` 状态直接拒绝入库；
-- **巅峰年份拦截**：`--year` 不在人物 `peakYears` 内直接拒绝；
+- **许可状态闸门拦截**：非 `cleared` / `permission` / `archival` 状态直接拒绝入库；
+- **巅峰年份拦截**：`--year` 不在人物 `peakYears` 内直接拒绝（`archival` 可省略 `--year`）；
 - 用 Sharp 裁切生成 **480 / 960 / 1440** 三档 3:4 WebP；
 - 上传到 R2 桶 `setsuna-media`（对象键 `people/<slug>/<id>-{w}.webp`）并回写人物 JSON；
 - 本地同时生成 `public/media-preview/` 预览图，方便未上线 R2 前预览效果（可用 `--skip-upload` 跳过上传）。
@@ -169,13 +174,14 @@ pnpm ingest:media -- \
 
 ## 九、版权原则与许可
 
-本站为非商业文化档案项目，严格执行三级媒体状态：
+本站为非商业文化档案项目，媒体许可状态分为以下五类并严格执行：
 
 | 状态 | 含义 | 是否展示照片 |
 | --- | --- | --- |
 | `cleared` | 公共领域 / CC0 / CC BY / CC BY-SA 等明确开放许可 | ✅ 上传 R2 展示，并标注署名与许可 |
 | `permission` | 已取得权利人书面授权 | ✅ 上传 R2 展示，并注明授权范围 |
-| `reference-only` / `pending` | 仅记录出处 / 待确认版权 | ❌ 不热链、不存 R2，展示原创花谱卡 + 出处链接 |
+| `archival` | 公开网络渠道采集的时代档案引用（非开放许可） | ✅ 上传 R2 展示，显著标注「版权归属原权利人」与来源页，支持快速下架 |
+| `reference-only` / `pending` | 仅记录出处 / 待确认版权 | ❌ 不存 R2，展示原创花谱卡 + 出处链接 |
 
 - **肖像与图片版权**：所有摄影作品的版权归原摄影师、片厂、事务所或收藏机构所有，**不随本仓库许可转移**。若权利人或本人希望撤下，提交 [Takedown Issue](https://github.com/GeeekerK/setsuna/issues/new/choose) 后承诺 **24–48 小时内下架并清除 R2 对象**。
 - **代码许可**：[MIT](LICENSE)
@@ -185,5 +191,6 @@ pnpm ingest:media -- \
 
 - [ ] 逐位把 `curated-draft` 升级为 `verified`（交叉核对日文维基、官方资料与获奖记录）
 - [x] 接入首批 Wikimedia Commons 开放许可肖像（北川景子 / 石原里美 / 白石麻衣）并跑通 R2 端到端上传与 GitHub Pages 展示
+- [x] 补齐其余 23 位人物巅峰期高清肖像（`archival` 档案引用状态）并修复首页 hero 拼贴 `media` 传参，26 人全员真人图上线
 - [ ] 增加「年代胶片质感画廊」（Lightbox 浏览 + 镜头语言注释）与人物关系图谱
 - [ ] 增加英文 / 日文双语界面开关

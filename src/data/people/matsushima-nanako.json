@@ -74,6 +74,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "松岛菜菜子 · 巅峰期肖像",
+      "r2Key": "people/matsushima-nanako/peak-portrait-{w}.webp",
+      "sourcePage": "https://baike.so.com/doc/175289-185196.html",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1999 年巅峰期电视剧肖像索引",

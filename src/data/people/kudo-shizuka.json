@@ -69,6 +69,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "工藤静香 · 巅峰期肖像",
+      "r2Key": "people/kudo-shizuka/peak-portrait-{w}.webp",
+      "sourcePage": "https://k.sina.cn/article_5842992659_p15c44fe130270056rd.html",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1990 年前后舞台造型索引",

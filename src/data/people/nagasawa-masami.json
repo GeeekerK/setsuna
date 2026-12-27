@@ -76,6 +76,20 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "长泽雅美 · 2005 年杂志封面肖像",
+      "year": 2005,
+      "r2Key": "people/nagasawa-masami/peak-portrait-{w}.webp",
+      "sourcePage": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0408/users/6a513f5857bb570fac3098de90dac1576d91bcf7/i-img848x1200-1692520774dojdzr521102.jpg",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "2004–2007 年巅峰期肖像索引",

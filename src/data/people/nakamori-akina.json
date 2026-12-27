@@ -76,6 +76,20 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "中森明菜 · 1987 年巅峰期肖像",
+      "year": 1987,
+      "r2Key": "people/nakamori-akina/peak-portrait-{w}.webp",
+      "sourcePage": "https://k.sina.cn/article_1602947245_p5f8b08ad027017edv.html?from=ent&subch=oent",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1987 年《CROSS MY PALM》时期造型索引",

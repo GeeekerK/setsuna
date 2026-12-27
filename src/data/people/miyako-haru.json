@@ -68,6 +68,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "都春美 · 巅峰期和服肖像",
+      "r2Key": "people/miyako-haru/peak-portrait-{w}.webp",
+      "sourcePage": "http://www.nk.rim.or.jp/~yosida02/lp5.htm",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1970 年代红白歌合战舞台肖像索引",

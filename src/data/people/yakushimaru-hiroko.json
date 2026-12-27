@@ -70,6 +70,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "药师丸博子《侦探物语》时期肖像",
+      "r2Key": "people/yakushimaru-hiroko/peak-portrait-{w}.webp",
+      "sourcePage": "https://shunkun2019.hatenablog.com/entry/2020/10/23/235315",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1983 年前后银幕肖像索引",

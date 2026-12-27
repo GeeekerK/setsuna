@@ -75,6 +75,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "京町子 · 巅峰期黑白肖像",
+      "r2Key": "people/kyo-machiko/peak-portrait-{w}.webp",
+      "sourcePage": "https://ameblo.jp/bijonotatazumai/entry-12461449842.html",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1953 年《雨月物语》时期肖像索引",

@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { eraSchema, personSchema, ERA_IDS, CATEGORY_IDS, PEAK_YEAR_MIN, PEAK_YEAR_MAX } from '../src/lib/schema.mjs';
+import { eraSchema, personSchema, ERA_IDS, CATEGORY_IDS, PEAK_YEAR_MIN, PEAK_YEAR_MAX, HOSTABLE_STATUSES } from '../src/lib/schema.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, '..');
@@ -82,7 +82,7 @@ for (const file of files) {
   catCounts[p.category] = (catCounts[p.category] || 0) + 1;
 
   for (const m of p.media) {
-    if (m.license.status === 'cleared' || m.license.status === 'permission') hostableCount++;
+    if (HOSTABLE_STATUSES.includes(m.license.status)) hostableCount++;
     else refOnlyCount++;
   }
 }
@@ -92,7 +92,7 @@ console.log(`- 年代篇章：${eraIds.size} 个（全部限定日本）`);
 console.log(`- 人物条目：${files.length} 位（巅峰窗口位于 ${PEAK_YEAR_MIN}–${PEAK_YEAR_MAX}：战后 1949 之后至令和 2019 改元之前）`);
 console.log(`- 各篇章人数：${ERA_IDS.map((id) => `${eraMap.get(id)?.nameZh ?? id}=${eraCounts[id]}`).join(' · ')}`);
 console.log(`- 类别分布：银幕与电视女优 ${catCounts.actress} · 歌手与偶像 ${catCounts.idol}`);
-console.log(`- 公开可托管图片：${hostableCount} 张；仅记录出处（不转载）：${refOnlyCount} 张`);
+console.log(`- 已托管展示图片：${hostableCount} 张；仅记录出处（不转载）：${refOnlyCount} 张`);
 
 if (errors.length > 0) {
   console.error(`\n✖ 校验未通过，共 ${errors.length} 处问题：`);

@@ -76,6 +76,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "松田圣子 · 巅峰期棚拍肖像",
+      "r2Key": "people/matsuda-seiko/peak-portrait-{w}.webp",
+      "sourcePage": "https://ent.sina.cn/star/jp_kr/2019-12-23/detail-iihnzhfz7716616.d.html",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1987 年泡沫鼎盛时期舞台肖像索引",

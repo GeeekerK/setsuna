@@ -77,6 +77,20 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "新垣结衣 · 2007 年巅峰期写真肖像",
+      "year": 2007,
+      "r2Key": "people/aragaki-yui/peak-portrait-{w}.webp",
+      "sourcePage": "https://k.sina.cn/article_5886264332_p15ed9440c02700sd0g.html",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "2012–2016 年电视剧时期肖像索引",

@@ -69,6 +69,20 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "still",
+      "caption": "梶芽衣子《修罗雪姬》巅峰期剧照（1973）",
+      "year": 1973,
+      "r2Key": "people/kaji-meiko/peak-portrait-{w}.webp",
+      "sourcePage": "https://mdb.yuncongz.com/poster/detail/7301127521838473216.html",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1973 年《修罗雪姬》时期剧照索引",

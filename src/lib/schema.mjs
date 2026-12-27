@@ -62,8 +62,8 @@ const TAG_SET = new Set(AESTHETIC_TAGS.map((t) => t.id));
 const tagId = () =>
   z.string().refine((id) => TAG_SET.has(id), '必须是受控标签 ID（见 schema.mjs 中 AESTHETIC_TAGS）');
 
-export const LICENSE_STATUSES = /** @type {const} */ (['cleared', 'permission', 'reference-only', 'pending']);
-export const HOSTABLE_STATUSES = ['cleared', 'permission'];
+export const LICENSE_STATUSES = /** @type {const} */ (['cleared', 'permission', 'archival', 'reference-only', 'pending']);
+export const HOSTABLE_STATUSES = ['cleared', 'permission', 'archival'];
 
 const yearInEpoch = z.number().int().min(PEAK_YEAR_MIN).max(PEAK_YEAR_MAX);
 
@@ -85,7 +85,7 @@ export const mediaItemSchema = z
       spdx: z.string().min(1),
       label: z.string().min(1),
       url: urlString().optional(),
-      status: z.enum(['cleared', 'permission', 'reference-only', 'pending']),
+      status: z.enum(['cleared', 'permission', 'archival', 'reference-only', 'pending']),
     }),
   })
   .superRefine((item, ctx) => {
@@ -94,7 +94,7 @@ export const mediaItemSchema = z
       ctx.addIssue({
         code: 'custom',
         path: ['r2Key'],
-        message: '授权状态为 cleared / permission 的媒体必须提供 r2Key',
+        message: '可托管状态为 cleared / permission / archival 的媒体必须提供 r2Key',
       });
     }
     if (!hostable && item.r2Key) {

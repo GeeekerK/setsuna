@@ -15,7 +15,7 @@ export interface MediaItemData {
     spdx: string;
     label: string;
     url?: string;
-    status: 'cleared' | 'permission' | 'reference-only' | 'pending';
+    status: 'cleared' | 'permission' | 'archival' | 'reference-only' | 'pending';
   };
 }
 
@@ -39,6 +39,7 @@ export function resolveSrcSet(media: MediaItemData): string | undefined {
 export const LICENSE_STATUS_TEXT: Record<MediaItemData['license']['status'], string> = {
   cleared: '开放许可 · 已核验',
   permission: '已获授权 · 可托管',
+  archival: '档案引用 · 版权归属原权利人',
   'reference-only': '仅记录出处 · 不转载原图',
   pending: '许可待核验 · 暂不展示',
 };

@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import FlowerArt from '../components/FlowerArt.astro';
 import PersonCard from '../components/PersonCard.astro';
 import BotanicalPortrait from '../components/BotanicalPortrait.astro';
-import { eras, people, getPeopleByEra, getEra, TAG_MAP } from '../lib/archive';
+import { eras, people, getPeopleByEra, getEra, findCoverMedia, TAG_MAP } from '../lib/archive';
 import { withBase } from '../lib/url';
 
 const heroSlugs = ['hara-setsuko', 'nakamori-akina', 'matsuda-seiko', 'aragaki-yui'];
@@ -50,12 +50,12 @@ const curated = curatedSlugs.map((s) => people.find((p) => p.slug === s)!).filte
         </div>
       </div>
 
-      <div class="collage-stage" aria-label="时代美人花谱拼贴预览">
+      <div class="collage-stage" aria-label="时代美人巅峰肖像拼贴预览">
         <div class="collage-grid">
           {heroPeople.map((p) => (
             <a class="polaroid" data-tilt href={withBase(`/people/${p.slug}/`)}>
               <span class="washi-tape" aria-hidden="true"></span>
-              <BotanicalPortrait person={p} era={getEra(p.eraId)} eager note={false} />
+              <BotanicalPortrait person={p} era={getEra(p.eraId)} media={findCoverMedia(p)} eager note={false} />
               <div class="polaroid-meta">
                 <strong>{p.nameZh}</strong>
                 <span>{p.peakYears[0]}–{p.peakYears[1]}</span>

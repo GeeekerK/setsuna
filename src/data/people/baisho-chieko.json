@@ -69,6 +69,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "倍赏千惠子 · 巅峰期和服肖像",
+      "r2Key": "people/baisho-chieko/peak-portrait-{w}.webp",
+      "sourcePage": "https://www.sohu.com/na/523163861_120022",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1970 年前后银幕肖像索引",

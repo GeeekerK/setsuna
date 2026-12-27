@@ -74,6 +74,20 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "高峰秀子 · 1953 年巅峰期剧照",
+      "year": 1953,
+      "r2Key": "people/takamine-hideko/peak-portrait-{w}.webp",
+      "sourcePage": "https://eiga-pop.com/movie/40462/images",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1954 年《二十四只眼睛》时期索引",

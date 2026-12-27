@@ -75,6 +75,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "原节子 · 巅峰期黑白肖像",
+      "r2Key": "people/hara-setsuko/peak-portrait-{w}.webp",
+      "sourcePage": "https://middle-edge-neo.jp/articles/1203/",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1953 年《东京物语》时期肖像索引（待开放授权原片入藏）",

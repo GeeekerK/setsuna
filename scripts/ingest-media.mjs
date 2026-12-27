@@ -62,18 +62,23 @@ const status = String(args.status || 'pending');
 if (!HOSTABLE_STATUSES.includes(status)) {
   console.error(
     `✖ 版权闸门拦截：status=${status}。\n` +
-      `  只有已取得明确开放许可（cleared：如 CC0 / Public Domain / CC BY / CC BY-SA）或权利人授权（permission）的图片，\n` +
-      `  才允许处理并上传 Cloudflare R2。否则请在 JSON 的 media 数组中仅添加 reference-only 的 sourcePage 链接。`,
+      `  仅 cleared（开放许可）、permission（权利人授权）或 archival（公开网络档案引用，须注明出处与版权归属原权利人）允许上传 R2。\n` +
+      `  其余状态请在 JSON 的 media 数组中仅添加 reference-only 的 sourcePage 链接。`,
   );
   process.exit(1);
 }
 
 const person = JSON.parse(readFileSync(personFile, 'utf8'));
-const year = Number.parseInt(String(args.year ?? ''), 10);
-if (!Number.isInteger(year) || year < person.peakYears[0] || year > person.peakYears[1]) {
-  console.error(
-    `✖ 影像年份校验失败：图片年份 ${args.year} 必须落在 ${person.nameZh} 的巅峰窗口 ${person.peakYears[0]}–${person.peakYears[1]} 内。`,
-  );
+const year = args.year !== undefined ? Number.parseInt(String(args.year), 10) : undefined;
+if (year !== undefined) {
+  if (!Number.isInteger(year) || year < person.peakYears[0] || year > person.peakYears[1]) {
+    console.error(
+      `✖ 影像年份校验失败：图片年份 ${args.year} 必须落在 ${person.nameZh} 的巅峰窗口 ${person.peakYears[0]}–${person.peakYears[1]} 内。`,
+    );
+    process.exit(1);
+  }
+} else if (status !== 'archival') {
+  console.error(`✖ 非 archival 状态必须提供 --year（位于 ${person.peakYears[0]}–${person.peakYears[1]} 内）。`);
   process.exit(1);
 }
 
@@ -136,8 +141,8 @@ if (!args['skip-upload']) {
 const item = {
   id: `${person.slug}-${safeId}`.slice(0, 90).replace(/-+$/, ''),
   kind: args.kind || 'portrait',
-  caption: String(args.caption || `${year} 年授权肖像`),
-  year,
+  caption: String(args.caption || (year ? `${year} 年肖像` : `${person.nameZh} 巅峰期肖像`)),
+  ...(year !== undefined ? { year } : {}),
   r2Key: r2KeyTemplate,
   sourcePage: String(args.source || ''),
   ...(args.photographer ? { photographer: String(args.photographer) } : {}),

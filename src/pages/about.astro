@@ -67,15 +67,16 @@ import { withBase } from '../lib/url';
       <section class="prose-section" id="copyright">
         <h2>四、Cloudflare R2 托管与版权边界</h2>
         <p>
-          代码与策展文字托管在 GitHub <a href={SITE_META.repoUrl} target="_blank" rel="noopener noreferrer" style="color:var(--clay); text-decoration:underline;">GeeekerK/setsuna</a>；合法取得的图片二进制文件存放于 Cloudflare R2，通过自定义域名分发。当前上线阶段<strong>所有人物肖像均只记录外部出处（reference-only）</strong>，前台展示原创植物花谱版画象征卡，绝不冒充真实照片、不盗用图库水印图。
+          代码与策展文字托管在 GitHub <a href={SITE_META.repoUrl} target="_blank" rel="noopener noreferrer" style="color:var(--clay); text-decoration:underline;">GeeekerK/setsuna</a>；展示用图片统一转码为 3:4 响应式 WebP 后存放于 Cloudflare R2。当前 26 位入藏人物<strong>全部展示其巅峰期真实肖像或经典剧照</strong>，其中 3 张为 Wikimedia Commons 开放许可（cleared），23 张为公开网络采集的时代档案引用（archival，非开放许可）。
         </p>
         <ul>
-          <li><strong>cleared / permission：</strong>仅限 Public Domain、CC0、CC BY、CC BY-SA 或已取得权利人明确书面授权的素材，会标注作者、来源页与许可协议链接，并由脚本自动转码 WebP 上传 R2。</li>
-          <li><strong>reference-only：</strong>电影剧照、杂志写真、唱片封面等版权归片厂/事务所/摄影师的素材，<strong>只给出处索引，不上传也不热链</strong>。</li>
+          <li><strong>cleared / permission：</strong>Public Domain、CC0、CC BY、CC BY-SA 或已取得权利人明确书面授权的素材，标注摄影师、来源页与许可协议链接。</li>
+          <li><strong>archival（档案引用 · 非开放许可）：</strong>来自公开网络渠道的巅峰期剧照、杂志写真或唱片封面肖像，经人工逐张筛选（严格排除晚年与近况照），裁去边角媒体水印后仅作时代文化档案记录与美学评论展示；每张均注明来源页，版权归属原摄影师、片厂、事务所或收藏机构所有。年份仅在来源明确给出时标注，绝不编造。</li>
+          <li><strong>reference-only / pending：</strong>未上传原图、仅保留出处索引或等待许可核验的条目，前台以原创植物花谱版画呈现。</li>
           <li><strong>下架承诺：</strong>若您是图片权利人、相关人物本人或代理人，认为条目构成侵权或事实失实，请提交 GitHub「版权/肖像异议」Issue。核实后将在 24–48 小时内从 R2 删除对象并下架条目（紧急情况可先删后审）。</li>
         </ul>
         <div class="callout">
-          <p><strong>我们珍惜美，也尊重创造美的人。</strong>所有公开托管的图片都干干净净地获得授权，这份花鉴才能比花期活得更久。</p>
+          <p><strong>我们珍惜美，也尊重创造美的人。</strong>每一帧肖像都标明来源与版权边界，只为把最盛放的一瞬郑重留在时代档案里。</p>
         </div>
       </section>
 
@@ -84,7 +85,7 @@ import { withBase } from '../lib/url';
         <ol>
           <li><strong>提名新人物：</strong>通过 GitHub「人物提名」Issue 提交，需说明她的日本身份、巅峰窗口（须完全在 1950–2018 内）与至少两部巅峰作品，并承诺只写巅峰阶段。</li>
           <li><strong>补充权威出处：</strong>如果你手上有杂志馆藏记录、官方唱片大赏档案等一手来源，欢迎直接修改 <code>src/data/people/*.json</code> 提交 Pull Request。</li>
-          <li><strong>提供开放授权影像：</strong>将 CC / 公有领域图片放入 <code>media-inbox/</code>，按文档执行 <code>pnpm ingest:media</code>，脚本会自动拒绝未授权图片与越界年份。</li>
+          <li><strong>提供开放授权影像：</strong>将 CC / 公有领域图片放入 <code>media-inbox/</code>，按文档执行 <code>pnpm ingest:media</code>，脚本会自动拦截非托管许可状态与越界年份。</li>
         </ol>
         <p style="margin-top:20px;">
           <a class="btn btn-primary" href={SITE_META.issuesUrl} target="_blank" rel="noopener noreferrer">前往 GitHub 提名与反馈 ↗</a>

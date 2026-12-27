@@ -75,6 +75,19 @@
   ],
   "media": [
     {
+      "id": "peak-portrait",
+      "kind": "portrait",
+      "caption": "深田恭子 · 巅峰期肖像",
+      "r2Key": "people/fukada-kyoko/peak-portrait-{w}.webp",
+      "sourcePage": "https://www.crank-in.net/gallery/news/53008/recommend",
+      "holder": "版权归原作者 / 原出处机构所有",
+      "license": {
+        "spdx": "LicenseRef-Copyright-Original",
+        "label": "版权归属原权利人（档案引用）",
+        "status": "archival"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "1998–2005 年巅峰肖像索引",
