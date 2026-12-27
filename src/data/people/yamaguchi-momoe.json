@@ -1,0 +1,100 @@
+{
+  "slug": "yamaguchi-momoe",
+  "nameZh": "山口百惠",
+  "nameOriginal": "山口 百恵",
+  "nameEn": "Momoe Yamaguchi",
+  "aliases": [
+    "やまぐち ももえ",
+    "百恵"
+  ],
+  "eraId": "idol-kayo",
+  "category": "idol",
+  "countryLabel": "日本",
+  "born": "1959-01-17",
+  "birthPlace": "东京都涩谷区",
+  "peakYears": [
+    1974,
+    1980
+  ],
+  "roles": [
+    "歌手",
+    "电影与电视演员"
+  ],
+  "flower": "camellia",
+  "featured": true,
+  "order": 8,
+  "oneLine": "在樱花最盛时转身落枝——昭和最后一抹纯净又倔强的樱色。",
+  "summary": "山口百惠 13 岁参加《明星诞生!》脱颖而出，与三浦友和搭档的“百惠友和”系列电影是日本 1970 年代最热门的青春银幕组合。她的嗓音低沉沙哑而深情，与圆润甜美的少女面庞形成奇妙的反差；一首《秋桜》道尽少女离家前夜的温柔心绪，成为昭和歌谣永不褪色的名曲。",
+  "eraContext": "1970 年代中后期日本青少年文化走向成熟，山口百惠打破了早期偶像“只会甜笑”的扁平设定，把忧郁、坚韧、小恶魔式的俏皮与少女的羞涩糅合在同一双眼睛里。她在《スター誕生!》以造型与台风自由切换的风格，引领了昭和末代“个性派偶像”风潮。",
+  "aestheticTags": [
+    "aiyu",
+    "qinglie",
+    "wenrou"
+  ],
+  "palette": [
+    "#e8a1b0",
+    "#8c2d3b",
+    "#fbf5ee"
+  ],
+  "works": [
+    {
+      "year": 1974,
+      "title": "《伊豆的舞女》（伊豆の踊子）",
+      "type": "电影",
+      "note": "西河克己执导，与三浦友和首次银幕担纲主演。"
+    },
+    {
+      "year": 1977,
+      "title": "《秋桜》",
+      "type": "单曲唱片",
+      "note": "传达少女对母亲深情与出嫁前夕心事的传世抒情名曲。"
+    },
+    {
+      "year": 1978,
+      "title": "《プレイバック Part2》",
+      "type": "单曲唱片",
+      "note": "动感与成熟妩媚兼具的代表热曲。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1974,
+      "title": "主演《伊豆的舞女》",
+      "note": "“百惠·友和”银幕情侣组合正式深入人心。"
+    },
+    {
+      "year": 1977,
+      "title": "《秋桜》发行大热",
+      "note": "歌曲后来被多位歌手翻唱，成为昭和怀旧符号。"
+    },
+    {
+      "year": 1980,
+      "title": "武道馆盛大告别演唱会",
+      "note": "在人气最巅峰的一刻亲手合上帷幕，把最盛放的姿态永久定格在时代记忆里。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1977 年前后歌谣活动肖像索引",
+      "year": 1977,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E7%99%BE%E6%81%B5",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%B1%B1%E5%8F%A3%E7%99%BE%E6%83%A0%20%E7%A7%8B%E6%A1%9C%201977%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "山口百恵（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E7%99%BE%E6%81%B5"
+    }
+  ],
+  "verification": "curated-draft"
+}

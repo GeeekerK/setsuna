@@ -1,0 +1,93 @@
+{
+  "slug": "yoshinaga-sayuri",
+  "nameZh": "吉永小百合",
+  "nameOriginal": "吉永 小百合",
+  "nameEn": "Sayuri Yoshinaga",
+  "aliases": [
+    "よしなが さゆり"
+  ],
+  "eraId": "seichou-screen",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1945-08-13",
+  "birthPlace": "东京都涩谷区",
+  "peakYears": [
+    1960,
+    1969
+  ],
+  "roles": [
+    "电影演员",
+    "日活青春片招牌女星"
+  ],
+  "flower": "magnolia",
+  "featured": true,
+  "order": 4,
+  "oneLine": "昭和青春最纯净的一泓清水，连风吹动白衬衣的声音都听得见。",
+  "summary": "吉永小百合 1950 年代以童星起步，1960 年代加入日活后成为日本青春电影的代名词。她与桥幸夫合唱的单曲《いつでも夢を》（1962）创下惊人销量，主演的《伊豆的舞女》（1963）等青春片以透明无瑕的少女气质定义了整整一代日本人心中的初恋形象。",
+  "eraContext": "1960 年代日本经济高速增长，新干线和彩色电视把社会节奏骤然拉快，年轻一代渴望脱离父辈沉重记忆的轻盈青春。吉永小百合的纤长黑发、光洁额头与毫无阴影的清澈眼神，正好成为这种“战后新世代阳光感”的最佳载体。",
+  "aestheticTags": [
+    "kongling",
+    "wenrou",
+    "qinglie"
+  ],
+  "palette": [
+    "#ffffff",
+    "#b8d4e8",
+    "#2f4858"
+  ],
+  "works": [
+    {
+      "year": 1962,
+      "title": "《いつでも夢を》（与桥幸夫合唱）",
+      "type": "单曲唱片",
+      "note": "传唱度极高的青春对唱名曲，拿下当年日本唱片大赏重要奖项。"
+    },
+    {
+      "year": 1963,
+      "title": "《伊豆的舞女》（伊豆の踊子）",
+      "type": "电影",
+      "note": "西河克己执导的川端康成名作改编版之一，展现纯净透明的银幕气质。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1960,
+      "title": "日活时期青春片密集出演",
+      "note": "成为日活全盛期最重要的青春片女主角之一。"
+    },
+    {
+      "year": 1962,
+      "title": "合唱曲《いつでも夢を》大热",
+      "note": "歌谣与银幕双重发力，稳坐全民初恋偶像位置。"
+    },
+    {
+      "year": 1963,
+      "title": "主演《伊豆的舞女》",
+      "note": "日本古典纯爱文学与银幕清纯美人的经典叠合。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1963 年《伊豆的舞女》时期肖像索引",
+      "year": 1963,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%B0%B8%E5%B0%8F%E7%99%BE%E5%90%88",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%90%89%E6%B0%B8%E5%B0%8F%E7%99%BE%E5%90%88%20%E4%BC%8A%E8%B1%86%E3%81%AE%E8%B8%8A%E5%AD%90%201963%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "吉永小百合（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%B0%B8%E5%B0%8F%E7%99%BE%E5%90%88"
+    }
+  ],
+  "verification": "curated-draft"
+}

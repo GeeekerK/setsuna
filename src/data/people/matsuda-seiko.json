@@ -1,0 +1,101 @@
+{
+  "slug": "matsuda-seiko",
+  "nameZh": "松田圣子",
+  "nameOriginal": "松田 聖子",
+  "nameEn": "Seiko Matsuda",
+  "aliases": [
+    "まつだ せいこ",
+    "永遠のアイドル",
+    "青い珊瑚礁"
+  ],
+  "eraId": "bubble-apex",
+  "category": "idol",
+  "countryLabel": "日本",
+  "born": "1962-03-10",
+  "birthPlace": "福冈县久留米市",
+  "peakYears": [
+    1980,
+    1989
+  ],
+  "roles": [
+    "歌手",
+    "昭和第一歌姬偶像"
+  ],
+  "flower": "sakura",
+  "featured": true,
+  "order": 11,
+  "oneLine": "甜美与野心同时盛放——泡沫经济年代最耀眼的“永远偶像”模板。",
+  "summary": "松田圣子 1980 年以《裸足の季節》《青い珊瑚礁》横空出世，迅速改变日本偶像产业的游戏规则：她的歌曲旋律华丽、转音繁复（圣子流唱法），舞台服装明亮高贵，把偶像从“可爱邻家的消费品”提升为“兼具专业唱功与时尚统治力的国民天后”。她的公主卷发（聖子ちゃんカット）风靡全国美容院。",
+  "eraContext": "1980 年代日本进入泡沫经济前夜，新消费主义与女性自我意识同步觉醒。松田圣子唱的不是被动等待王子的灰姑娘，而是《Sweet Memories》里敢爱敢恨的都会女郎。她在舞台上光芒四射的自信笑容、蜜糖般紧致的面容与精心雕琢的发梢，正是泡沫年代“人间万事皆可如愿”心态的化身。",
+  "aestheticTags": [
+    "mingyan",
+    "minglang",
+    "rensheng"
+  ],
+  "palette": [
+    "#f48ca6",
+    "#ffd66b",
+    "#fbf6f0"
+  ],
+  "works": [
+    {
+      "year": 1980,
+      "title": "《青い珊瑚礁》",
+      "type": "单曲唱片",
+      "note": "早期代表作，海岛清新画面与甜美歌声风靡全国。"
+    },
+    {
+      "year": 1983,
+      "title": "《SWEET MEMORIES》",
+      "type": "单曲唱片",
+      "note": "展现成熟都会情愫的代表作，巩固音乐天后地位。"
+    },
+    {
+      "year": 1987,
+      "title": "《Strawberry Time》",
+      "type": "专辑唱片",
+      "note": "泡沫全盛期畅销原创专辑，集中展现都市流行音乐美学。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1980,
+      "title": "正式出道即引爆少女潮流",
+      "note": "“圣子刘海”成为全国少女争相模仿的发型模板。"
+    },
+    {
+      "year": 1983,
+      "title": "音乐风格走向成熟都会化",
+      "note": "细腻演绎都会恋爱心境，吸引更广泛的成年乐迷。"
+    },
+    {
+      "year": 1987,
+      "title": "巅峰期造型与音乐商业统治力",
+      "note": "亮丽的舞台华服与强劲舞曲，成为泡沫霓虹下最亮眼的视觉符号。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1987 年泡沫鼎盛时期舞台肖像索引",
+      "year": 1987,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E8%81%96%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E6%9D%BE%E7%94%B0%E5%9C%A3%E5%AD%90%20Strawberry%20Time%201987%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "松田聖子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E8%81%96%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

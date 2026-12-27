@@ -1,0 +1,99 @@
+{
+  "slug": "takamine-hideko",
+  "nameZh": "高峰秀子",
+  "nameOriginal": "高峰 秀子",
+  "nameEn": "Hideko Takamine",
+  "aliases": [
+    "たかみね ひでこ"
+  ],
+  "eraId": "postwar-golden",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1924-03-27",
+  "birthPlace": "北海道函馆市",
+  "peakYears": [
+    1950,
+    1955
+  ],
+  "roles": [
+    "电影演员",
+    "松竹看板女优"
+  ],
+  "flower": "camellia",
+  "featured": false,
+  "order": 2,
+  "oneLine": "不施粉黛般的亲切与韧劲，她把普通人的悲欢演成了日本电影的体温。",
+  "summary": "高峰秀子 5 岁便以童星出道，战后与成濑巳喜男、木下顺二（编剧）等合作完成艺术生涯的高峰。她在《二十四只眼睛》中饰演的渔村女教师大石久子温柔而坚忍，面对时代风浪始终保有体温，被日本观众视为昭和电影最亲切的面孔。",
+  "eraContext": "战后初期的日本观众在生存重压下渴望情感慰藉，高峰秀子饰演的女教师、母亲与市井女性，恰好提供了“把苦日子认真过下去”的精神支点。相较于原节子的距离美，她的美更贴近日常生活：圆润的鹅蛋脸、清透的笑纹与洗尽铅华的蓝染和服，构成昭和庶民电影最动人的底色。",
+  "aestheticTags": [
+    "wenrou",
+    "rensheng",
+    "dianya"
+  ],
+  "palette": [
+    "#c43d4e",
+    "#f4efe6",
+    "#5a6b7a"
+  ],
+  "works": [
+    {
+      "year": 1952,
+      "title": "《母亲》（おかあさん）",
+      "type": "电影",
+      "note": "成濑巳喜男执导，展现战后单亲家庭女性的坚韧日常。"
+    },
+    {
+      "year": 1954,
+      "title": "《二十四只眼睛》（二十四の瞳）",
+      "type": "电影",
+      "note": "木下顺二执导，描绘海岛女教师大石久子跨越二十六年的平凡与伟大。"
+    },
+    {
+      "year": 1955,
+      "title": "《浮云》（浮雲）",
+      "type": "电影",
+      "note": "成濑巳喜男执导，与森雅之共演战后爱情悲剧。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1952,
+      "title": "主演成濑巳喜男《母亲》",
+      "note": "细腻克制的演技获影评界极高评价。"
+    },
+    {
+      "year": 1954,
+      "title": "《二十四只眼睛》全国公映",
+      "note": "影片成为战后国民电影代表作，大石久子一角深入人心。"
+    },
+    {
+      "year": 1955,
+      "title": "出演《浮云》",
+      "note": "在情人与时代夹缝中展现成熟女性的复杂情感张力。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1954 年《二十四只眼睛》时期索引",
+      "year": 1954,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B3%B0%E7%A7%80%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E9%AB%98%E5%B3%B0%E7%A7%80%E5%AD%90%20%E4%BA%8C%E5%8D%81%E5%9B%9B%E3%81%AE%E7%9E%B3%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "高峰秀子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B3%B0%E7%A7%80%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

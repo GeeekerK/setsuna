@@ -1,0 +1,105 @@
+{
+  "slug": "hara-setsuko",
+  "nameZh": "原节子",
+  "nameOriginal": "原 節子",
+  "nameEn": "Setsuko Hara",
+  "aliases": [
+    "はら せつこ",
+    "小津の紀ちゃん"
+  ],
+  "eraId": "postwar-golden",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1920-06-17",
+  "birthPlace": "神奈川县横滨市",
+  "peakYears": [
+    1950,
+    1957
+  ],
+  "roles": [
+    "电影演员",
+    "小津安二郎御用女主角"
+  ],
+  "flower": "magnolia",
+  "featured": true,
+  "order": 1,
+  "oneLine": "“永远的少女”：低眉时温柔如水，抬眸时辽阔如山，小津镜头里最深的留白。",
+  "summary": "原节子原名会田昌江，是战后日本电影最具国际声誉的女优之一。她与黑泽明、小津安二郎、成濑巳喜男等巨匠合作，尤以在《东京物语》《麦秋》《东京暮色》中塑造的“纪子”系列角色深入人心。她的面庞兼有西洋式的立体轮廓与东方的含蓄克制，被影评界誉为具有古典雕像般永恒感的存在。",
+  "eraContext": "1950 年代的日本刚从战争创伤中复苏，原节子以《麦秋》中独立选择婚姻的纪子和《东京物语》中温柔体谅亡夫父母的儿媳形象，恰好承载了战后日本社会对“新生活与新女性”的想象。在 1950 年代这段银幕巅峰期，她把属于一个时代的端庄与温柔留在了黑白胶片里。",
+  "aestheticTags": [
+    "dianya",
+    "wenrou",
+    "diaosu"
+  ],
+  "palette": [
+    "#f2ece1",
+    "#b85c4a",
+    "#3a3532"
+  ],
+  "works": [
+    {
+      "year": 1951,
+      "title": "《麦秋》",
+      "type": "电影",
+      "note": "小津安二郎执导，饰放弃相亲、独立选择心之所向的纪子。"
+    },
+    {
+      "year": 1953,
+      "title": "《东京物语》",
+      "type": "电影",
+      "note": "小津安二郎代表作，饰温柔善良的儿媳纪子，成为世界影史经典角色。"
+    },
+    {
+      "year": 1957,
+      "title": "《东京暮色》",
+      "type": "电影",
+      "note": "小津晚期黑白作品，展现深沉内敛的女性情感层次。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1951,
+      "title": "主演《麦秋》",
+      "note": "以清新自然、近乎白描的表演成为战后新女性银幕象征。"
+    },
+    {
+      "year": 1953,
+      "title": "主演《东京物语》",
+      "note": "影片日后在各国影评人影史十佳榜单中常年位居前列，原节子成为日本电影国际名片。"
+    },
+    {
+      "year": 1957,
+      "title": "与小津继续黑白银幕合作",
+      "note": "在高度商业化的彩色片潮流中，她与小津坚守淡雅深沉的黑白长镜头美学。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1953 年《东京物语》时期肖像索引（待开放授权原片入藏）",
+      "year": 1953,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%AF%80%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%8E%9F%E8%8A%82%E5%AD%90%201953%20%E6%9D%B1%E4%BA%AC%E7%89%A9%E8%AA%9E%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "原節子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%AF%80%E5%AD%90"
+    },
+    {
+      "title": "东京物语（影片资料）",
+      "publisher": "日本映画データベース",
+      "url": "https://www.japanese-cinema-db.jp/"
+    }
+  ],
+  "verification": "curated-draft"
+}

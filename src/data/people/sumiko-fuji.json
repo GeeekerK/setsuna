@@ -1,0 +1,94 @@
+{
+  "slug": "sumiko-fuji",
+  "nameZh": "富司纯子（藤纯子）",
+  "nameOriginal": "富司 純子 / 藤 純子",
+  "nameEn": "Sumiko Fuji",
+  "aliases": [
+    "ふじ じゅんこ",
+    "富司純子"
+  ],
+  "eraId": "seichou-screen",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1945-03-26",
+  "birthPlace": "东京都",
+  "peakYears": [
+    1968,
+    1971
+  ],
+  "roles": [
+    "电影演员",
+    "东映时代剧/极道片女侠"
+  ],
+  "flower": "camellia",
+  "featured": false,
+  "order": 6,
+  "oneLine": "和服下摆翻飞、手持短刀的冷艳女侠，美得锋利而不容冒犯。",
+  "summary": "富司纯子艺名“藤纯子”时期是东映 1960 年代后半至 1970 年代最耀眼的女性主演巨星。她在 1968 年主演的《绯牡丹博徒》开创了女性极道片热潮，又以“日本女侠传”系列将束发、振袖与刀光结合，塑造出比男性角色更果敢、更有担当的时代剧女主形象。",
+  "eraContext": "1960 年代后期日本社会运动风起云涌，传统银幕男权叙事受到冲击，东映顺势推出由女性扛起大旗的博徒与女侠类型片。藤纯子清冷修长的面部线条、凌厉剑眉与芭蕾般精准的武打身段，完美诠释了那个动荡年代对“复仇女神与秩序守护者”的双重想象。",
+  "aestheticTags": [
+    "yingqi",
+    "qinglie",
+    "dianya"
+  ],
+  "palette": [
+    "#9e1b32",
+    "#1c1c22",
+    "#e8c87a"
+  ],
+  "works": [
+    {
+      "year": 1968,
+      "title": "《绯牡丹博徒》（緋牡丹博徒）",
+      "type": "电影",
+      "note": "东映时代剧，开启女性主演的“绯牡丹”系列热潮。"
+    },
+    {
+      "year": 1970,
+      "title": "《日本女侠传》首作",
+      "type": "电影",
+      "note": "延续女侠复仇主线，造型凌厉华丽。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1968,
+      "title": "主演《绯牡丹博徒》",
+      "note": "打破男性独占博徒片的格局，确立“东映女侠”新标杆。"
+    },
+    {
+      "year": 1970,
+      "title": "主演《日本女侠传》系列",
+      "note": "将古典和服美学与硬核动作戏融为一体。"
+    },
+    {
+      "year": 1971,
+      "title": "持续霸屏时代剧银幕",
+      "note": "成为当年最具票房号召力的日本女演员之一。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1968 年《绯牡丹博徒》时期剧照索引",
+      "year": 1968,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%8F%B8%E7%B4%94%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%AF%8C%E5%8F%B8%E7%BA%AF%E5%AD%90%20%E7%B7%8B%E7%89%A1%E4%B8%B9%E5%8D%9A%E5%BE%92%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "富司純子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%8F%B8%E7%B4%94%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

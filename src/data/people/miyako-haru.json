@@ -1,0 +1,93 @@
+{
+  "slug": "miyako-haru",
+  "nameZh": "都春美",
+  "nameOriginal": "都 はるみ",
+  "nameEn": "Harumi Miyako",
+  "aliases": [
+    "みやこ はるみ",
+    "演歌女王"
+  ],
+  "eraId": "idol-kayo",
+  "category": "idol",
+  "countryLabel": "日本",
+  "born": "1948-02-22",
+  "birthPlace": "京都府京都市",
+  "peakYears": [
+    1975,
+    1980
+  ],
+  "roles": [
+    "演歌歌手"
+  ],
+  "flower": "camellia",
+  "featured": false,
+  "order": 10,
+  "oneLine": "一把京都腔的深情嗓子，唱尽雪夜车站与人间烟火里的执念。",
+  "summary": "都春美是战后演歌界最具代表性的歌姬之一。她将传统“小曲”技巧与细腻的女性情感融为一体，尾音婉转却极富韧性。1975 年的《北の宿から》唱活了北方小旅馆老板娘的思念，而 1980 年的《大阪しぐれ》更以大阪女性刚柔并济的形象掀起全城传唱，稳居演歌女王宝座。",
+  "eraContext": "1970 年代中后期流行乐趋于西化、迪斯科初起，演歌却在工薪阶层居酒屋、地方夜市与家庭电视里守住了最深沉的大众情感市场。都春美标志性的宝塚风舞台气场、精致盘发与艳丽和服妆容，证明了传统和式风情在非偶像年龄层同样拥有统治级的美。",
+  "aestheticTags": [
+    "dianya",
+    "aiyu",
+    "mingyan"
+  ],
+  "palette": [
+    "#b52b3a",
+    "#d8b56b",
+    "#2c2d40"
+  ],
+  "works": [
+    {
+      "year": 1975,
+      "title": "《北の宿から》",
+      "type": "单曲唱片",
+      "note": "深沉哀婉的演歌传世名曲，长销不衰。"
+    },
+    {
+      "year": 1980,
+      "title": "《大阪しぐれ》",
+      "type": "单曲唱片",
+      "note": "以极具人情味的大阪女性为主角，成为都春美另一座高峰。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1975,
+      "title": "《北の宿から》大热发行",
+      "note": "将北地风雪中的女性深情演绎得丝丝入扣。"
+    },
+    {
+      "year": 1979,
+      "title": "连续受邀登上 NHK 红白歌合战",
+      "note": "在国民最高舞台稳居红组压轴级位置。"
+    },
+    {
+      "year": 1980,
+      "title": "《大阪しぐれ》推出并风靡",
+      "note": "明快又深情的关西风情进一步拓宽了她的审美受众。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1970 年代红白歌合战舞台肖像索引",
+      "year": 1978,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E9%83%BD%E3%81%AF%E3%82%8B%E3%81%BF",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E9%83%BD%E6%98%A5%E7%BE%8E%20%E5%A4%A7%E9%98%AA%E3%81%97%E3%81%90%E3%82%8C%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "都はるみ（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E3%81%AF%E3%82%8B%E3%81%BF"
+    }
+  ],
+  "verification": "curated-draft"
+}

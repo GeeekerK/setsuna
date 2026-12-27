@@ -1,0 +1,94 @@
+{
+  "slug": "baisho-chieko",
+  "nameZh": "倍赏千惠子",
+  "nameOriginal": "倍賞 千恵子",
+  "nameEn": "Chieko Baisho",
+  "aliases": [
+    "ばいしょう ちえこ",
+    "柴又のおシゲ"
+  ],
+  "eraId": "seichou-screen",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1941-06-29",
+  "birthPlace": "东京都",
+  "peakYears": [
+    1969,
+    1973
+  ],
+  "roles": [
+    "电影演员",
+    "山田洋次黄金班底女主"
+  ],
+  "flower": "chamomile",
+  "featured": false,
+  "order": 5,
+  "oneLine": "柴又巷弄里永远温暖的灯火，把平凡女性的善良演成国民记忆。",
+  "summary": "倍赏千惠子出身松竹体系，与导演山田洋次是长期默契搭档。她在国民系列电影《寅次郎的故事》（男はつらいよ）首作中饰演的“樱花（さくら）”一角温柔敦厚、聪慧坚韧；在《家族》中展现乡土女性面对现代化迁徙时的深沉力量。她的美不艳压群芳，却有着让人想回家的亲切光晕。",
+  "eraContext": "1969 年前后日本城市化加速，大量乡村青年涌入东京，家族纽带逐渐松动。山田洋次镜头下的倍赏千惠子恰好扮演了维系传统人情的“阿樱”形象，她的圆润面颊与温暖笑眼，在快节奏社会中提供了珍贵的安定感。",
+  "aestheticTags": [
+    "wenrou",
+    "minglang",
+    "rensheng"
+  ],
+  "palette": [
+    "#e8b87d",
+    "#c95c43",
+    "#6e7f5c"
+  ],
+  "works": [
+    {
+      "year": 1969,
+      "title": "《男はつらいよ》（寅次郎的故事首作）",
+      "type": "电影",
+      "note": "山田洋次执导，饰妹妹“阿樱”，开启日本电影史最长系列女主角篇章。"
+    },
+    {
+      "year": 1970,
+      "title": "《家族》（山田洋次执导）",
+      "type": "电影",
+      "note": "饰演为家庭操劳的母亲阿春，演技真挚动人。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1969,
+      "title": "《男はつらいよ》首作上映",
+      "note": "“阿樱”一角奠定其国民好女儿/好妹妹形象。"
+    },
+    {
+      "year": 1970,
+      "title": "主演电影《家族》",
+      "note": "与笠智众等老戏骨共演，展现朴素而厚重的家庭剧张力。"
+    },
+    {
+      "year": 1973,
+      "title": "持续主演柴又人情系列",
+      "note": "在系列片中不断丰富的温柔智慧，使其成为昭和银幕最安心的存在。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1970 年前后银幕肖像索引",
+      "year": 1970,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%80%8D%E8%B3%9E%E5%8D%83%E6%81%B5%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%80%8D%E8%B5%8F%E5%8D%83%E6%83%A0%E5%AD%90%20%E7%94%B7%E3%81%AF%E3%81%A4%E3%82%89%E3%81%84%E3%82%88%20%E3%81%95%E3%81%8F%E3%82%89%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "倍賞千恵子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%80%8D%E8%B3%9E%E5%8D%83%E6%81%B5%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "kaji-meiko",
+  "nameZh": "梶芽衣子",
+  "nameOriginal": "梶 芽衣子",
+  "nameEn": "Meiko Kaji",
+  "aliases": [
+    "かじ めいこ",
+    "修罗雪姬"
+  ],
+  "eraId": "seichou-screen",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1947-03-24",
+  "birthPlace": "东京都千代田区",
+  "peakYears": [
+    1972,
+    1973
+  ],
+  "roles": [
+    "电影演员",
+    "冷酷动作片女神"
+  ],
+  "flower": "iris",
+  "featured": false,
+  "order": 7,
+  "oneLine": "雪地白衣溅上一点朱红——不动声色的凝视，却让整个银幕结冰。",
+  "summary": "梶芽衣子以极少台词、极具穿透力的眼神表演著称。她在 1972 年主演的《女囚 701 号：蝎子》（サソリ）与 1973 年主演的《修罗雪姬》（修羅雪姫）中塑造了两个影史留名的复仇女性形象，其冷冽气场与造型美学后来成为国际动作电影（包括昆汀·塔伦蒂诺作品）的重要灵感来源。",
+  "eraContext": "1970 年代初日本新浪潮余波与剥削电影类型融合，催生了强调女性主体复仇叙事的邪典经典。梶芽衣子窄长内双眼皮、苍白的面部高光与深红唇色，在雪原与监狱铁栏的强烈明暗对比里，构成了一种残酷而纯洁的暴力美学。",
+  "aestheticTags": [
+    "yingqi",
+    "qinglie",
+    "aiyu"
+  ],
+  "palette": [
+    "#f5f5f7",
+    "#b0192e",
+    "#1a1d24"
+  ],
+  "works": [
+    {
+      "year": 1972,
+      "title": "《女囚 701 号：蝎子》（女囚さそり）",
+      "type": "电影",
+      "note": "伊藤俊也执导，奠定“蝎子”冷酷复仇女性银幕原型。"
+    },
+    {
+      "year": 1973,
+      "title": "《修罗雪姬》（修羅雪姫）",
+      "type": "电影",
+      "note": "藤田敏八执导，白衣雪原复仇场面成为全球影史经典视觉符号。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1972,
+      "title": "主演《女囚 701 号：蝎子》",
+      "note": "以极具压迫感的眼神戏征服日本乃至海外类型片影迷。"
+    },
+    {
+      "year": 1973,
+      "title": "主演《修罗雪姬》",
+      "note": "将悲剧命运与极致冷艳的美学结合，成为 cult 电影女神。"
+    },
+    {
+      "year": 1973,
+      "title": "为影片献唱凄冷主题歌",
+      "note": "清冽疏离的嗓音进一步强化“复仇女神”的立体气质。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1973 年《修罗雪姬》时期剧照索引",
+      "year": 1973,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E6%A2%B6%E8%8A%BD%E8%A1%A3%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E6%A2%B6%E8%8A%BD%E8%A1%A3%E5%AD%90%20%E4%BF%AE%E7%BE%85%E9%9B%AA%E5%A7%AB%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "梶芽衣子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A2%B6%E8%8A%BD%E8%A1%A3%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}
