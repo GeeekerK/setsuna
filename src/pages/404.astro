@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FlowerArt from '../components/FlowerArt.astro';
+import { withBase } from '../lib/url';
+---
+
+<BaseLayout title="这一页尚未入藏">
+  <div class="container">
+    <div class="notfound">
+      <FlowerArt flower="sakura" />
+      <p class="eyebrow">404 · OUT OF BLOOM</p>
+      <h1>这一页花签，尚未入藏</h1>
+      <p>你要找的地址不存在，或这一枚切片还在等待授权原片。</p>
+      <a class="btn btn-primary" href={withBase('/')}>回到刹那花鉴</a>
+    </div>
+  </div>
+</BaseLayout>

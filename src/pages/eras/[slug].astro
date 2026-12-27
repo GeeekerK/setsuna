@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PersonCard from '../../components/PersonCard.astro';
+import FlowerArt from '../../components/FlowerArt.astro';
+import { eras, getPeopleByEra, type Era } from '../../lib/archive';
+import { withBase } from '../../lib/url';
+
+export function getStaticPaths() {
+  return eras.map((era) => ({ params: { slug: era.slug }, props: { era } }));
+}
+
+interface Props { era: Era }
+const { era } = Astro.props;
+const eraPeople = getPeopleByEra(era.id);
+const sortedEras = [...eras].sort((a, b) => a.order - b.order);
+const idx = sortedEras.findIndex((e) => e.id === era.id);
+const prev = sortedEras[(idx - 1 + sortedEras.length) % sortedEras.length];
+const next = sortedEras[(idx + 1) % sortedEras.length];
+---
+
+<BaseLayout title={`${era.nameZh}｜${era.nameJa}`} description={era.epigraph}>
+  <div class="container">
+    <nav class="crumb" aria-label="面包屑">
+      <a href={withBase('/')}>花鉴总览</a>
+      <span>/</span>
+      <span>{era.nameZh}</span>
+    </nav>
+
+    <section class="era-hero" style={`--era-accent:${era.accent};--era-paper:${era.paper};`}>
+      <div class="era-hero-grid">
+        <div>
+          <p class="eyebrow" style={`color:${era.accent}`}>第 {era.order} 章 · {era.years[0]}–{era.years[1]} · 花信「{era.flowerLabel}」</p>
+          <h1>{era.nameZh}</h1>
+          <p class="era-hero-sub">{era.nameJa} · {era.nameSub}</p>
+          <p class="era-epigraph-big">{era.epigraph}</p>
+          <p class="era-intro">{era.intro}</p>
+        </div>
+        <div class="era-hero-art">
+          <FlowerArt flower={era.flower} a={era.accent} b={era.secondary} c={era.secondary} />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">MEDIA · 媒介与舞台</p>
+          <h2>美是被什么镜头与渠道记录的</h2>
+        </div>
+      </div>
+      <div class="channels-grid">
+        {era.mediaChannels.map((ch) => (
+          <div class="channel-card reveal">
+            <h3>{ch.name}</h3>
+            <p>{ch.detail}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">NOTES · 审美切面</p>
+          <h2>这个年代独有的笔触</h2>
+        </div>
+      </div>
+      <div class="aesthetic-grid">
+        {era.aestheticNotes.map((n) => (
+          <div class="note-card reveal">
+            <h3>{n.title}</h3>
+            <p>{n.detail}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">COMMON & DISTINCT · 共通与特色</p>
+          <h2>哪里一样，哪里不一样</h2>
+        </div>
+      </div>
+      <div class="cv-grid">
+        <div class="cv-card common">
+          <h3>共通的心动基底</h3>
+          <p>{era.commonVsDistinct.common}</p>
+        </div>
+        <div class="cv-card distinct" style={`--era-accent:${era.accent}`}>
+          <h3>这个年代的特色</h3>
+          <p>{era.commonVsDistinct.distinct}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">PLATES · 本馆盛放切片</p>
+          <h2>{eraPeople.length} 位时代美人</h2>
+        </div>
+        <a class="btn btn-ghost" href={withBase('/archive/')}>去档案库组合筛选 →</a>
+      </div>
+      <div class="people-grid">
+        {eraPeople.map((person, index) => <PersonCard person={person} index={index} />)}
+      </div>
+      <div class="source-list" style="margin-top:30px;">
+        {era.sources.map((s) => (
+          <a class="source-item" href={s.url} target="_blank" rel="noopener noreferrer">
+            <span>{s.title} · {s.publisher}</span>
+            <span>参考来源 ↗</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="相邻年代篇章">
+      <a href={withBase(`/eras/${prev.slug}/`)}>← {prev.nameZh}</a>
+      <a href={withBase(`/eras/${next.slug}/`)}>{next.nameZh} →</a>
+    </nav>
+  </div>
+</BaseLayout>

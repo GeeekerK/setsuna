@@ -1,0 +1,175 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BotanicalPortrait from '../../components/BotanicalPortrait.astro';
+import { people, getEra, findCoverMedia, getPeopleByEra, getCrossEraLinks, TAG_MAP, CATEGORY_LABELS } from '../../lib/archive';
+import { LICENSE_STATUS_TEXT } from '../../lib/media';
+import { withBase } from '../../lib/url';
+import type { Person } from '../../lib/archive';
+
+export function getStaticPaths() {
+  return people.map((person) => ({ params: { slug: person.slug }, props: { person } }));
+}
+
+interface Props { person: Person }
+const { person } = Astro.props;
+const era = getEra(person.eraId);
+const cover = findCoverMedia(person);
+const crossLinks = getCrossEraLinks(person, 5);
+const peers = getPeopleByEra(person.eraId);
+const idx = peers.findIndex((p) => p.slug === person.slug);
+const prev = peers[(idx - 1 + peers.length) % peers.length];
+const next = peers[(idx + 1) % peers.length];
+
+const flowerLabelMap: Record<string, string> = {
+  sakura: '夜樱', camellia: '山茶', magnolia: '白木兰', iris: '菖蒲',
+  rose: '玫瑰', dahlia: '大丽花', wattle: '含羞草', chamomile: '洋甘菊',
+};
+const flowerLabel = flowerLabelMap[person.flower] || era.flowerLabel;
+---
+
+<BaseLayout title={`${person.nameZh}（巅峰 ${person.peakYears[0]}–${person.peakYears[1]}）`} description={person.oneLine}>
+  <div class="container">
+    <nav class="crumb" aria-label="面包屑">
+      <a href={withBase('/')}>花鉴</a>
+      <span>/</span>
+      <a href={withBase(`/eras/${era.slug}/`)}>{era.nameZh}</a>
+      <span>/</span>
+      <span>{person.nameZh}</span>
+    </nav>
+
+    <div class="person-layout" style={`--person-accent:${era.accent}`}>
+      <aside class="person-aside">
+        <div class="profile-polaroid">
+          <span class="washi-tape" aria-hidden="true"></span>
+          <BotanicalPortrait person={person} era={era} media={cover} eager note={false} />
+          <div class="profile-caption">
+            <strong>{person.nameZh}</strong>
+            <span>PEAK {person.peakYears[0]}–{person.peakYears[1]}</span>
+          </div>
+        </div>
+
+        {cover && (
+          <div class="license-card">
+            <strong>影像状态：{LICENSE_STATUS_TEXT[cover.license.status]}</strong>
+            <p>{cover.caption}</p>
+            <p style="margin-top:8px;">权利归属：{cover.holder}</p>
+            <p style="margin-top:8px;">
+              <a href={cover.sourcePage} target="_blank" rel="noopener noreferrer">前往来源页查看 ↗</a>
+              {cover.referenceUrl && <> · <a href={cover.referenceUrl} target="_blank" rel="noopener noreferrer">剧照检索参考 ↗</a></>}
+            </p>
+            <p style="margin-top:8px;" class="small">未获开放许可或授权的原片一律不上传 R2、不热链展示；当前用原创花谱版画作为象征卡片。</p>
+          </div>
+        )}
+      </aside>
+
+      <div class="person-main">
+        <p class="eyebrow" style={`color:${era.accent}`}>
+          {era.nameZh} · PEAK {person.peakYears[0]}–{person.peakYears[1]}
+        </p>
+        <h1 class="person-title">{person.nameZh}</h1>
+        <p class="name-original">{person.nameOriginal} · <em>{person.nameEn}</em></p>
+
+        <div class="meta-pills">
+          <span class="meta-pill">{CATEGORY_LABELS[person.category]}</span>
+          <span class="meta-pill">{person.born.slice(0, 4)} 年生于 {person.birthPlace}</span>
+          <span class="meta-pill">花信：{flowerLabel}</span>
+          {person.roles.map((r) => <span class="meta-pill">{r}</span>)}
+        </div>
+
+        <div class="tag-row" style="margin-bottom:26px;">
+          {person.aestheticTags.map((t) => TAG_MAP[t] && (
+            <span class="tag-chip" title={TAG_MAP[t].hint}>{TAG_MAP[t].label}</span>
+          ))}
+        </div>
+
+        <blockquote class="one-line-quote">“{person.oneLine}”</blockquote>
+
+        <div class="palette-strip" aria-label="巅峰期代表色板">
+          {person.palette.map((c) => <div class="palette-swatch" style={`background:${c}`}>{c}</div>)}
+        </div>
+
+        <section class="prose-block">
+          <h2>她是谁</h2>
+          <p>{person.summary}</p>
+        </section>
+
+        <section class="prose-block">
+          <h2>时代的笔触</h2>
+          <p>{person.eraContext}</p>
+        </section>
+
+        <section class="prose-block">
+          <h2>巅峰作品切片</h2>
+          <div class="works-grid">
+            {person.works.map((w) => (
+              <div class="work-card">
+                <div class="work-top">
+                  <span class="work-year">{w.year}</span>
+                  <span class="works-type">{w.type}</span>
+                </div>
+                <h3>{w.title}</h3>
+                {w.note && <p>{w.note}</p>}
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section class="prose-block">
+          <h2>盛放纪事（{person.peakYears[0]}–{person.peakYears[1]}）</h2>
+          <ul class="peak-timeline">
+            {person.milestones.map((m) => (
+              <li class="tl-item">
+                <span class="tl-year">{m.year}</span>
+                <strong>{m.title}</strong>
+                <p>{m.note}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {crossLinks.length > 0 && (
+          <section class="prose-block">
+            <h2>跨年代的美之回响</h2>
+            <p class="muted small" style="margin-bottom:16px;">媒介变了、妆造变了，但有些令人心动的气质始终相通。</p>
+            {crossLinks.map((link) => (
+              <div class="cross-group">
+                <div class="cross-group-head">
+                  <strong>「{link.tagMeta.label}」</strong>
+                  <span>{link.tagMeta.hint}</span>
+                </div>
+                <div class="cross-links">
+                  {link.others.map(({ person: other, era: otherEra }) => (
+                    <a class="cross-link" href={withBase(`/people/${other.slug}/`)} style={`--link-color:${otherEra.accent}`}>
+                      <span>{other.nameZh}</span>
+                      <small>{otherEra.nameZh}</small>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </section>
+        )}
+
+        <section class="prose-block">
+          <h2>资料来源与考证</h2>
+          <div class="source-list">
+            {person.sources.map((s) => (
+              <a class="source-item" href={s.url} target="_blank" rel="noopener noreferrer">
+                <span>{s.title} · {s.publisher}</span>
+                <span>访问来源 ↗</span>
+              </a>
+            ))}
+          </div>
+          <p class="muted small" style="margin-top:12px;">
+            条目状态：{person.verification === 'verified' ? '已交叉核验' : '策展初稿（curated-draft）'} — 欢迎通过 GitHub Issue 补充更权威的一手史料或指出年份出入。
+          </p>
+        </section>
+      </div>
+    </div>
+
+    <nav class="pager" aria-label="本篇章相邻人物">
+      <a href={withBase(`/people/${prev.slug}/`)}>← {prev.nameZh}</a>
+      <a href={withBase(`/people/${next.slug}/`)}>{next.nameZh} →</a>
+    </nav>
+  </div>
+</BaseLayout>

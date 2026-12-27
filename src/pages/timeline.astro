@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { buildTimeline, eras } from '../lib/archive';
+import { withBase } from '../lib/url';
+
+const entries = buildTimeline();
+const yearGroups = new Map<number, typeof entries>();
+for (const item of entries) {
+  const arr = yearGroups.get(item.year) || [];
+  arr.push(item);
+  yearGroups.set(item.year, arr);
+}
+const sortedYears = Array.from(yearGroups.keys()).sort((a, b) => a - b);
+const decades = Array.from(new Set(sortedYears.map((y) => Math.floor(y / 10) * 10))).sort((a, b) => a - b);
+---
+
+<BaseLayout title="巅峰纪年" description="把战后至平成末年的日本盛放时刻放在同一条时间轴上。">
+  <div class="container">
+    <div class="page-intro">
+      <p class="eyebrow">PEAK CHRONICLE · 1950–2018</p>
+      <h1>巅峰纪年</h1>
+      <p>1951 年《麦秋》里的原节子、1986 年唱着《DESIRE》的中森明菜、2018 年出演《非自然死亡》的石原里美——把不同年代的盛放排在同一条时间线上，你会看见美的接力。</p>
+    </div>
+
+    <div class="archive-toolbar">
+      <div class="chip-group" id="timeline-filter">
+        <span class="chip-group-label">按年代篇章筛选</span>
+        <button type="button" class="tag-btn" data-era="" aria-pressed="true">全部年代</button>
+        {eras.map((e) => <button type="button" class="tag-btn" data-era={e.id} aria-pressed="false">{e.nameZh}</button>)}
+      </div>
+      <div class="decade-nav">
+        {decades.map((d) => <a href={`#decade-${d}`}>{d}s</a>)}
+      </div>
+    </div>
+
+    <div id="timeline-root">
+      {decades.map((decade) => (
+        <section id={`decade-${decade}`} data-decade={decade}>
+          {sortedYears.filter((y) => Math.floor(y / 10) * 10 === decade).map((year) => {
+            const rows = yearGroups.get(year) || [];
+            return (
+              <div class="timeline-year-block" data-year-block>
+                <div class="timeline-year-heading">
+                  <h2>{year}</h2>
+                  <span>{rows.length} 个盛放时刻</span>
+                </div>
+                {rows.map((r) => (
+                  <div class="timeline-row" data-era={r.era.id} style={`--row-color:${r.era.accent}`}>
+                    <div class="timeline-person">
+                      <a href={withBase(`/people/${r.person.slug}/`)}>{r.person.nameZh} ↗</a>
+                      <div class="muted" style="font-weight:400; font-size:11px;">{r.era.nameZh}</div>
+                    </div>
+                    <div class="timeline-event">
+                      <strong>{r.title}</strong>
+                      <p>{r.note}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            );
+          })}
+        </section>
+      ))}
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const btns = Array.from(document.querySelectorAll<HTMLButtonElement>('#timeline-filter .tag-btn'));
+      const blocks = Array.from(document.querySelectorAll<HTMLElement>('[data-year-block]'));
+      btns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const era = btn.dataset.era || '';
+          btns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          for (const block of blocks) {
+            const rows = Array.from(block.querySelectorAll<HTMLElement>('.timeline-row'));
+            let count = 0;
+            rows.forEach((r) => {
+              const show = !era || r.dataset.era === era;
+              r.hidden = !show;
+              if (show) count++;
+            });
+            block.style.display = count > 0 ? '' : 'none';
+          }
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

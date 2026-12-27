@@ -1,0 +1,253 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FlowerArt from '../components/FlowerArt.astro';
+import PersonCard from '../components/PersonCard.astro';
+import BotanicalPortrait from '../components/BotanicalPortrait.astro';
+import { eras, people, getPeopleByEra, getEra, TAG_MAP } from '../lib/archive';
+import { withBase } from '../lib/url';
+
+const heroSlugs = ['hara-setsuko', 'nakamori-akina', 'matsuda-seiko', 'aragaki-yui'];
+const heroPeople = heroSlugs.map((s) => people.find((p) => p.slug === s)!).filter(Boolean);
+
+const bentoOrder = ['bubble-apex', 'postwar-golden', 'seichou-screen', 'idol-kayo', 'heisei-shimmer'];
+const bentoEras = bentoOrder.map((id, i) => ({ era: getEra(id), span: i === 0 ? 4 : 2 }));
+
+const marqueeItems = [
+  '原节子', '戦後の銀幕', '山口百惠', '秋桜', '松田圣子', '青い珊瑚礁', '中森明菜', 'DESIRE',
+  '银座霓虹', '工藤静香', '月九纯爱', '情书', '物哀', 'もののあはれ', '新垣结衣', '透明感',
+];
+const marqueeRow = [...marqueeItems, ...marqueeItems];
+
+const resonanceTagIds = ['qinglie', 'mingyan', 'wenrou', 'yingqi'];
+const resonanceGroups = resonanceTagIds.map((id) => ({
+  tag: TAG_MAP[id],
+  items: people.filter((p) => p.aestheticTags.includes(id)),
+}));
+
+const curatedSlugs = ['matsuda-seiko', 'nakamori-akina', 'yamaguchi-momoe', 'hara-setsuko', 'matsushima-nanako', 'aragaki-yui'];
+const curated = curatedSlugs.map((s) => people.find((p) => p.slug === s)!).filter(Boolean);
+---
+
+<BaseLayout>
+  <section class="hero-claude">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="pill-badge"><i></i><span>MONO NO AWARE · 日本盛放图鉴 · 1950–2018</span></div>
+        <h1 class="hero-display">刹那<span class="hero-hana">花鉴</span></h1>
+        <p class="hero-kana">せつな — 一瞬の美を、永遠に。</p>
+        <p class="hero-epigraph">“为美之一瞬，留一帧物哀。”</p>
+        <p class="hero-desc">
+          从战后 1949 年之后黑白胶片上的第一缕微光，到泡沫经济时代银座彻夜不熄的霓虹，再到平成末年的温柔月光——我们像《诗经》里的采诗官一样，只把日本出名女性<b>人生中最盛放的那几年</b>收进花鉴。不拍凋零，不问迟暮，只留下心动发生的那一刹那。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href={withBase('/archive/')}>翻开 26 枚盛放切片 <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href={withBase('/about/')}>物哀与采风之志</a>
+        </div>
+        <div class="hero-stat-pills">
+          <div class="stat-pill"><strong>5</strong><span>年代篇章</span></div>
+          <div class="stat-pill"><strong>{people.length}</strong><span>日本盛放面孔</span></div>
+          <div class="stat-pill"><strong>1950–2018</strong><span>令和改元前的时间窗</span></div>
+        </div>
+      </div>
+
+      <div class="collage-stage" aria-label="时代美人花谱拼贴预览">
+        <div class="collage-grid">
+          {heroPeople.map((p) => (
+            <a class="polaroid" data-tilt href={withBase(`/people/${p.slug}/`)}>
+              <span class="washi-tape" aria-hidden="true"></span>
+              <BotanicalPortrait person={p} era={getEra(p.eraId)} eager note={false} />
+              <div class="polaroid-meta">
+                <strong>{p.nameZh}</strong>
+                <span>{p.peakYears[0]}–{p.peakYears[1]}</span>
+              </div>
+            </a>
+          ))}
+        </div>
+        <div class="orbit-stamp" aria-hidden="true">
+          <svg class="ring" viewBox="0 0 120 120">
+            <defs>
+              <path id="stampCircle" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" />
+            </defs>
+            <text font-size="9.2" fill="currentColor" letter-spacing="2.4" font-family="serif">
+              <textPath href="#stampCircle">SETSUNA · MONO NO AWARE · 1950–2018 ·</textPath>
+            </text>
+          </svg>
+          <span class="stamp-center">刹那</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      {marqueeRow.map((item, idx) => (
+        <>
+          <span class={idx % 2 === 1 ? 'jp' : ''}>{item}</span>
+          <span class="sep">✦</span>
+        </>
+      ))}
+    </div>
+  </div>
+
+  <div class="container">
+    <section class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">CURATORIAL VOW · 三条策展约定</p>
+          <h2>像爱惜樱花那样，只截取一瞬</h2>
+        </div>
+        <p>美或许有共通的心跳，但每个年代的日本，都为这份心跳染上了不同的颜色。</p>
+      </div>
+      <div class="three-pillars">
+        <div class="pillar-card reveal">
+          <div class="pillar-num">01</div>
+          <h3>只留盛放一瞬</h3>
+          <p>作品、大事记与照片年份严格锁死在本人巅峰窗口内。不展现人生后期，不做衰老对照，让时间停在她最好看的那一年。</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-num">02</div>
+          <h3>限定日本的时间窗</h3>
+          <p>1949 年战后重建落幕之后（1950 年起）至 2019 年 5 月令和改元之前（2018 年止）——有完整胶片、电视与影像可考的七十年。</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-num">03</div>
+          <h3>采一国之风</h3>
+          <p>把泡沫经济最狂热的霓虹夜樱放在正中央，向前看战后银幕与歌谣初恋，向后看月九纯爱与平成透明感。用共通标签串起不同年代。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="chapters">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">INTERACTIVE FILMSTRIP · 盛放时光胶片</p>
+          <h2>拨动胶片，推开五个年代的门</h2>
+        </div>
+        <p>鼠标悬停（触屏点击）展开任一胶片格，看看那个年代的镜头语言与花信。</p>
+      </div>
+
+      <div class="filmstrip reveal" id="filmstrip">
+        {eras.map((era) => (
+          <div
+            class={`film-panel${era.id === 'bubble-apex' ? ' is-open' : ''}`}
+            style={`--fp-accent:${era.accent};--fp-paper:${era.paper};`}
+            data-film-panel
+            tabindex="0"
+            role="button"
+            aria-label={`展开年代篇章：${era.nameZh}`}
+          >
+            <div class="film-collapsed">
+              <span>{era.nameZh}</span>
+              <span class="mono">{era.years[0]}–{era.years[1]}</span>
+            </div>
+            <div class="film-expanded">
+              <div>
+                <p class="eyebrow" style={`color:${era.accent}`}>{era.years[0]}–{era.years[1]} · 花信 {era.flowerLabel}</p>
+                <h3>{era.nameZh}</h3>
+                <p class="film-ja">{era.nameJa} — {era.nameSub}</p>
+                <p class="film-desc">{era.epigraph}</p>
+              </div>
+              <div class="film-art"><FlowerArt flower={era.flower} a={era.accent} b={era.secondary} c={era.secondary} /></div>
+              <a class="film-open-link" href={withBase(`/eras/${era.slug}/`)}>走进这一馆（{getPeopleByEra(era.id).length} 人）→</a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">BENTO ARCHIVE · 年代花信拼盘</p>
+          <h2>五个年代，五种盛放的表情</h2>
+        </div>
+        <p>泡沫全盛期是本馆的心脏，战后银幕与平成流金是它舒展的花瓣。</p>
+      </div>
+      <div class="bento-eras">
+        {bentoEras.map(({ era, span }) => (
+          <a
+            class={`bento-card b-span-${span} reveal`}
+            href={withBase(`/eras/${era.slug}/`)}
+            style={`--bc-accent:${era.accent};`}
+          >
+            <div class="bento-top">
+              <span class="bento-year mono">{era.years[0]}–{era.years[1]} · {getPeopleByEra(era.id).length} 人入藏</span>
+              <span class="bento-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="bento-art"><FlowerArt flower={era.flower} a={era.accent} b={era.secondary} c={era.secondary} /></div>
+            <div class="bento-body">
+              <h3>{era.nameZh}</h3>
+              <p class="bento-ja">{era.nameJa}</p>
+              <p class="bento-epi">{era.epigraph}</p>
+              <div class="bento-names">
+                {getPeopleByEra(era.id).slice(0, span === 4 ? 6 : 3).map((p) => <span class="bento-name-chip">{p.nameZh}</span>)}
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">RESONANCE · 共通的词，各异的花期</p>
+          <h2>同一种心动，跨越年代回响</h2>
+        </div>
+        <p>「清冽」在 1953 年的原节子身上是一种端庄，在 1987 年的中森明菜身上却是一团冷火。</p>
+      </div>
+      <div class="resonance-grid">
+        {resonanceGroups.map(({ tag, items }) => (
+          <div class="resonance-card reveal">
+            <div class="resonance-head">
+              <h3>{tag.label}</h3>
+              <span class="mono muted small">{items.length} 枚切片</span>
+            </div>
+            <p>{tag.hint}</p>
+            <div class="resonance-list">
+              {items.map((p) => {
+                const era = getEra(p.eraId);
+                return (
+                  <a class="resonance-pill" href={withBase(`/people/${p.slug}/`)} style={`--pill-color:${era.accent}`}>
+                    <i></i><span>{p.nameZh}</span><small>{era.years[0]}s</small>
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">SELECTED PLATES · 精选盛放卡</p>
+          <h2>六张面孔，开启花鉴</h2>
+        </div>
+        <a class="btn btn-ghost" href={withBase('/archive/')}>进入完整档案库 →</a>
+      </div>
+      <div class="people-grid">
+        {curated.map((person, index) => <PersonCard person={person} index={index} />)}
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-film-panel]'));
+      panels.forEach((panel) => {
+        const open = () => {
+          panels.forEach((p) => p.classList.toggle('is-open', p === panel));
+        };
+        panel.addEventListener('click', (e) => {
+          if ((e.target as HTMLElement).closest('a')) return;
+          open();
+        });
+        panel.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+        });
+      });
+    })();
+  </script>
+</BaseLayout>
