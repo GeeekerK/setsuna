@@ -379,7 +379,7 @@ p { margin: 0; }
 .palette-dots i { width: 11px; height: 11px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, 0.1); box-shadow: 0 1px 2px rgba(0,0,0,0.12); }
 
 .photo-frame { margin: 0; height: 100%; }
-.photo-frame img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; display: block; }
+.photo-frame img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; display: block; }
 .photo-caption { font-size: 12px; color: var(--muted); padding: 8px 2px 0; line-height: 1.6; }
 
 /* ---------- Person cards (Claude soft rounded cards) ---------- */
