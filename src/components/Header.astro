@@ -1,0 +1,48 @@
+---
+import { withBase } from '../lib/url';
+import { SITE_META } from '../lib/site';
+
+const current = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const items = [
+  { href: '/', label: '花鉴总览' },
+  { href: '/archive/', label: '盛放档案' },
+  { href: '/timeline/', label: '巅峰纪年' },
+  { href: '/about/', label: '物哀与采风' },
+];
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href={withBase('/')} aria-label={`${SITE_META.fullTitle} 首页`}>
+      <span class="brand-seal" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9">
+          {Array.from({ length: 5 }, (_, i) => (
+            <path
+              d="M16 5 C20 9, 20 13, 16 16 C12 13, 12 9, 16 5 Z"
+              transform={`rotate(${i * 72} 16 16)`}
+            />
+          ))}
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>{SITE_META.brand}</strong>
+        <small>日本盛放图鉴 · 1950–2018</small>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航">
+      {items.map((item) => {
+        const target = (withBase(item.href).replace(/\/+$/, '') || '/');
+        const isActive = item.href === '/' ? current === target : current === target || current.startsWith(target + '/');
+        return <a href={target} class={isActive ? 'active' : ''} aria-current={isActive ? 'page' : undefined}>{item.label}</a>;
+      })}
+    </nav>
+
+    <div class="header-actions">
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="切换米白与月夜主题" title="切换：米白纸面 / 月夜暗房">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span class="theme-label">月夜</span>
+      </button>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,35 @@
+---
+import { withBase } from '../lib/url';
+import { SITE_META } from '../lib/site';
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top-cta">
+      <div>
+        <p class="eyebrow">CALL FOR BLOOMS · 邀君共同采风</p>
+        <h3 class="serif">美因共同凝视而延长它的花期。</h3>
+        <p class="muted">发现遗漏的时代面孔？手上有开放许可的史料影像？欢迎向花鉴投来一枝花。</p>
+      </div>
+      <a class="btn btn-primary" href={SITE_META.issuesUrl} target="_blank" rel="noopener noreferrer">去 GitHub 提名与补充 ↗</a>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand serif">{SITE_META.epigraph}</p>
+        <p class="muted small">
+          {SITE_META.fullTitle} 是非商业策展档案，专注记录日本在战后 1949 年之后至令和改元前（1950–2018）出名女性的巅峰盛放切片。只写巅峰，不展现人生后期，也不做美貌打分。
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href={withBase('/about/#copyright')}>版权与下架说明</a>
+        <a href={withBase('/about/#contribute')}>如何参与采风</a>
+        <a href={SITE_META.repoUrl} target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a>
+        <a href="https://r2.cloudflare.com" target="_blank" rel="noopener noreferrer">媒体托管 · Cloudflare R2</a>
+      </div>
+    </div>
+    <div class="footer-bottom mono">
+      <span>CODE: MIT · CURATORIAL TEXT: CC BY 4.0</span>
+      <span>MEDIA: 版权归原权利人，或依各图 CC 许可标注使用</span>
+    </div>
+  </div>
+</footer>

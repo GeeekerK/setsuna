@@ -1,0 +1,70 @@
+---
+import type { Person, Era } from '../lib/archive';
+import type { MediaItemData } from '../lib/media';
+import { isHostable, resolveMediaSrc, resolveSrcSet } from '../lib/media';
+import FlowerArt from './FlowerArt.astro';
+
+export interface Props {
+  person: Person;
+  era: Era;
+  media?: MediaItemData;
+  eager?: boolean;
+  note?: boolean;
+}
+
+const { person, era, media, eager = false, note = true } = Astro.props;
+const hostable = media ? isHostable(media) : false;
+const src = media && hostable ? resolveMediaSrc(media, 960) : null;
+const srcset = media && hostable ? resolveSrcSet(media) : undefined;
+const code = person.slug.slice(0, 4).toUpperCase();
+const plateName = person.nameZh.replace(/（.*?）/g, '');
+const FLOWER_SHORT: Record<string, string> = {
+  sakura: '夜樱', camellia: '山茶', magnolia: '白木兰', iris: '菖蒲',
+  rose: '玫瑰', dahlia: '大丽花', wattle: '含羞草', chamomile: '洋甘菊',
+};
+const flowerShort = FLOWER_SHORT[person.flower] ?? era.flowerLabel.replace(/（.*?）/g, '');
+---
+
+<div class="portrait-box" style={`--era-accent:${era.accent};--era-paper:${era.paper};--era-secondary:${era.secondary};`}>
+  {src && media ? (
+    <figure class="photo-frame">
+      <img
+        src={src}
+        srcset={srcset}
+        sizes="(max-width: 720px) 92vw, (max-width: 1100px) 45vw, 380px"
+        alt={`${person.nameZh} 于 ${media.year ?? ''} 年的肖像/剧照`}
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+        width="960"
+        height="1280"
+      />
+      {note && <figcaption class="photo-caption">{media.caption}</figcaption>}
+    </figure>
+  ) : (
+    <div class="specimen-plate" aria-label={`${person.nameZh} 花谱象征卡（授权肖像待入藏）`}>
+      <div class="specimen-topline">
+        <span class="mono">HERBARIUM · {code}</span>
+        <span>{person.peakYears[0]}–{person.peakYears[1]}</span>
+      </div>
+      <div class="specimen-art">
+        <FlowerArt
+          flower={person.flower}
+          a={person.palette[0]}
+          b={person.palette[1]}
+          c={person.palette[2]}
+        />
+      </div>
+      <div class="specimen-vertical">
+        <span class="specimen-name">{plateName}</span>
+        <span class="specimen-flower">{flowerShort}</span>
+      </div>
+      <div class="specimen-seal" aria-hidden="true">刹那</div>
+      <div class="specimen-bottom">
+        <span class="palette-dots" aria-label="时代配色">
+          {person.palette.map((c) => <i style={`background:${c}`}></i>)}
+        </span>
+        <span class="specimen-status">{hostable ? '' : '花谱版画 · 待授权原片入藏'}</span>
+      </div>
+    </div>
+  )}
+</div>

@@ -1,0 +1,57 @@
+---
+import { getEra, findCoverMedia, TAG_MAP, CATEGORY_LABELS, type Person } from '../lib/archive';
+import { withBase } from '../lib/url';
+import BotanicalPortrait from './BotanicalPortrait.astro';
+
+export interface Props {
+  person: Person;
+  index?: number;
+  eager?: boolean;
+  reveal?: boolean;
+}
+
+const { person, index, eager = false, reveal = true } = Astro.props;
+const era = getEra(person.eraId);
+const cover = findCoverMedia(person);
+const no = index !== undefined ? String(index + 1).padStart(2, '0') : person.slug.slice(0, 4).toUpperCase();
+const searchText = [person.nameZh, person.nameOriginal, person.nameEn, person.aliases.join(' '), person.birthPlace].join(' ').toLowerCase();
+---
+
+<article
+  class={`person-card${reveal ? ' reveal' : ''}`}
+  data-era={person.eraId}
+  data-category={person.category}
+  data-tags={person.aestheticTags.join(',')}
+  data-name={searchText}
+  data-peak-start={person.peakYears[0]}
+  data-peak-end={person.peakYears[1]}
+  data-featured={person.featured ? '1' : '0'}
+  style={`--card-accent:${era.accent};--card-secondary:${era.secondary};`}
+>
+  <a class="card-link" href={withBase(`/people/${person.slug}/`)}>
+    <div class="card-topmeta mono">
+      <span>PLATE NO.{no}</span>
+      <span class="card-era-badge">{era.years[0]}–{era.years[1]}</span>
+      <span>{person.peakYears[0]}–{String(person.peakYears[1]).slice(2)}</span>
+    </div>
+    <div class="card-visual-wrap">
+      <BotanicalPortrait person={person} era={era} media={cover} eager={eager} note={false} />
+      <div class="card-hover-chip">查看盛放切片 ↗</div>
+    </div>
+    <div class="card-body">
+      <div class="card-titles">
+        <h3>{person.nameZh}</h3>
+        <p class="name-en">{person.nameEn}</p>
+      </div>
+      <p class="card-jp mono">{person.nameOriginal} · PEAK {person.peakYears[0]}–{person.peakYears[1]}</p>
+      <p class="card-oneline">{person.oneLine}</p>
+      <div class="tag-row" aria-label="美的坐标标签">
+        {person.aestheticTags.slice(0, 3).map((t) => TAG_MAP[t] && <span class="tag-chip">{TAG_MAP[t].label}</span>)}
+      </div>
+      <div class="card-footerline">
+        <span>{CATEGORY_LABELS[person.category]}</span>
+        <span class="read-more">入藏细看 →</span>
+      </div>
+    </div>
+  </a>
+</article>
