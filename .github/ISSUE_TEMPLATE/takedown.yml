@@ -1,0 +1,52 @@
+name: ⚖️ 版权 / 肖像下架申请（Takedown）
+description: 权利人、被拍摄者本人或代理人申请撤下图片、文字或链接（承诺 24–48 小时内处理）
+title: "[下架申请] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        《刹那 · Setsuna》是非商业文化档案项目，尊重每一位被记录者与创作者的权益。
+        收到完整通知后，维护者承诺在 **24–48 小时内** 下架对应图片并删除 Cloudflare R2 存储对象，重新部署上线。
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: 您的身份
+      options:
+        - 被拍摄者本人
+        - 摄影师 / 摄影版权方
+        - 事务所 / 片厂 / 唱片公司 / 经纪机构
+        - 上述主体的合法授权代理人
+        - 其他关心版权的访客
+    validations:
+      required: true
+
+  - type: input
+    id: page
+    attributes:
+      label: 涉及的页面 URL 或人物姓名
+      placeholder: https://geeekerk.github.io/setsuna/people/.../
+    validations:
+      required: true
+
+  - type: textarea
+    id: content
+    attributes:
+      label: 希望下架的具体内容（图片文件名/对象键/某段文字/外部链接）
+    validations:
+      required: true
+
+  - type: textarea
+    id: proof
+    attributes:
+      label: 权利说明或可核实凭据
+      description: 可附来源链接、版权归属页、授权关系说明。请勿在此公开个人身份证件等敏感隐私，敏感材料可由维护者另行提供私下联系方式。
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: 可联系到您的邮箱或方式（便于确认与反馈处理结果）
+    validations:
+      required: false

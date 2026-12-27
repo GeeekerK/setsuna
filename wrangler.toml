@@ -1,0 +1,10 @@
+name = "setsuna"
+compatibility_date = "2026-12-27"
+workers_dev = false
+
+# 图片与多媒体统一存放在 Cloudflare R2，代码仓库只保存元数据与处理脚本。
+# 正式环境请给 bucket 绑定自定义域名（例如 media.yourdomain.com），写入 PUBLIC_MEDIA_BASE_URL。
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "setsuna-media"
+preview_bucket_name = "setsuna-media-dev"

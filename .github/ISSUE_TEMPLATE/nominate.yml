@@ -1,0 +1,94 @@
+name: 🌸 提名日本盛放人物
+description: 推荐一位 1950–2018 年间巅峰盛放的日本女性（只记盛放，不问迟暮）
+title: "[人物提名] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢采诗！提名前请确认：本档案**只限定日本**、只记录 **1950–2018 巅峰年份窗口**（战后 1949 后至 2019 改元令和前）的盛放切片，**不写人生后期、不做衰老对照**。
+
+  - type: input
+    id: name
+    attributes:
+      label: 中文名与日文原名
+      placeholder: 例如：松坂庆子 / 松坂 慶子
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 身份类别
+      options:
+        - 银幕与电视女优（actress）
+        - 歌手与偶像（idol）
+    validations:
+      required: true
+
+  - type: input
+    id: peak
+    attributes:
+      label: 巅峰年份区间（1950–2018 内）
+      description: 注意是“最盛放的年份区间”，不是出生年份；例如 [1978, 1985]。
+      placeholder: "[1978, 1985]"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: era
+    attributes:
+      label: 建议归入的年代篇章
+      options:
+        - 战后银幕黎明 postwar-golden（1950–1959）
+        - 高速成长与银幕群星 seichou-screen（1960–1973）
+        - 歌谣黄金与明星诞生 idol-kayo（1972–1980）
+        - 泡沫经济全盛与霓虹顶峰 bubble-apex（1980–1991）
+        - 平成流金至令和门前 heisei-shimmer（1992–2018）
+    validations:
+      required: true
+
+  - type: textarea
+    id: works
+    attributes:
+      label: 至少 2 部巅峰期代表作（含年份）
+      description: 作品年份必须落在上面填写的巅峰区间内。
+      placeholder: |
+        1. 1982《…》
+        2. 1985《…》
+    validations:
+      required: true
+
+  - type: textarea
+    id: milestones
+    attributes:
+      label: 至少 3 个巅峰期高光时刻（含年份与来源）
+      placeholder: |
+        1. 1982 …（附来源链接）
+        2. 1983 …（附来源链接）
+        3. 1985 …（附来源链接）
+    validations:
+      required: true
+
+  - type: textarea
+    id: aesthetic
+    attributes:
+      label: 美的坐标（气质标签）与一句话判词
+      description: 可选标签：清冽 / 明艳 / 英气 / 明朗 / 空灵 / 哀愁感 / 雕塑感 / 典雅 / 松弛 / 摩登 / 生命力 / 温婉。
+      placeholder: 标签：明艳、生命力；判词：……
+    validations:
+      required: true
+
+  - type: textarea
+    id: license-media
+    attributes:
+      label: 开放授权或已获授权肖像线索（可选）
+      description: 仅接受 CC0 / Public Domain / CC BY / CC BY-SA 或权利人明确授权的图片链接。普通剧照/杂志图/图库照片请勿贴，本馆不会上传或热链。
+      placeholder: 例如 Wikimedia Commons 上的 CC BY-SA 图片页面链接；没有可留空，前台会使用原创花谱版画。
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认策展规则
+      options:
+        - label: 我确认提名范围仅限日本，巅峰窗口位于 1950–2018，且本次提名只讨论她盛放时期的美，不涉及人生后期。
+          required: true

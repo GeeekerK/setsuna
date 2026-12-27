@@ -1,0 +1,27 @@
+刹那 · Setsuna｜刹那花鉴 — 许可与版权说明
+===========================================
+
+1. 代码（Software / Source Code）
+   - 适用许可：MIT License（完整条款见同目录 LICENSE 文件）。
+
+2. 原创策展文字（Original Curatorial Text）
+   - 范围：由项目贡献者撰写的 `summary`、`eraContext`、`oneLine`、`works[].note`、
+     `milestones[].note`、`src/data/eras.json` 中的策展文案及 `docs/` 说明文档。
+   - 适用许可：Creative Commons Attribution 4.0 International (CC BY 4.0)
+     https://creativecommons.org/licenses/by/4.0/
+   - 引用时请署名「刹那 · Setsuna 贡献者」并附上原始页面或仓库链接。
+
+3. 人物照片、剧照与外部多媒体（Photographs & Third-party Media）
+   - 所有照片、剧照、唱片封面及其他第三方影像的著作权与肖像权，归原摄影师、
+     制片厂、唱片公司、经纪事务所或其他合法权利人所有。
+   - 第三方影像不适用本仓库的 MIT 或 CC BY 4.0 许可。每张展示的图片必须附带
+     独立的授权/开放许可标注（`license.spdx`、`license.label`、`holder`）。
+   - 仅记录出处（`reference-only`）或待确认（`pending`）的影像绝不上传至
+     Cloudflare R2，也不在页面上热链展示。
+
+4. 下架机制（Takedown Policy）
+   - 若您是被拍摄者本人、版权方或授权代理人，认为站内任何内容侵犯权益，
+     请通过 GitHub Issues 提交「版权 / 肖像下架申请」（Takedown）：
+     https://github.com/GeeekerK/setsuna/issues/new/choose
+   - 维护者承诺在收到完整通知后 24–48 小时内移除对应页面图片、R2 存储对象
+     及相关引用链接。

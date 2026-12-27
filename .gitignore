@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.astro/
+.cache/
+.wrangler/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# 原始图片暂存目录：原始大图不入 Git 仓库，处理后上传 Cloudflare R2
+media-inbox/*
+!media-inbox/README.md
+
+# 未配置 R2 时的本地预览图（也不入仓库）
+public/media-preview/

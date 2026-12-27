@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 阅读《采风手册》（收录口径与标签表）
+    url: https://github.com/GeeekerK/setsuna/blob/main/docs/CURATION.md
+    about: 投稿前请先确认时间窗口、类别与标签规则。
+  - name: Cloudflare R2 图片托管指南
+    url: https://github.com/GeeekerK/setsuna/blob/main/docs/R2-SETUP.md
+    about: 了解为什么本站不上传未授权照片、如何贡献开放授权肖像。
