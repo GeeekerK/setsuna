@@ -1,0 +1,99 @@
+{
+  "slug": "matsushima-nanako",
+  "nameZh": "松岛菜菜子",
+  "nameOriginal": "松嶋 菜々子",
+  "nameEn": "Nanako Matsushima",
+  "aliases": [
+    "まつしま ななこ",
+    "マツナナ"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1973-10-13",
+  "birthPlace": "东京都世田谷区",
+  "peakYears": [
+    1998,
+    2000
+  ],
+  "roles": [
+    "电视剧演员"
+  ],
+  "flower": "dahlia",
+  "featured": true,
+  "order": 20,
+  "oneLine": "高挑挺拔的黑长直女神——既能是严厉温柔的老师，也能是精致的银座女强人。",
+  "summary": "松岛菜菜子以 171cm 的模特身高、光滑笔直的黑长发与端庄大气的五官，成为 1998–2000 年日本连续剧女王。她主演《麻辣教师 GTO》中的冬月梓清纯干练，又凭《魔女的条件》（1999）大胆演绎冲破世俗禁忌的师生恋女主，随后在《大和抚子》（2000）中刻画虚荣又坚强的都市女性，每部都是现象级收视话题。",
+  "eraContext": "1990 年代末日本职业女性大量进入社会主力层，“女强人”形象不再被丑化，而是被赋予魅力光环。松岛菜菜子凌厉而端正的眉眼、修长脖颈与利落职业套装，恰好承载了平成职场女性对“独立、优雅、有主见”的全部向往。",
+  "aestheticTags": [
+    "mingyan",
+    "yingqi",
+    "modeng"
+  ],
+  "palette": [
+    "#171e2e",
+    "#d9c8b4",
+    "#a23b3b"
+  ],
+  "works": [
+    {
+      "year": 1998,
+      "title": "《麻辣教师 GTO》（GTO）",
+      "type": "电视剧",
+      "note": "富士台月九主演饰冬月梓，与反町隆史共演校园名剧。"
+    },
+    {
+      "year": 1999,
+      "title": "《魔女的条件》",
+      "type": "电视剧",
+      "note": "TBS 主演饰高中教师广濑未知，引发全社会热烈讨论。"
+    },
+    {
+      "year": 2000,
+      "title": "《大和抚子》（やまとなでしこ）",
+      "type": "电视剧",
+      "note": "富士台月九主演，演绎外表优雅内心好强的东京女性。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1998,
+      "title": "主演《GTO》热播",
+      "note": "知性干净的老师形象一炮而红，成为新一代国民女神。"
+    },
+    {
+      "year": 1999,
+      "title": "主演《魔女的条件》引发社会现象",
+      "note": "主题曲与剧情双双成为年度记忆。"
+    },
+    {
+      "year": 2000,
+      "title": "主演《大和抚子》继续高收视",
+      "note": "展现职场女性复杂而迷人的野心与柔软。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1999 年巅峰期电视剧肖像索引",
+      "year": 1999,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B6%8B%E8%8F%9C%E3%80%85%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E6%9D%BE%E5%B2%9B%E8%8F%9C%E8%8F%9C%E5%AD%90%20%E9%AD%94%E5%A5%B3%E7%9A%84%E6%9D%A1%E4%BB%B6%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "松嶋菜々子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B6%8B%E8%8F%9C%E3%80%85%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

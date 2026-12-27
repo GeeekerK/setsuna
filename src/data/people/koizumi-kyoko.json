@@ -1,0 +1,94 @@
+{
+  "slug": "koizumi-kyoko",
+  "nameZh": "小泉今日子",
+  "nameOriginal": "小泉 今日子",
+  "nameEn": "Kyoko Koizumi",
+  "aliases": [
+    "こいずみ きょうこ",
+    "キョンキョン"
+  ],
+  "eraId": "bubble-apex",
+  "category": "idol",
+  "countryLabel": "日本",
+  "born": "1966-02-04",
+  "birthPlace": "神奈川县厚木市",
+  "peakYears": [
+    1983,
+    1991
+  ],
+  "roles": [
+    "歌手",
+    "演员"
+  ],
+  "flower": "rose",
+  "featured": false,
+  "order": 14,
+  "oneLine": "猫一般的松弛与狡黠——她让“不完美的时髦”变得无比迷人。",
+  "summary": "小泉今日子（Kyoko Koizumi）从综艺感十足的“天然系”少女偶像起步，凭借慵懒独特的声线与极具都市审美直觉的音乐企划，在 1980 年代中后期走出一条完全不同于“王道偶像”的路线。《木枯らしに抱かれて》与《夜明けのMEW》等单曲兼具流行度与都会情调，而她率真随性的穿搭也深刻影响了泡沫期少女的时尚品味。",
+  "eraContext": "1980 年代后半的东京原宿、代官山与六本木士绅化夜生活交织出多元亚文化。小泉今日子的美带着一点点淘气、一点点慵懒的“松弛感（抜け感）”：宽松廓形针织衫、复古圆框墨镜、凌乱却有型的短发——她用不刻意讨好镜头的态度，预言了后来平成时尚的真谛。",
+  "aestheticTags": [
+    "songchi",
+    "modeng",
+    "mingyan"
+  ],
+  "palette": [
+    "#c46b5b",
+    "#3e4d59",
+    "#efe3d2"
+  ],
+  "works": [
+    {
+      "year": 1986,
+      "title": "《木枯らしに抱かれて》",
+      "type": "单曲唱片",
+      "note": "初冬氛围浓郁的抒情名曲，至今仍是日本卡拉OK经典曲目。"
+    },
+    {
+      "year": 1986,
+      "title": "《夜明けのMEW》",
+      "type": "单曲唱片",
+      "note": "展现都会黎明前浪漫朦胧感的代表曲。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1983,
+      "title": "以鲜明个性在综艺与歌坛走红",
+      "note": "“Kyokyon”昵称风靡全国，标志非传统叛逆偶像路线成功。"
+    },
+    {
+      "year": 1986,
+      "title": "推出多首都会风格热曲",
+      "note": "音乐审美向都市流行与时尚生活方式深度融合。"
+    },
+    {
+      "year": 1991,
+      "title": "完成向都会轻熟风格的蜕变",
+      "note": "为即将开启的平成时代奠定“独立都会女性”审美基调。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1986 年前后唱片视觉肖像索引",
+      "year": 1986,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E4%BB%8A%E6%97%A5%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%B0%8F%E6%B3%89%E4%BB%8A%E6%97%A5%E5%AD%90%20%E6%9C%A8%E6%9E%AF%E3%82%89%E3%81%97%E3%81%AB%E6%8A%B1%E3%81%8B%E3%82%8C%E3%81%A6%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "小泉今日子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E4%BB%8A%E6%97%A5%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

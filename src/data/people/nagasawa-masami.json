@@ -1,0 +1,101 @@
+{
+  "slug": "nagasawa-masami",
+  "nameZh": "长泽雅美",
+  "nameOriginal": "長澤 まさみ",
+  "nameEn": "Masami Nagasawa",
+  "aliases": [
+    "ながさわ まさみ",
+    "まーちゃん",
+    "东宝甜心"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1987-06-03",
+  "birthPlace": "静冈县磐田市",
+  "peakYears": [
+    2004,
+    2010
+  ],
+  "roles": [
+    "电影演员",
+    "电视剧演员"
+  ],
+  "flower": "magnolia",
+  "featured": true,
+  "order": 22,
+  "oneLine": "穿过操场跑道直奔向你——“东宝甜心”最灿烂明亮的夏天。",
+  "summary": "长泽雅美 12 岁获东宝灰姑娘选拔最高奖，2004 年主演《在世界中心呼唤爱》中以纯净清透的表演征服观众，成为“东宝甜心”的代名词。她的笑容极具感染力，高挺鼻梁与圆润眼型兼具少女感与知性美；2007 年主演《求婚大作战》更是把青涩懵懂的初恋情绪定格成一代人的青春回忆。",
+  "eraContext": "2000 年代日本影视进入“应援文化”与“纯爱电影”高峰，长泽雅美的美带有强烈的夏日、制服与运动场气息：微微晒成小麦色的健康肌肤、随风飘动的短发或高马尾、笑起来露出的整齐牙齿。她代表着一种阳光、正直、让人想要一起努力生活的明亮力量。",
+  "aestheticTags": [
+    "minglang",
+    "wenrou",
+    "rensheng"
+  ],
+  "palette": [
+    "#7fb5d9",
+    "#ffffff",
+    "#e8a38c"
+  ],
+  "works": [
+    {
+      "year": 2004,
+      "title": "《在世界中心呼唤爱》（世界の中心で、愛をさけぶ）",
+      "type": "电影",
+      "note": "行定勋执导，饰身患绝症的少女广濑亚纪，获得多项演技奖项肯定。"
+    },
+    {
+      "year": 2007,
+      "title": "《求婚大作战》（プロポーズ大作戦）",
+      "type": "电视剧",
+      "note": "富士台月九主演饰吉田礼，与山下智久共演穿越初恋神剧。"
+    },
+    {
+      "year": 2010,
+      "title": "《月之恋人》（月の恋人）",
+      "type": "电视剧",
+      "note": "主演职场女性二木玲子，展现更成熟的都会气质。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 2004,
+      "title": "主演《在世界中心呼唤爱》",
+      "note": "清澈感与细腻演技获日本电影学院奖最佳女配角等荣誉。"
+    },
+    {
+      "year": 2007,
+      "title": "主演《求婚大作战》大热",
+      "note": "“礼”一角成为平成青春校园剧不可磨灭的符号。"
+    },
+    {
+      "year": 2010,
+      "title": "担纲《月之恋人》女主",
+      "note": "从国民初恋少女平滑过渡至成熟都会女性形象。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "2004–2007 年巅峰期肖像索引",
+      "year": 2007,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%BE%A4%E3%81%BE%E3%81%95%E3%81%BF",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E9%95%BF%E6%B3%BD%E9%9B%85%E7%BE%8E%20%E4%B8%96%E7%95%8C%E3%81%AE%E4%B8%AD%E5%BF%83%E3%81%A7%E6%84%9B%E3%82%92%E3%81%95%E3%81%91%E3%81%B6%202004%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "長澤まさみ（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%BE%A4%E3%81%BE%E3%81%95%E3%81%BF"
+    }
+  ],
+  "verification": "curated-draft"
+}

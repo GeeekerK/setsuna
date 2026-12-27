@@ -1,0 +1,100 @@
+{
+  "slug": "kitagawa-keiko",
+  "nameZh": "北川景子",
+  "nameOriginal": "北川 景子",
+  "nameEn": "Keiko Kitagawa",
+  "aliases": [
+    "きたがわ けいこ",
+    "豪门千金脸"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1986-08-22",
+  "birthPlace": "东京都",
+  "peakYears": [
+    2011,
+    2016
+  ],
+  "roles": [
+    "电影演员",
+    "电视剧演员"
+  ],
+  "flower": "camellia",
+  "featured": false,
+  "order": 24,
+  "oneLine": "端正到近乎完美的骨相，天生就适合银幕顶灯与豪门洋装。",
+  "summary": "北川景子以高挺笔直的鼻梁、深邃而立体的眼窝与线条分明的下颌线，成为平成后期“骨相美人”的代表。她在 2011 年主演根据矢泽爱同名漫画改编的电影《天堂之吻》，又主演推理剧《推理要在晚餐后》饰演聪慧的千金刑警；2016 年主演电视剧《卖房子的女人》，凭雷厉风行的“三轩家万智”一角再创收视口碑高峰。",
+  "eraContext": "2010 年代日本社会审美愈发看重“知性”与“自律感”，北川景子精致利落的面部折叠度、干净利落的盘发或锁骨短发，完美契合独立、果断、专业能力强的都市精英女性形象。她的美有一种大理石雕塑般的秩序感，冷艳却不失华丽。",
+  "aestheticTags": [
+    "dianya",
+    "yingqi",
+    "modeng"
+  ],
+  "palette": [
+    "#e6c6b5",
+    "#2d2a3e",
+    "#b08d57"
+  ],
+  "works": [
+    {
+      "year": 2011,
+      "title": "《天堂之吻》（Paradise Kiss）",
+      "type": "电影",
+      "note": "主演追梦少女早坂紫，华服造型展现模特般的比例。"
+    },
+    {
+      "year": 2011,
+      "title": "《推理要在晚餐后》（謎解きはディナーのあとで）",
+      "type": "电视剧",
+      "note": "富士台月九主演，饰演毒舌又可爱的富家千金刑警宝生丽子。"
+    },
+    {
+      "year": 2016,
+      "title": "《卖房子的女人》（家売るオンナ）",
+      "type": "电视剧",
+      "note": "主演最强房产销售员三轩家万智，演技与气场全开。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 2011,
+      "title": "主演《天堂之吻》与月九推理剧",
+      "note": "时尚大片感与优雅千金感在同一年双线绽放。"
+    },
+    {
+      "year": 2011,
+      "title": "确立优雅知性女演员定位",
+      "note": "端正明艳的五官条件成为时尚杂志封面常客。"
+    },
+    {
+      "year": 2016,
+      "title": "主演《卖房子的女人》大热",
+      "note": "展现成熟女性的果敢魄力与利落英气。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "2011–2016 年巅峰期肖像索引",
+      "year": 2011,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B7%9D%E6%99%AF%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%8C%97%E5%B7%9D%E6%99%AF%E5%AD%90%20%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9%E3%83%BB%E3%82%AD%E3%82%B9%202011%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "北川景子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B7%9D%E6%99%AF%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

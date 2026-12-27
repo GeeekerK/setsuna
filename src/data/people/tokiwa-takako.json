@@ -1,0 +1,94 @@
+{
+  "slug": "tokiwa-takako",
+  "nameZh": "常盘贵子",
+  "nameOriginal": "常盤 貴子",
+  "nameEn": "Takako Tokiwa",
+  "aliases": [
+    "ときわ たかこ",
+    "日剧女王"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1972-04-30",
+  "birthPlace": "神奈川县横滨市",
+  "peakYears": [
+    1995,
+    1999
+  ],
+  "roles": [
+    "电视剧演员",
+    "电影演员"
+  ],
+  "flower": "camellia",
+  "featured": false,
+  "order": 19,
+  "oneLine": "眉眼间自带忧郁诗意的“日剧女王”，让人相信平行时空里真有永恒的爱。",
+  "summary": "常盘贵子以独特的“知性忧郁”气质统治了 1990 年代中后期日本电视剧荧幕。她在《恋人啊》（1995）中饰演感情细腻而纠结的都市女性，又跨越国界与张国荣合作出演陈可辛监制的爱情电影《星月童话》（1999），以精致的日系面孔与内敛的眼神戏在东亚影视市场留下深刻印记。",
+  "eraContext": "1990 年代后期亚洲电视剧与电影跨国流通加速，常盘贵子纤细修长的眉眼、自带书卷气的沉静神态，完美契合当时都市青年崇尚“含蓄、宿命感与灵魂共鸣”的爱情观。她的造型极少繁复修饰，简单的黑发、素色针织衫与风衣就构成无可替代的气质。",
+  "aestheticTags": [
+    "wenrou",
+    "aiyu",
+    "qinglie"
+  ],
+  "palette": [
+    "#8f4f5c",
+    "#d8cbb8",
+    "#2d2c33"
+  ],
+  "works": [
+    {
+      "year": 1995,
+      "title": "《恋人啊》（恋人よ）",
+      "type": "电视剧",
+      "note": "富士台月九档纯爱剧，展现细腻动人的都市情感纠葛。"
+    },
+    {
+      "year": 1999,
+      "title": "《星月童话》",
+      "type": "电影",
+      "note": "与张国荣合作出演跨国爱情电影，成为亚洲影迷共同记忆。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1995,
+      "title": "主演《恋人啊》获高度人气",
+      "note": "以细腻忧郁的表演确立“知性日剧女王”地位。"
+    },
+    {
+      "year": 1996,
+      "title": "持续担纲电视剧黄金档女主角",
+      "note": "演技自然流畅，收视号召力强劲。"
+    },
+    {
+      "year": 1999,
+      "title": "主演跨国电影《星月童话》",
+      "note": "将日系清冷气质带入华语及亚洲电影市场。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1995–1999 年巅峰期肖像索引",
+      "year": 1995,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9B%A4%E8%B2%B4%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%B8%B8%E7%9B%98%E8%B4%B5%E5%AD%90%20%E6%98%9F%E6%9C%88%E7%AB%A5%E8%A9%B1%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "常盤貴子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E7%9B%A4%E8%B2%B4%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

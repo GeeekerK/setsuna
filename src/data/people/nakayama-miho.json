@@ -1,0 +1,95 @@
+{
+  "slug": "nakayama-miho",
+  "nameZh": "中山美穗",
+  "nameOriginal": "中山 美穂",
+  "nameEn": "Miho Nakayama",
+  "aliases": [
+    "なかやま みほ",
+    "ミポリン",
+    "平成歌姬"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1970-03-01",
+  "birthPlace": "东京都小金井市",
+  "peakYears": [
+    1992,
+    1996
+  ],
+  "roles": [
+    "电影演员",
+    "歌手"
+  ],
+  "flower": "iris",
+  "featured": false,
+  "order": 17,
+  "oneLine": "雪原上那一声呼喊——清冷、克制，眼里却盛满整片深海的思念。",
+  "summary": "中山美穗早年以偶像歌手身份走红，后与 WANDS 合唱单曲《世界中の誰よりきっと》（1992）创下百万销量。而她真正的银幕加冕之作是 1995 年岩井俊二执导的电影《情书》（Love Letter）：她一人分饰渡边博子与藤井树两角，以近乎素颜的清透妆容和极具层次的眼神戏，把暗恋与失去演绎成亚洲影迷心中永恒的经典。",
+  "eraContext": "1990 年代中期泡沫已破，日本社会从喧嚣狂热转向内敛怀旧与自我审视，岩井俊二镜头下逆光、过曝、浅景深与小樽雪景成为时代视觉语言。中山美穗纤细柔和的轮廓与清冷疏离的眼神，正好承载了这一时期“低饱和度、克制情绪”的平成美学巅峰。",
+  "aestheticTags": [
+    "qinglie",
+    "wenrou",
+    "kongling"
+  ],
+  "palette": [
+    "#ffffff",
+    "#7f9db9",
+    "#384454"
+  ],
+  "works": [
+    {
+      "year": 1992,
+      "title": "《世界中の誰よりきっと》",
+      "type": "单曲唱片",
+      "note": "热门合唱单曲，旋律传唱度极高。"
+    },
+    {
+      "year": 1995,
+      "title": "《情书》（Love Letter）",
+      "type": "电影",
+      "note": "岩井俊二执导，饰渡边博子与少年藤井树的同名少女，成为亚洲纯爱电影标杆。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1992,
+      "title": "热门单曲销量破百万",
+      "note": "歌唱事业在 90 年代初达到大众热度峰值。"
+    },
+    {
+      "year": 1995,
+      "title": "主演岩井俊二《情书》",
+      "note": "银幕形象完成从甜美偶像到清冷文艺女主的升华。"
+    },
+    {
+      "year": 1996,
+      "title": "凭《情书》获电影大奖最佳女主角",
+      "note": "获得日本电影学院奖最优秀主演女优赏，演技获得权威加冕。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1995 年《情书》时期剧照索引",
+      "year": 1995,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%BE%8E%E7%A9%82",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E4%B8%AD%E5%B1%B1%E7%BE%8E%E7%A9%97%20Love%20Letter%201995%20%E5%B0%8F%E6%A8%BD%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "中山美穂（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%BE%8E%E7%A9%82"
+    }
+  ],
+  "verification": "curated-draft"
+}

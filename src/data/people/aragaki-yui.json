@@ -1,0 +1,102 @@
+{
+  "slug": "aragaki-yui",
+  "nameZh": "新垣结衣",
+  "nameOriginal": "新垣 結衣",
+  "nameEn": "Yui Aragaki",
+  "aliases": [
+    "あらがき ゆい",
+    "ガッキー",
+    "Gakki"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1988-06-11",
+  "birthPlace": "冲绳县那霸市",
+  "peakYears": [
+    2007,
+    2016
+  ],
+  "roles": [
+    "电视剧演员",
+    "电影演员",
+    "歌手"
+  ],
+  "flower": "chamomile",
+  "featured": true,
+  "order": 23,
+  "oneLine": "海风与阳光养出的“氧气感”——笑得没防备，却让全世界都软下来。",
+  "summary": "新垣结衣从冲绳来到东京发展模特与演艺事业，2007 年主演电影《恋空》大获欢迎，随后又在《Legal High》（2012）中饰演热血正直的新人律师黛真知子，并在 2016 年爆款日剧《逃避可耻却有用》中饰演森山实栗。她以标志性的“治愈系笑容”、清爽的肌肤质感和毫无架子的自然演技成为平成中后期国民好感度最高的女演员。",
+  "eraContext": "2010 年代的日本在高压社会中格外推崇“治愈（癒やし）”价值，社交媒体上流行的“空气感”与“透明感”词汇几乎是为新垣结衣量身定做。来自冲绳的海岛开朗基因赋予她健康明亮的笑容线条，既干净得像玻璃水色，又亲切得像下班路上一起聊天的朋友。",
+  "aestheticTags": [
+    "wenrou",
+    "kongling",
+    "minglang"
+  ],
+  "palette": [
+    "#ffffff",
+    "#a8d5ba",
+    "#f2d4cf"
+  ],
+  "works": [
+    {
+      "year": 2007,
+      "title": "《恋空》",
+      "type": "电影",
+      "note": "主演纯爱电影饰演美嘉，跃升为全国瞩目的新生代女主角。"
+    },
+    {
+      "year": 2012,
+      "title": "《Legal High》（リーガル・ハイ）",
+      "type": "电视剧",
+      "note": "饰坚持正义与良心的律师黛真知子，展现灵动喜剧天赋。"
+    },
+    {
+      "year": 2016,
+      "title": "《逃避可耻却有用》（逃げるは恥だが役に立つ）",
+      "type": "电视剧",
+      "note": "主演森山实栗，“恋舞”片尾舞蹈引发全民模仿热潮。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 2007,
+      "title": "主演电影《恋空》广为人知",
+      "note": "清纯又略带倔强的少女形象成为票房与口碑双赢的代表。"
+    },
+    {
+      "year": 2012,
+      "title": "主演《Legal High》获广泛好评",
+      "note": "与堺雅人对手戏火花四溅，演技亲和力获认可。"
+    },
+    {
+      "year": 2016,
+      "title": "主演《逃避可耻却有用》爆红",
+      "note": "“实栗”成为平成末段最深入人心的电视剧角色之一。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "2012–2016 年电视剧时期肖像索引",
+      "year": 2016,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9E%A3%E7%B5%90%E8%A1%A3",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E6%96%B0%E5%9E%A3%E7%BB%93%E8%A1%A3%20%E9%80%83%E3%81%92%E3%82%8B%E3%81%AF%E6%81%A5%E3%81%A0%E3%81%8C%E5%BD%B9%E3%81%AB%E7%AB%8B%E3%81%A4%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "新垣結衣（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9E%A3%E7%B5%90%E8%A1%A3"
+    }
+  ],
+  "verification": "curated-draft"
+}

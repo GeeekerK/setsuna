@@ -1,0 +1,100 @@
+{
+  "slug": "fukada-kyoko",
+  "nameZh": "深田恭子",
+  "nameOriginal": "深田 恭子",
+  "nameEn": "Kyoko Fukada",
+  "aliases": [
+    "ふかだ きょうこ",
+    "ふかきょん"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1982-11-02",
+  "birthPlace": "东京都",
+  "peakYears": [
+    1998,
+    2005
+  ],
+  "roles": [
+    "电影演员",
+    "电视剧演员"
+  ],
+  "flower": "rose",
+  "featured": false,
+  "order": 21,
+  "oneLine": "饱满健康的蜜桃色泽与圆亮的大眼睛，是天生的“上镜宠儿”。",
+  "summary": "深田恭子凭借圆润饱满的鹅蛋脸、标志性的大眼睛与丰润健康的体态，在 1998 年主演《神啊！请多给我一点时间》（与金城武共演）后迅速走红。无论是纯爱剧里惹人怜惜的少女，还是 2005 年《富豪刑事》里古灵精怪的大小姐，她都自带一种让人心情愉悦的亲和力与画面亮色。",
+  "eraContext": "1990 年代末至 2000 年代初，日本社会崇尚“萌系”与“治愈系”文化，健康的肉感美开始与骨感美分庭抗礼。深田恭子饱满的胶原蛋白感、充满活力的少女元气与柔软亲和的气质，完美契合了平成初期大众对“无攻击性美人”的喜爱。",
+  "aestheticTags": [
+    "mingyan",
+    "wenrou",
+    "rensheng"
+  ],
+  "palette": [
+    "#f0a8b8",
+    "#8d3d4a",
+    "#fff4ec"
+  ],
+  "works": [
+    {
+      "year": 1998,
+      "title": "《神啊！请多给我一点时间》（神様、もう少しだけ）",
+      "type": "电视剧",
+      "note": "与金城武共演富士台月九档纯爱名剧，人气急升。"
+    },
+    {
+      "year": 2001,
+      "title": "《水男孩》（ウォーターボーイズ）",
+      "type": "电影",
+      "note": "矢口史靖执导，在充满少年活力的青春电影里展现明朗风采。"
+    },
+    {
+      "year": 2005,
+      "title": "《富豪刑事》",
+      "type": "电视剧",
+      "note": "主演千金大小姐神户美和子，喜剧节奏轻快吸睛。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1998,
+      "title": "主演《神啊！请多给我一点时间》",
+      "note": "纯爱剧大热让她一跃成为一线青春女演员。"
+    },
+    {
+      "year": 2001,
+      "title": "出演矢口史靖《水男孩》",
+      "note": "明朗清爽的形象成为平成青春片经典记忆。"
+    },
+    {
+      "year": 2005,
+      "title": "主演《富豪刑事》热播",
+      "note": "展现成熟前依然保有的俏皮与活力。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1998–2005 年巅峰肖像索引",
+      "year": 1998,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%94%B0%E6%81%AD%E5%AD%90",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E6%B7%B1%E7%94%B0%E6%81%AD%E5%AD%90%20%E7%A5%9E%E6%A7%98%20%E3%82%82%E3%81%86%E5%B0%91%E3%81%97%E3%81%A0%E3%81%91%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "深田恭子（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%94%B0%E6%81%AD%E5%AD%90"
+    }
+  ],
+  "verification": "curated-draft"
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "shiraishi-mai",
+  "nameZh": "白石麻衣",
+  "nameOriginal": "白石 麻衣",
+  "nameEn": "Mai Shiraishi",
+  "aliases": [
+    "しらいし まい",
+    "まいやん",
+    "白石麻衣"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "idol",
+  "countryLabel": "日本",
+  "born": "1992-08-20",
+  "birthPlace": "群马县",
+  "peakYears": [
+    2014,
+    2018
+  ],
+  "roles": [
+    "偶像歌手",
+    "模特"
+  ],
+  "flower": "wattle",
+  "featured": false,
+  "order": 26,
+  "oneLine": "自带柔光滤镜的雪白肌肤与优雅肩颈——平成偶像工业打磨出的“透明感”顶点。",
+  "summary": "白石麻衣 2012 年作为偶像团体乃木坂 46 成员正式亮相后迅速成长为团队绝对视觉核心。2014 年发行的个人写真集《清純な大人》长期霸榜畅销，2017 年担任热门单曲《インフルエンサー》（大影响家）的双 Center 之一。她将端庄优雅的大小姐仪态与清透冷白皮结合，成为“透明感美人”最有代表性的标杆之一。",
+  "eraContext": "2010 年代中期至平成末年，偶像审美在甜美元气之外，格外推崇“清純な大人”（清纯而成熟的平衡感）。白石麻衣白皙发光的肌肤质感、纤细修长的脖颈与平直肩线，加上极简纯净的日常私服风格，在高清镜头与智能手机屏幕上呈现出一种干净克制的高级感。",
+  "aestheticTags": [
+    "kongling",
+    "dianya",
+    "wenrou"
+  ],
+  "palette": [
+    "#fdfbf7",
+    "#d8c9b8",
+    "#b7c9c2"
+  ],
+  "works": [
+    {
+      "year": 2014,
+      "title": "写真集《清純な大人》",
+      "type": "写真集",
+      "note": "以自然光与柔和色调捕捉清透优雅气质，成为畅销写真集。"
+    },
+    {
+      "year": 2017,
+      "title": "《インフルエンサー》（乃木坂 46）",
+      "type": "单曲唱片",
+      "note": "担任单曲 Center 之一，舞台气场与视觉表现拉满。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 2014,
+      "title": "个人写真集畅销大热",
+      "note": "“清純な大人”概念精准概括其独特美学定位。"
+    },
+    {
+      "year": 2017,
+      "title": "担任大热单曲《インフルエンサー》Center",
+      "note": "舞台表现与时尚号召力达到偶像时期高峰。"
+    },
+    {
+      "year": 2018,
+      "title": "平成末年稳居时尚与偶像双顶流",
+      "note": "以稳定优雅的形象成为令和前夕透明感偶像的代名词。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "2014–2018 年巅峰肖像索引",
+      "year": 2017,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E9%BA%BB%E8%A1%A3",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E7%99%BD%E7%9F%B3%E9%BA%BB%E8%A1%A3%20%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B5%E3%83%BC%202017%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "白石麻衣（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E9%BA%BB%E8%A1%A3"
+    }
+  ],
+  "verification": "curated-draft"
+}

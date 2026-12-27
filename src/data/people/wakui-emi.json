@@ -1,0 +1,93 @@
+{
+  "slug": "wakui-emi",
+  "nameZh": "和久井映见",
+  "nameOriginal": "和久井 映見",
+  "nameEn": "Emi Wakui",
+  "aliases": [
+    "わくい えみ",
+    "東京シンデレラ"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1970-12-08",
+  "birthPlace": "神奈川县横滨市",
+  "peakYears": [
+    1992,
+    1995
+  ],
+  "roles": [
+    "电视剧演员"
+  ],
+  "flower": "chamomile",
+  "featured": false,
+  "order": 18,
+  "oneLine": "九十年代初邻家姐姐的温柔，是东京都市童话里最真实的心动。",
+  "summary": "和久井映见在 1992 年主演 NHK 晨间剧《ひらり》后人气高涨，1994 年又在富士台月九档《东京仙履奇缘》（東京シンデレラ）中饰演普通 OL 松井雪子，与唐泽寿明上演跨越阶级的浪漫爱情。该剧创下极高的平均收视率，成为泡沫破裂初期日本国民心中最温暖的“现代灰姑娘”故事。",
+  "eraContext": "1992–1994 年泡沫破灭初期经济不景气，职场压力增大，观众急需轻松治愈的爱情童话来舒缓现实焦虑。和久井映见略带婴儿肥的圆润面庞、笑起来弯弯的眼睛与朴素自然的职场穿搭，不像遥不可及的明星，更像是每个观众身边都会遇见的温柔同事。",
+  "aestheticTags": [
+    "wenrou",
+    "minglang",
+    "songchi"
+  ],
+  "palette": [
+    "#f4c6c6",
+    "#8cb8d9",
+    "#fbf7ef"
+  ],
+  "works": [
+    {
+      "year": 1992,
+      "title": "NHK 晨间剧《ひらり》",
+      "type": "电视剧",
+      "note": "主演晨间档女主角，积累全国范围国民好感度。"
+    },
+    {
+      "year": 1994,
+      "title": "《东京仙履奇缘》（東京シンデレラ）",
+      "type": "电视剧",
+      "note": "富士台月九纯爱剧名作，饰普通女职员松井雪子。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1992,
+      "title": "主演晨间连续剧《ひらり》",
+      "note": "以坚韧朴实的表演进入千家万户早间视野。"
+    },
+    {
+      "year": 1994,
+      "title": "主演《东京仙履奇缘》大热",
+      "note": "成为九十年代中期月九纯爱剧最具代表性的女主角之一。"
+    },
+    {
+      "year": 1995,
+      "title": "持续主演温暖系电视剧",
+      "note": "亲和力满满的笑容成为平成初期治愈系审美的代表。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1994 年《东京仙履奇缘》时期剧照索引",
+      "year": 1994,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%92%8C%E4%B9%85%E4%BA%95%E6%98%A0%E8%A6%8B",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%92%8C%E4%B9%85%E4%BA%95%E6%98%A0%E8%A7%81%20%E6%9D%B1%E4%BA%AC%E3%82%B7%E3%83%B3%E3%83%87%E3%83%AC%E3%83%A9%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "和久井映見（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E4%B9%85%E4%BA%95%E6%98%A0%E8%A6%8B"
+    }
+  ],
+  "verification": "curated-draft"
+}

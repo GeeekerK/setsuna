@@ -1,0 +1,94 @@
+{
+  "slug": "kudo-shizuka",
+  "nameZh": "工藤静香",
+  "nameOriginal": "工藤 静香",
+  "nameEn": "Shizuka Kudo",
+  "aliases": [
+    "くどう しずか",
+    "しーちゃん"
+  ],
+  "eraId": "bubble-apex",
+  "category": "idol",
+  "countryLabel": "日本",
+  "born": "1970-04-07",
+  "birthPlace": "东京都西多摩郡瑞穗町",
+  "peakYears": [
+    1987,
+    1991
+  ],
+  "roles": [
+    "歌手",
+    "少女时尚领袖"
+  ],
+  "flower": "dahlia",
+  "featured": false,
+  "order": 15,
+  "oneLine": "小恶魔般的俏皮眼神、天鹅颈与纤细手腕——猫系时尚偶像的巅峰范本。",
+  "summary": "工藤静香 1986 年通过偶像组合“小猫俱乐部”（おニャン子クラブ）出道并迅速人气登顶，1987 年独立发行的单曲《禁断のテレパシー》夺得公信榜冠军。她拥有极具辨识度的微沙漏嗓音（しゃがれ声）、精致小巧的五官与纤细修长的颈部线条，标志性的“もこもこヘア”与小恶魔系短裙穿搭成为泡沫末期少女争相模仿的风尚。",
+  "eraContext": "1980 年代末期日本少女文化高度成熟，偶像不再满足于“被长辈宠爱”的乖顺设定，而是像猫一样独立、俏皮、偶尔任性。工藤静香在时尚上的大胆（唇色、发饰、迷你裙与露肩装）精准契合泡沫期年轻女孩想要张扬个性的心理，连后来她本人的时尚选择都成为街头潮流的风向标。",
+  "aestheticTags": [
+    "modeng",
+    "mingyan",
+    "rensheng"
+  ],
+  "palette": [
+    "#d95670",
+    "#f5d7dc",
+    "#4a2838"
+  ],
+  "works": [
+    {
+      "year": 1987,
+      "title": "《禁断のテレパシー》",
+      "type": "单曲唱片",
+      "note": "独立后首张单曲即获 Oricon 周榜第一。"
+    },
+    {
+      "year": 1990,
+      "title": "《くちびるから媚薬》",
+      "type": "单曲唱片",
+      "note": "极具成熟诱惑力的招牌热曲，展现俏皮与性感并存的魅力。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1987,
+      "title": "独立单飞单曲夺冠",
+      "note": "从团体成员跃升为独当一面的顶级偶像歌手。"
+    },
+    {
+      "year": 1989,
+      "title": "“静香风”妆容发型席卷少女圈",
+      "note": "蓬松感茶色长发与精致配饰定义了泡沫末期的少女时尚。"
+    },
+    {
+      "year": 1990,
+      "title": "《くちびるから媚薬》发行并大热",
+      "note": "进一步确立性感而不失俏皮的舞台形象。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "1990 年前后舞台造型索引",
+      "year": 1990,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E9%9D%99%E9%A6%99",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%B7%A5%E8%97%A4%E9%9D%99%E9%A6%99%20%E3%81%8F%E3%81%A1%E3%81%B3%E3%82%8B%E3%81%8B%E3%82%89%E5%AA%9A%E8%96%AC%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "工藤静香（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E9%9D%99%E9%A6%99"
+    }
+  ],
+  "verification": "curated-draft"
+}

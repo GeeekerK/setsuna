@@ -1,0 +1,101 @@
+{
+  "slug": "ishihara-satomi",
+  "nameZh": "石原里美",
+  "nameOriginal": "石原 さとみ",
+  "nameEn": "Satomi Ishihara",
+  "aliases": [
+    "いしはら さとみ",
+    "石原聰美",
+    "さとみん"
+  ],
+  "eraId": "heisei-shimmer",
+  "category": "actress",
+  "countryLabel": "日本",
+  "born": "1986-12-24",
+  "birthPlace": "东京都",
+  "peakYears": [
+    2014,
+    2018
+  ],
+  "roles": [
+    "电视剧演员",
+    "电影演员"
+  ],
+  "flower": "dahlia",
+  "featured": true,
+  "order": 25,
+  "oneLine": "水润唇色、灵动眉眼与精心经营的自律——把“明艳动人”活成一种方法论。",
+  "summary": "石原里美在 2014 年《失恋巧克力职人》中以娇俏迷人的“纱绘子”一角掀起现象级模仿热潮，2015 年主演《朝5晚9：帅气和尚爱上我》成为爆款话题女王，2018 年平成最后一年主演职业剧《非自然死亡》饰演女法医三澄美琴，把美貌与专业干练完美结合。她的妆容、唇色与编发教程长期占据日本美妆界榜首。",
+  "eraContext": "2010 年代中后期日本美妆文化高度发达，“血色感腮红”“水光唇釉”“野生眉”与空气感卷发的全套精致造型美学，在石原里美身上被发挥到了极致。2018 年平成即将落幕时，《非自然死亡》高口碑收官，她也让观众看到：盛放的美从来不只是皮囊，更是专注工作的神采飞扬。",
+  "aestheticTags": [
+    "mingyan",
+    "modeng",
+    "rensheng"
+  ],
+  "palette": [
+    "#d94a5a",
+    "#f7c6c7",
+    "#7c4d3a"
+  ],
+  "works": [
+    {
+      "year": 2014,
+      "title": "《失恋巧克力职人》（失恋ショコラティエ）",
+      "type": "电视剧",
+      "note": "饰最懂人心的纱绘子，引发全亚洲美妆穿搭热潮。"
+    },
+    {
+      "year": 2015,
+      "title": "《朝5晚9：帅气和尚爱上我》",
+      "type": "电视剧",
+      "note": "富士台月九主演饰英语老师樱庭润子，浪漫喜剧大热。"
+    },
+    {
+      "year": 2018,
+      "title": "《非自然死亡》（アンナチュラル）",
+      "type": "电视剧",
+      "note": "TBS 主演法医三澄美琴，成为平成末年口碑与收视双丰收的代表作。"
+    }
+  ],
+  "milestones": [
+    {
+      "year": 2014,
+      "title": "凭《失恋巧克力职人》带火妆容潮流",
+      "note": "“石原里美式妆容”成为美妆界关键词。"
+    },
+    {
+      "year": 2015,
+      "title": "主演《朝5晚9》引发追剧热潮",
+      "note": "时尚洋装与明亮气色成为都会女孩穿搭范本。"
+    },
+    {
+      "year": 2018,
+      "title": "主演《非自然死亡》口碑封神",
+      "note": "在平成收官之年以干练职业女性形象留下经典角色。"
+    }
+  ],
+  "media": [
+    {
+      "id": "ref-portrait-1",
+      "kind": "portrait",
+      "caption": "2015–2018 年巅峰期肖像索引",
+      "year": 2018,
+      "sourcePage": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8E%9F%E3%81%95%E3%81%A8%E3%81%BF",
+      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E7%9F%B3%E5%8E%9F%E9%87%8C%E7%BE%8E%20%E3%82%A2%E3%83%B3%E3%83%8A%E3%83%81%E3%83%A5%E3%83%A9%E3%83%AB%202018%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
+      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
+      "license": {
+        "spdx": "LicenseRef-Proprietary",
+        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
+        "status": "reference-only"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "石原さとみ（日文维基百科）",
+      "publisher": "Wikipedia",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8E%9F%E3%81%95%E3%81%A8%E3%81%BF"
+    }
+  ],
+  "verification": "curated-draft"
+}
