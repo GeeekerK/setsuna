@@ -142,7 +142,9 @@ EDGE_PATH="C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" pnpm sm
 
 ## 八、Cloudflare R2 影像托管
 
-代码仓库**不保存、不热链任何未授权真人照片**。当前 26 位人物的 `media` 均为 `reference-only`（仅提供日文维基条目与参考检索链接），前台统一展示原创 SVG 花谱象征卡。取得授权后的原图通过一键脚本处理并上传到 R2：
+代码仓库**不保存、不热链任何未授权真人照片**。R2 桶 `setsuna-media` 已开通公网读取（默认源 `https://pub-0ea77a8fecb04f13860aadfa8cd953dc.r2.dev`，可在仓库 Variables 设 `PUBLIC_MEDIA_BASE_URL` 覆盖为自定义域名）。
+
+当前已首批入藏 3 张 Wikimedia Commons 开放许可巅峰肖像（`cleared`）：北川景子（2015，CC BY 2.0）、石原里美（2016，CC BY 2.0）、白石麻衣（2014，CC BY-SA 4.0），详情页展示 R2 响应式 WebP 原片及摄影师/许可署名；其余 23 位人物暂以原创 SVG 花谱象征卡展示（保留 `reference-only` 出处链接）。后续取得授权或确认开放许可的原图通过一键脚本处理并上传到 R2（`--license-url` 建议一并传入）：
 
 ```bash
 pnpm ingest:media -- \
@@ -182,6 +184,6 @@ pnpm ingest:media -- \
 ## 后续 Roadmap
 
 - [ ] 逐位把 `curated-draft` 升级为 `verified`（交叉核对日文维基、官方资料与获奖记录）
-- [ ] 接入首批 Wikimedia Commons 公版 / CC 授权肖像并跑通 R2 端到端上传
+- [x] 接入首批 Wikimedia Commons 开放许可肖像（北川景子 / 石原里美 / 白石麻衣）并跑通 R2 端到端上传与 GitHub Pages 展示
 - [ ] 增加「年代胶片质感画廊」（Lightbox 浏览 + 镜头语言注释）与人物关系图谱
 - [ ] 增加英文 / 日文双语界面开关

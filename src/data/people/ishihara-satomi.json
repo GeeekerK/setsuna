@@ -76,6 +76,22 @@
   ],
   "media": [
     {
+      "id": "ishihara-satomi-portrait-2016-premiere",
+      "kind": "portrait",
+      "caption": "2016 年《新哥斯拉》全球首映礼红毯",
+      "year": 2016,
+      "r2Key": "people/ishihara-satomi/portrait-2016-premiere-{w}.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Godzilla_Resurgence_World_Premiere_Red_Carpet-_Ishihara_Satomi.jpg",
+      "photographer": "Dick Thomas Johnson",
+      "holder": "Dick Thomas Johnson",
+      "license": {
+        "spdx": "CC-BY-2.0",
+        "label": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "status": "cleared"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "2015–2018 年巅峰期肖像索引",

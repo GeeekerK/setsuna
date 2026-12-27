@@ -75,6 +75,22 @@
   ],
   "media": [
     {
+      "id": "kitagawa-keiko-portrait-2015-tiff",
+      "kind": "portrait",
+      "caption": "2015 年东京国际电影节开幕式红毯",
+      "year": 2015,
+      "r2Key": "people/kitagawa-keiko/portrait-2015-tiff-{w}.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kitagawa_Keiko_%22Something_Like_Something_Like_It%22_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_(30051487246).jpg",
+      "photographer": "Dick Thomas Johnson",
+      "holder": "Dick Thomas Johnson",
+      "license": {
+        "spdx": "CC-BY-2.0",
+        "label": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/",
+        "status": "cleared"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "2011–2016 年巅峰期肖像索引",

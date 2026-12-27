@@ -44,7 +44,7 @@ jobs:
         env:
           PUBLIC_SITE_URL: https://geeekerk.github.io
           PUBLIC_BASE_PATH: /setsuna
-          PUBLIC_MEDIA_BASE_URL: ${{ vars.PUBLIC_MEDIA_BASE_URL }}
+          PUBLIC_MEDIA_BASE_URL: ${{ vars.PUBLIC_MEDIA_BASE_URL || 'https://pub-0ea77a8fecb04f13860aadfa8cd953dc.r2.dev' }}
           R2_BUCKET: setsuna-media
         run: pnpm exec astro build
 

@@ -70,6 +70,22 @@
   ],
   "media": [
     {
+      "id": "shiraishi-mai-portrait-2014-htc",
+      "kind": "portrait",
+      "caption": "2014 年 HTC 品牌联合活动肖像（台北）",
+      "year": 2014,
+      "r2Key": "people/shiraishi-mai/portrait-2014-htc-{w}.webp",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mai_Shiraishi_Nogizaka46_HTC_event_20140903.jpg",
+      "photographer": "Sean Young (assanges)",
+      "holder": "Sean Young (assanges)",
+      "license": {
+        "spdx": "CC-BY-SA-4.0",
+        "label": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "status": "cleared"
+      }
+    },
+    {
       "id": "ref-portrait-1",
       "kind": "portrait",
       "caption": "2014–2018 年巅峰肖像索引",
