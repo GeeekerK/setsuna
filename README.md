@@ -3,153 +3,189 @@
 > **为美之一瞬，留一帧物哀。**
 > せつな — 一瞬の美を、永遠に。
 
-一部非商业的日本女性盛放影像志。从战后 1949 年之后的银幕微光出发，穿过泡沫经济全盛的霓虹顶峰，停在 2019 年 5 月改元令和之前——像《诗经》里的采诗官一样，把出名女性人生中最盛放的那几年收进花鉴。
+一部记录日本女性「盛放之美」的非商业影像志。
+从战后黑白胶片的第一缕微光出发，穿过昭和歌谣与泡沫经济时代彻夜不熄的霓虹，停在 2019 年 5 月改元令和之前——像《诗经》里的采诗官采集一方风土那样，把她们人生中最盛放的那几年收进这一册花鉴。
 
-**只留盛放一瞬。不拍凋零，不问迟暮。**
+**只留盛放一瞬。不拍凋零，不问迟暮，不做美貌打分。**
 
-- 线上预览（GitHub Pages 启用后）：<https://geeekerk.github.io/setsuna/>
-- 代码仓库：<https://github.com/GeeekerK/setsuna>
-- 提名人物 / 版权与肖像下架：[Issues](https://github.com/GeeekerK/setsuna/issues/new/choose)
+[![Live Site](https://img.shields.io/badge/线上赏鉴-GitHub_Pages-D97757?style=flat-square&logo=githubpages&logoColor=white)](https://geeekerk.github.io/setsuna/)
+[![Astro](https://img.shields.io/badge/Astro-7.5-BC52EE?style=flat-square&logo=astro&logoColor=white)](https://astro.build/)
+[![Media](https://img.shields.io/badge/影像托管-Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/products/r2/)
+[![Code License](https://img.shields.io/badge/代码许可-MIT-363636?style=flat-square)](LICENSE)
+
+🌸 **[进入线上花鉴 →](https://geeekerk.github.io/setsuna/)** ｜ [盛放档案（全 26 位索引）](https://geeekerk.github.io/setsuna/archive/) ｜ [巅峰纪年](https://geeekerk.github.io/setsuna/timeline/) ｜ [物哀与策展规则](https://geeekerk.github.io/setsuna/about/) ｜ [提名或版权沟通](https://github.com/GeeekerK/setsuna/issues/new/choose)
 
 ---
 
 ## 目录
 
-- [一、项目立意](#一项目立意)
-- [二、策展规则（硬性）](#二策展规则硬性)
-- [三、五个年代篇章与首批入藏](#三五个年代篇章与首批入藏)
-- [四、前端设计与交互](#四前端设计与交互)
-- [五、技术架构与目录结构](#五技术架构与目录结构)
-- [六、本地开发与验证](#六本地开发与验证)
-- [七、部署到 GitHub Pages](#七部署到-github-pages)
-- [八、Cloudflare R2 影像托管](#八cloudflare-r2-影像托管)
-- [九、版权原则与许可](#九版权原则与许可)
+- [一、初心｜为什么做这部花鉴](#一初心为什么做这部花鉴)
+- [二、特色｜这部花鉴有什么不同](#二特色这部花鉴有什么不同)
+- [三、五个年代与入藏人物](#三五个年代与入藏人物)
+- [四、策展铁律（写进代码，而非口号）](#四策展铁律写进代码而非口号)
+- [五、视觉设计与前端哲学](#五视觉设计与前端哲学)
+- [六、技术架构与目录](#六技术架构与目录)
+- [七、本地开发与验证](#七本地开发与验证)
+- [八、部署与 Cloudflare R2 影像管线](#八部署与-cloudflare-r2-影像管线)
+- [九、版权边界与许可](#九版权边界与许可)
+- [十、Roadmap](#十roadmap)
 
 ---
 
-## 一、项目立意
+## 一、初心｜为什么做这部花鉴
 
-**命名来自日本「物哀」（もののあはれ, mono no aware）与「刹那」：**
+### 1. 美像花一样，正因为不能长久，盛放时才让人心头一颤
 
-花朵明知会凋零，盛放的当下才格外动人；时代美人不是永远停在照片里的标本，而是一个时代审美、胶片技术、镜头语言与集体欲望共同凝结成的切片。
+美不可能一直持续。胶片会褪色，银座的霓虹会熄灭，再惊心动魄的面容也会随时间老去——这让人惋惜，却也正接近日本美学里最核心的那个词：**物哀（もののあはれ，mono no aware）**。
 
-项目用《诗经》「采风」的方式做三层记录：
+江户国学家本居宣长提出“物哀”时，重点从来不是为落花写挽歌，而是：**当人看见一朵花、一束夕阳或一张年轻的脸，意识到它无法久留，这一刻的感动反而愈发真切。** 所以我们不哀叹凋零，也不把镜头伸向凋零；我们把镜头停在心动发生的那一年。
 
-1. **时代的风**：每个年代的大众媒介（黑白胶片、彩色电视、昭和歌谣、月九电视剧、写真文化、流媒体）如何塑造“美”的标准；
-2. **共通的审美坐标**：清冽、明艳、英气、空灵、哀愁感……不同年代的女性共享相似的心动标签，方便跨年代回响；
-3. **各自的笔触**：每个年代独属的妆造、光影、神态与镜头气质。
+「刹那（Setsuna）」源自梵语 *kṣaṇa*，意为极短促的时间单位。花会谢，时代会翻页，但一帧好的肖像能把一瞬封存。
 
-## 二、策展规则（硬性）
+### 2. 美是共通的，但每个时代都有自己的笔触
 
-所有规则不仅写在文档里，也由 `src/lib/schema.mjs`（Zod 4）与 `scripts/validate-data.mjs` 在构建前强制拦截：
+跨越七十年的日本影像，你会发现美有共通的心跳——清冽、明艳、温婉、英气、哀愁感；但同一个「清冽」，在 1953 年的原节子身上是银幕的端庄留白，在 1987 年的中森明菜身上却成了一团冷火。黑白胶片的颗粒、彩色电视的荧光、泡沫经济的珠光与平成后期的氧气感，各自染出了不同的颜色。
 
-| 规则 | 口径 | 校验方式 |
+这部花鉴想留下的，不只是一张张脸，而是**媒介技术、时代情绪与集体审美共同凝结出的「时代切片」**。
+
+### 3. 像《诗经》「采风」，而不是选美排行
+
+昔人采诗观风，采集的是一方水土的歌谣与民情。我们以同样的姿态做一部现代影像志：**不打分、不排名、不写“谁艳压谁”**，也不把年龄与衰老当作谈资。入藏者只是被选作一个时代的注脚——她们在最盛放的几年里，真实地照亮过银幕、荧光屏或一代人的青春。
+
+---
+
+## 二、特色｜这部花鉴有什么不同
+
+- **🌸 只展现最巅峰的一瞬，绝不展示人生后期**
+  所有入藏肖像、作品与大事记都被严格锁定在本人 `peakYears` 内。没有复出近照，没有今昔衰老对比，没有“美人迟暮”的猎奇视角——页面里只有她最好的那一年。
+- **📅 精确而克制的时间窗：1950–2018**
+  起于战后 1949 年之后的 1950 年，止于 2019 年 5 月改元令和之前的 2018 年末。限制的是**影像巅峰发生的年份**而非出生年份——因此生于 1920 年代、巅峰在 1950 年代银幕上的原节子与高峰秀子，与泡沫时期的松田圣子、中森明菜，以及平成的长泽雅美、新垣结衣同处一册。
+- **📜 把策展信仰写进代码硬校验**
+  策展规则不是 README 里的道德倡议，而是 Zod 4 Schema 与 `validate-data.mjs` 里的硬约束：违反时间窗、混入晚年字段、写进超龄照片年份，**构建直接失败**。
+- **🎨 极简留白的 Claude 暖纸编辑美学**
+  奶油暖纸 `#F5F3EC` + 陶土橘 `#D97757` + 墨色衬线字，配「米白 / 月夜」双主题。导航栏只有 **「花鉴」与「物哀」** 两个入口；没有跑马灯、没有信息轰炸，让肖像与留白说话。
+- **🗂 代码与影像彻底分离的轻量架构**
+  代码与结构化策展 JSON 存于 GitHub，由 GitHub Pages 免费静态托管；肖像与剧照独立存放于 **Cloudflare R2**，前端按 480 / 960 / 1440 三档 WebP `srcset` 自适应加载，不在前端热链第三方防盗链图床。
+- **🧭 可分享的「美的坐标」检索**
+  完整档案库支持关键词（中/日/罗马字/别名/出生地）、年代篇章、身份类别、气质标签（清冽、明艳、英气、空灵等）与排序自由组合，筛选条件实时同步到 URL 查询参数，可直接分享链接。
+- **⚖️ 坦诚的版权与年份标注，绝不假装拥有版权**
+  开放许可（CC）与网络档案引用严格分开标注。档案引用图显著注明「版权归属原权利人（非开放许可）」与来源页链接；拍摄/出版年份只在来源明确可考且落在 `peakYears` 内时才填写，**宁缺毋猜，绝不编造年份**。权利人提出异议，承诺 24–48 小时内下架并清理 R2 对象。
+
+---
+
+## 三、五个年代与入藏人物
+
+当前入藏 **5 个年代篇章、26 位人物**（每个年代附一枚专属花信与三色色板）：
+
+| 年代篇章 | 年份 | 花信 | 入藏人物 |
+| --- | --- | --- | --- |
+| **战后银幕黎明** `postwar-golden` | 1950–1959 | 白木兰 | 原节子、高峰秀子、京町子（3 人） |
+| **高速成长与银幕群星** `seichou-screen` | 1960–1973 | 菖蒲 | 吉永小百合、倍赏千惠子、富司纯子、梶芽衣子（4 人） |
+| **歌谣黄金与明星诞生** `idol-kayo` | 1972–1980 | 山茶 | 山口百惠、樱田淳子、都春美（3 人） |
+| **泡沫经济全盛与霓虹顶峰** `bubble-apex`（核心篇章） | 1980–1991 | 夜樱 | 松田圣子、中森明菜、药师丸博子、小泉今日子、工藤静香、菊池桃子（6 人） |
+| **平成流金至令和门前** `heisei-shimmer` | 1992–2018 | 含羞草 | 中山美穗、和久井映见、常盘贵子、松岛菜菜子、深田恭子、长泽雅美、新垣结衣、北川景子、石原里美、白石麻衣（10 人） |
+
+---
+
+## 四、策展铁律（写进代码，而非口号）
+
+所有规则由 `src/lib/schema.mjs`（Zod 4）与 `scripts/validate-data.mjs` 在构建前强制执行（`pnpm build` 会先跑 `pnpm validate`）：
+
+| 规则 | 硬性口径 | 拦截方式 |
 | --- | --- | --- |
-| **地域范围** | 仅限日本（`countryLabel === '日本'`） | Schema 与校验脚本双重检查 |
-| **时间窗（巅峰发生年份）** | `peakYears` 必须整体落在 **1950–2018**：战后 1949 之后起算，2019 年 5 月改元令和之前的 2018 年末止 | 硬校验 |
-| **为何不按出生年份** | 1950 年代的银幕标志（如原节子、高峰秀子）出生于 1920 年代，但巅峰在 1950 年代。因此限制的是**影像巅峰年份**，不是出生年份（`born` 允许 1900–2000） | 硬校验 |
-| **只写巅峰、不写晚年** | 作品 `works`、大事记 `milestones`、影像年份 `media.year` 必须全部落在本人 `peakYears` 内；禁止 `laterLife` 字段，文案不得出现“晚年” | 硬校验 |
-| **类别** | `actress`（银幕与电视女优）/ `idol`（歌手与偶像） | 枚举校验 |
-| **事实核验状态** | `curated-draft`（策展初稿，待交叉核验）或 `verified`（已对照可靠来源核验） | 前端人物页明确展示标签 |
+| **主题与地域** | 仅限日本出名女性（`countryLabel === '日本'`），身份为银幕/电视女优（`actress`）或歌手/偶像（`idol`） | Schema 枚举 + 脚本校验 |
+| **巅峰时间窗** | `peakYears` 整体包含于 **1950–2018**，且完整落在所属年代篇章区间内 | 硬校验，越界即拒绝构建 |
+| **不按出生卡人** | `born` 允许 1900–2000，但 `peakYears` 必须在 1950–2018 内 | 硬校验 |
+| **只写巅峰** | `works`、`milestones`、`media.year` 全部必须落在本人 `peakYears` 内；禁止 `laterLife` 字段与“晚年”展示语义 | 硬校验 |
+| **不做容貌审判** | 不设评分、排名、人气榜字段，只设描述性审美标签（清冽、明艳等） | Schema 结构约束 |
+| **事实核验状态透明** | `curated-draft`（策展初稿，待交叉核验）或 `verified`（已对照可靠资料核验），前端人物页明确展示标签 | 枚举校验 + 页面标签 |
 
-## 三、五个年代篇章与首批入藏
+---
 
-当前入藏 **5 个年代篇章、26 位人物**（战后银幕 3 · 高速成长 4 · 歌谣黄金 3 · 泡沫全盛 6 · 平成流金 10）：
+## 五、视觉设计与前端哲学
 
-1. **战后银幕黎明** `postwar-golden`（1950–1959，花信：白木兰）：原节子、高峰秀子、京町子
-2. **高速成长与银幕群星** `seichou-screen`（1960–1973，花信：菖蒲）：吉永小百合、倍赏千惠子、富司纯子、梶芽衣子
-3. **歌谣黄金与明星诞生** `idol-kayo`（1972–1980，花信：山茶）：山口百惠、樱田淳子、都春美
-4. **泡沫经济全盛与霓虹顶峰** `bubble-apex`（1980–1991，花信：夜樱，本站核心篇章）：松田圣子、中森明菜、药师丸博子、小泉今日子、工藤静香、菊池桃子
-5. **平成流金至令和门前** `heisei-shimmer`（1992–2018，花信：含羞草）：中山美穗、和久井映见、常盘贵子、松岛菜菜子、深田恭子、长泽雅美、新垣结衣、北川景子、石原里美、白石麻衣
+设计灵感来自 **Claude 官网的暖纸极简编辑风（warm editorial minimalism）**，融合日式花谱与昭和拍立得手账的温度：
 
-## 四、前端设计与交互
+- **克制的色彩与字体**：暖奶油纸底 `#F5F3EC`、墨色 `#1F1E1B`、陶土橘 `#D97757`；标题使用 Instrument Serif + Shippori Mincho + Noto Serif SC（离线自动回退本地宋体/明朝体）。支持 **米白 / 月夜** 双主题并记忆在 `localStorage`。
+- **极简导航「花鉴 · 物哀」**：顶栏只有「花鉴」（首页）与「物哀」（理念与规则页）两个纯文字入口，选中态仅一道陶土细下划线；「盛放档案」「巅峰纪年」通过首屏按钮与细线页脚进入。
+- **首页只留三块**：干净首屏与四张 3:4 真人拍立得拼贴（带 3D 微倾交互）→ 细横线分隔的「五个年代」文字索引 → 精选盛放肖像网格。
+- **纯内联 SVG 花谱兜底**：8 种植物矢量花谱（`FlowerArt.astro`）按每位人物专属色板着色，当某张影像因版权原因处于 `reference-only` 状态不展示时，自动呈现花谱卡而非破图。
+- **不打搅阅读的细节**：静止低透明度的暖色背景晕染、`IntersectionObserver` 渐入（不劫持滚动）、移动端单行顶栏与零横向溢出适配。
 
-整体气质参考 **Claude 官网的暖纸编辑美学（warm editorial minimalism）**，叠加昭和手账与植物标本馆的拼贴语言：
+---
 
-- **配色与材质**：暖奶油纸底 `#F5F3EC`、墨色 `#1F1E1B`、陶土橘 `#D97757`，配以暖金、鼠尾草、雾粉点缀；支持「米白 / 月夜」双主题（默认米白，记忆在 `localStorage`）。
-- **背景氛围**：3 颗高斯模糊（`blur(90px)`）缓慢漂移的极光色球，克制而有呼吸感。
-- **首页交互**：
-  - 巨大衬线标题（Instrument Serif + Shippori Mincho + Noto Serif SC，断网自动回退本地宋体/明朝体）+ 四张和纸胶带拍立得手账拼贴 + 旋转邮戳圆章；
-  - 倾斜 3° 的黑色跑马灯（悬停暂停）；
-  - **五胶片格交互手风琴**：悬停或点击展开对应年代篇章（移动端自动切换为纵向手风琴）；
-  - **Bento 年代花信拼盘**：泡沫经济篇占 4 格大图位领头，其余年代环绕排布。
-- **卡片微交互**：`data-tilt` 指针跟随 3D 微倾、IntersectionObserver 滚动渐入（使用 CSS `translate` 属性，避免与悬停 `transform` 冲突）。
-- **盛放档案筛选**：关键词（中文名 / 日文原名 / 罗马字 / 别名 / 出生地）+ 年代篇章 + 身份类别 + 12 种「美的坐标」气质标签 + 3 种排序，筛选状态实时同步到 URL 查询参数，可直接分享链接。
-- **纯内联 SVG 花谱版画**：8 种手绘感植物矢量图（`FlowerArt.astro`），按每位人物专属三色色板着色，配竖排姓名与朱印「刹那」。
+## 六、技术架构与目录
 
-## 五、技术架构与目录结构
-
-- **框架**：Astro 7（纯静态 SSG，零前端框架运行时）+ TypeScript + 原生 CSS
-- **数据校验**：JSON 文件 + Zod 4 解析（不依赖 Astro Content Collections，便于直接改 JSON）
-- **媒体存储**：代码托管在 GitHub；图片与多媒体存放在 **Cloudflare R2**，通过 `PUBLIC_MEDIA_BASE_URL` 注入域名
+- **静态生成**：Astro 7（纯 SSG，无重型前端框架运行时）+ TypeScript + 原生 CSS，构建输出 36 个静态页面。
+- **数据组织**：一人一 JSON（`src/data/people/*.json`），Zod 4 直接解析校验，不绑定 Content Collections，方便任何人直接提 PR 改一条文案或补一位人物。
+- **媒体分离**：代码进 GitHub；WebP 图片全部存 Cloudflare R2，通过环境变量 `PUBLIC_MEDIA_BASE_URL` 注入域名，构建时生成带 `srcset` 的图片地址。
 
 ```text
 .
 ├── src/
 │   ├── data/
-│   │   ├── eras.json               # 5 个年代篇章策展文案
+│   │   ├── eras.json               # 5 个年代篇章策展文案与花信色板
 │   │   └── people/*.json           # 26 位人物档案（一人一文件）
 │   ├── lib/
-│   │   ├── schema.mjs              # Zod Schema 与全部硬性策展规则
-│   │   ├── archive.ts              # 读取、排序、共鸣标签与纪年计算
-│   │   ├── media.ts                # 可托管媒体判定与 R2 URL/srcset 生成
+│   │   ├── schema.mjs              # Zod 4 Schema 与全部策展硬规则
+│   │   ├── archive.ts              # 读取、排序、标签与封面媒体选择
+│   │   ├── media.ts                # 可托管状态判定与 R2 srcset 生成
 │   │   ├── site.ts                 # 站点元信息与链接
-│   │   └── url.ts                  # withBase() 子路径安全链接
-│   ├── components/                 # FlowerArt / BotanicalPortrait / PersonCard / Header / Footer
-│   ├── layouts/BaseLayout.astro    # 双主题、光球背景、渐入与 3D 微倾脚本
-│   ├── pages/                      # 首页 / archive / timeline / eras/[slug] / people/[slug] / about / 404
-│   └── styles/global.css           # Claude 风视觉系统与响应式规则
+│   │   └── url.ts                  # withBase() 子路径安全链接 / mediaUrl()
+│   ├── components/                 # BotanicalPortrait / PersonCard / FlowerArt / Header / Footer
+│   ├── layouts/BaseLayout.astro    # 双主题、渐入与 3D 微倾脚本
+│   ├── pages/                      # index / archive / timeline / eras/[slug] / people/[slug] / about / 404
+│   └── styles/global.css           # 暖纸视觉系统、响应式与极简覆盖样式
 ├── scripts/
-│   ├── validate-data.mjs           # 构建前数据硬校验
-│   ├── ingest-media.mjs            # 授权原图 -> 3 档 WebP -> 上传 R2 -> 回写 JSON
-│   └── smoke-test.mjs              # 零依赖 CDP 浏览器冒烟测试（7 项）
-├── docs/                           # 架构说明、R2 开通指南、采风手册
-└── .github/                        # GitHub Pages 部署/校验工作流与 Issue 模板
+│   ├── validate-data.mjs           # 构建前策展数据硬校验
+│   ├── ingest-media.mjs            # 原图 -> 3 档 3:4 WebP -> 上传 R2 -> 回写 JSON
+│   └── smoke-test.mjs              # 基于 CDP 的浏览器冒烟脚本
+├── docs/                           # R2 配置指南、架构与采风文档
+└── .github/                        # GitHub Pages 部署与数据校验工作流、Issue 模板
 ```
 
-## 六、本地开发与验证
+---
 
-环境要求：**Node.js >= 22.23.4**（Astro 7 要求）+ **pnpm 8.15.5**。
+## 七、本地开发与验证
+
+环境要求：**Node.js >= 22.23.4**（推荐 Node 24）+ **pnpm 8.15.5**。
 
 ```bash
 pnpm install
-pnpm dev          # 本地开发 http://localhost:4321
-pnpm validate     # 校验 5 篇章 + 26 人物 JSON 规则
-pnpm check        # astro check 类型检查
-pnpm build        # validate + 静态构建 36 个页面到 dist/
-pnpm preview      # 预览构建产物
+
+# 本地开发（默认 http://localhost:4321/，CI 部署时才注入 /setsuna 前缀）
+PUBLIC_MEDIA_BASE_URL=https://pub-0ea77a8fecb04f13860aadfa8cd953dc.r2.dev pnpm dev
+
+# 数据硬校验 + Astro 类型检查 + 静态构建
+pnpm validate
+pnpm check
+pnpm build
 ```
 
-另附真实浏览器冒烟测试（不依赖 Playwright 包，直接通过 CDP 驱动本机 Edge / Chrome）：
+不设置 `PUBLIC_MEDIA_BASE_URL` 时，前端会回退读取本地 `public/media-preview/` 下的预览图（由收录脚本生成，已被 `.gitignore` 忽略），方便在本地离线调试排版。
 
-```bash
-# 先在终端 A 保持 pnpm preview 运行（或设置 BASE_URL）
-EDGE_PATH="C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" pnpm smoke
-# Linux/macOS 可省略 EDGE_PATH，脚本会自动探测常见浏览器路径
-```
+---
 
-覆盖断言：桌面与移动端无横向溢出、胶片手风琴互斥展开、月夜主题切换与本地记忆、档案页关键词筛选与 URL 同步、URL 参数直达筛选、人物页只含巅峰内容。
+## 八、部署与 Cloudflare R2 影像管线
 
-## 七、部署到 GitHub Pages
+### GitHub Pages 自动部署
 
-仓库已内置 `.github/workflows/deploy.yml`（Node 24 + pnpm，构建时注入 `PUBLIC_BASE_PATH=/setsuna`）。
+仓库内置两条 GitHub Actions 工作流：
+- `.github/workflows/validate.yml`：每次推送自动跑数据校验、`astro check` 与 `astro build`；
+- `.github/workflows/deploy.yml`：自动构建并发布到 GitHub Pages（默认 `base = /setsuna`，`PUBLIC_MEDIA_BASE_URL` 默认指向 R2 公网域名，可在仓库 Settings → Secrets and variables → Actions → Variables 中覆盖）。
 
-首次启用步骤：
+推送至 `main` 分支后约 1 分钟即可在线上看到更新。
 
-1. 仓库 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**（`.github/workflows/deploy.yml` 中的 `configure-pages` 也会尝试自动开启）；
-2. 推送代码到 `main` 分支即自动触发部署；
-3. 若绑定了自定义域名，请在仓库 **Settings → Secrets and variables → Actions → Variables** 中设置 `PUBLIC_SITE_URL` 并把 `PUBLIC_BASE_PATH` 改为 `/`（修改 `deploy.yml` 的 env 或在仓库 Variables 覆盖）。
+### Cloudflare R2 托管现状
 
-## 八、Cloudflare R2 影像托管
+线上所有展示肖像均存于 R2 桶 `setsuna-media`（公网域名 `https://pub-0ea77a8fecb04f13860aadfa8cd953dc.r2.dev`），已为 **26 位入藏人物全部上线巅峰期真人肖像/剧照**（每人 480 / 960 / 1440 宽三档 3:4 WebP）：
 
-原始图片与展示用 WebP **不进入 Git 代码仓库**，统一托管在 Cloudflare R2 桶 `setsuna-media`（已开通公网读取，默认源 `https://pub-0ea77a8fecb04f13860aadfa8cd953dc.r2.dev`，可在仓库 Variables 设 `PUBLIC_MEDIA_BASE_URL` 覆盖为自定义域名），不在前端热链第三方图床。
+- **3 张开放许可肖像（`cleared`）**：北川景子（2015，CC BY 2.0）、石原里美（2016，CC BY 2.0）、白石麻衣（2014，CC BY-SA 4.0），标注摄影师与许可协议链接。
+- **23 张公开网络档案引用（`archival`，非开放许可）**：逐张人工目检，严格剔除复出新闻近照、晚年照、多人错位图与成人擦边站来源；精确裁切为干净无字的 3:4 构图后上传 R2。其中 7 张在来源明确标注且落在本人 `peakYears` 内时填写了 `year`，其余一律省略年份字段。
 
-目前已为 **全部 26 位入藏人物**上线巅峰期真人肖像/剧照（每人 3 档 480 / 960 / 1440 宽 WebP）：
+### 收录新影像脚本
 
-- **3 张开放许可肖像（`cleared`）**：北川景子（2015，CC BY 2.0）、石原里美（2016，CC BY 2.0）、白石麻衣（2014，CC BY-SA 4.0），标注摄影师与许可协议链接；
-- **23 张公开网络档案引用（`archival`，非开放许可）**：覆盖其余 23 位人物，逐张人工目检严格排除晚年/近况照、多人错位与水印遮挡，裁切为 3:4 构图托管至 R2，详情页明确标注「档案引用 · 版权归属原权利人」及来源页链接；仅在来源标题/封面明确给出年份且落在本人 `peakYears` 内时填写 `year`，否则省略年份字段。
-
-后续取得授权或确认开放许可的原图通过一键脚本处理并上传到 R2（`--license-url` 建议一并传入）：
+通过 `pnpm ingest:media` 将本地原图裁切生成三档 WebP、上传 R2 并回写人物 JSON：
 
 ```bash
 pnpm ingest:media -- \
@@ -162,35 +198,38 @@ pnpm ingest:media -- \
   --holder "摄影师 / 版权方" --photographer "摄影师"
 ```
 
-脚本会自动：
+脚本内置两道闸门：**非 `cleared` / `permission` / `archival` 状态拒绝入库**；**`--year` 不在本人 `peakYears` 内直接拒绝**（`archival` 允许省略 `--year`）。加 `--skip-upload` 可只生成本地预览图不上传。
 
-- **许可状态闸门拦截**：非 `cleared` / `permission` / `archival` 状态直接拒绝入库；
-- **巅峰年份拦截**：`--year` 不在人物 `peakYears` 内直接拒绝（`archival` 可省略 `--year`）；
-- 用 Sharp 裁切生成 **480 / 960 / 1440** 三档 3:4 WebP；
-- 上传到 R2 桶 `setsuna-media`（对象键 `people/<slug>/<id>-{w}.webp`）并回写人物 JSON；
-- 本地同时生成 `public/media-preview/` 预览图，方便未上线 R2 前预览效果（可用 `--skip-upload` 跳过上传）。
+更详细的 R2 开通、自定义域名、CORS 配置见 **[docs/R2-SETUP.md](docs/R2-SETUP.md)**。
 
-详细开通步骤、自定义域名绑定、CORS 与下架流程见 **[docs/R2-SETUP.md](docs/R2-SETUP.md)**。
+---
 
-## 九、版权原则与许可
+## 九、版权边界与许可
 
-本站为非商业文化档案项目，媒体许可状态分为以下五类并严格执行：
+本站为非商业文化档案与美学评论项目。媒体许可状态严格分为五类，前端按状态决定是否展示照片及如何署名：
 
-| 状态 | 含义 | 是否展示照片 |
+| 状态 | 含义 | 前端处理 |
 | --- | --- | --- |
-| `cleared` | 公共领域 / CC0 / CC BY / CC BY-SA 等明确开放许可 | ✅ 上传 R2 展示，并标注署名与许可 |
-| `permission` | 已取得权利人书面授权 | ✅ 上传 R2 展示，并注明授权范围 |
-| `archival` | 公开网络渠道采集的时代档案引用（非开放许可） | ✅ 上传 R2 展示，显著标注「版权归属原权利人」与来源页，支持快速下架 |
-| `reference-only` / `pending` | 仅记录出处 / 待确认版权 | ❌ 不存 R2，展示原创花谱卡 + 出处链接 |
+| `cleared` | 公共领域 / CC0 / CC BY / CC BY-SA 等明确开放许可 | ✅ 展示 R2 图片，标注摄影师与许可链接 |
+| `permission` | 已取得权利人书面授权 | ✅ 展示 R2 图片，注明授权信息 |
+| `archival` | 公开网络渠道采集的时代档案引用（**非开放许可**） | ✅ 展示 R2 图片，显著标注「档案引用 · 版权归属原权利人」、来源页链接与下架说明 |
+| `reference-only` / `pending` | 仅记录出处 / 版权待确认 | ❌ 不上传 R2，改展示原创 SVG 花谱卡与出处链接 |
 
-- **肖像与图片版权**：所有摄影作品的版权归原摄影师、片厂、事务所或收藏机构所有，**不随本仓库许可转移**。若权利人或本人希望撤下，提交 [Takedown Issue](https://github.com/GeeekerK/setsuna/issues/new/choose) 后承诺 **24–48 小时内下架并清除 R2 对象**。
+- **肖像与摄影作品版权**：归原摄影师、片厂、事务所或机构所有，**不随本仓库的 MIT / CC 许可转移**。所有 `archival` 展示仅用于时代文化档案记录与审美评论。
+- **下架与更正承诺**：若本人、肖像权人或著作权人希望补充署名、修正信息或撤下影像，请提交 [Takedown / 勘误 Issue](https://github.com/GeeekerK/setsuna/issues/new/choose)，我们承诺 **24–48 小时内下架并删除对应 R2 对象**。
 - **代码许可**：[MIT](LICENSE)
 - **原创策展文案许可**：CC BY 4.0（详见 [NOTICE](NOTICE)）
 
-## 后续 Roadmap
+---
 
-- [ ] 逐位把 `curated-draft` 升级为 `verified`（交叉核对日文维基、官方资料与获奖记录）
-- [x] 接入首批 Wikimedia Commons 开放许可肖像（北川景子 / 石原里美 / 白石麻衣）并跑通 R2 端到端上传与 GitHub Pages 展示
-- [x] 补齐其余 23 位人物巅峰期高清肖像（`archival` 档案引用状态）并修复首页 hero 拼贴 `media` 传参，26 人全员真人图上线
-- [ ] 增加「年代胶片质感画廊」（Lightbox 浏览 + 镜头语言注释）与人物关系图谱
-- [ ] 增加英文 / 日文双语界面开关
+## 十、Roadmap
+
+- [x] 确立「物哀 × 刹那 × 采风」策展框架与 Zod 硬校验规则（1950–2018、只留巅峰）
+- [x] 完成 Claude 暖纸风视觉系统与「米白 / 月夜」双主题
+- [x] 跑通 Cloudflare R2 上传、三档 WebP 生成与 GitHub Pages 自动部署端到端链路
+- [x] 26 位入藏人物全员上线巅峰期肖像（3 张 CC 开放许可 + 23 张档案引用）
+- [x] 导航收敛为「花鉴 / 物哀」双入口，首页转向极简留白排版
+- [ ] 逐位将人物 `curated-draft` 交叉核对日文维基、官方资料与获奖记录后升级为 `verified`
+- [ ] 补充巅峰期多帧肖像画廊（Lightbox 浏览 + 镜头语言注释）
+- [ ] 继续按严格「只留盛放」标准扩充 1950–2018 年代人物池
+- [ ] 提供日文 / 英文界面语言切换
