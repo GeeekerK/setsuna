@@ -14,6 +14,7 @@ interface Props { person: Person }
 const { person } = Astro.props;
 const era = getEra(person.eraId);
 const cover = findCoverMedia(person);
+const gallery = person.media.filter(m => m.id !== cover?.id && isHostable(m) && ['portrait', 'still', 'poster', 'scan'].includes(m.kind));
 const crossLinks = getCrossEraLinks(person, 5);
 const peers = getPeopleByEra(person.eraId);
 const idx = peers.findIndex((p) => p.slug === person.slug);
@@ -57,13 +58,13 @@ const flowerLabel = flowerLabelMap[person.flower] || era.flowerLabel;
             <p style="margin-top:8px;">许可状态：{cover.license.url ? <a href={cover.license.url} target="_blank" rel="license noopener noreferrer">{cover.license.label} ↗</a> : <span>{cover.license.label}</span>}</p>
             <p style="margin-top:8px;">
               <a href={cover.sourcePage} target="_blank" rel="noopener noreferrer">前往来源页查看 ↗</a>
-              {cover.referenceUrl && <> · <a href={cover.referenceUrl} target="_blank" rel="noopener noreferrer">剧照检索参考 ↗</a></>}
+
             </p>
             <p style="margin-top:8px;" class="small">
               {cover.license.status === 'archival'
                 ? '本图采集自公开网络渠道并托管于 Cloudflare R2，仅作时代文化档案记录与美学评论之用，版权归原作者或机构所有（非开放许可）；如需补充署名或申请撤下，欢迎提交 Issue。'
                 : isHostable(cover)
-                  ? '原片经裁切转码为响应式 WebP 后托管于 Cloudflare R2，已按开放许可要求标注摄影师与许可协议。'
+                  ? '响应式 WebP 影像，按来源标注摄影师、权利归属与许可协议。'
                   : '未获开放许可或授权的原片一律不上传 R2、不热链展示；当前用原创花谱版画作为象征卡片。'}
             </p>
           </div>
@@ -96,6 +97,19 @@ const flowerLabel = flowerLabelMap[person.flower] || era.flowerLabel;
           {person.palette.map((c) => <div class="palette-swatch" style={`background:${c}`}>{c}</div>)}
         </div>
 
+        {gallery.length > 0 && (
+          <section class="prose-block">
+            <h2>影像拾遗</h2>
+            <div class="portrait-gallery">
+              {gallery.map((m) => (
+                <div class="gallery-item">
+                  <BotanicalPortrait person={person} era={era} media={m} />
+                  <p class="small muted">{m.photographer ? `${m.photographer} · ` : ''}{m.holder} · {m.license.url ? <a href={m.license.url} target="_blank" rel="license noopener noreferrer">{m.license.label}</a> : m.license.label} · <a href={m.sourcePage} target="_blank" rel="noopener noreferrer">原始出处 ↗</a></p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
         <section class="prose-block">
           <h2>她是谁</h2>
           <p>{person.summary}</p>
@@ -129,7 +143,7 @@ const flowerLabel = flowerLabelMap[person.flower] || era.flowerLabel;
               <li class="tl-item">
                 <span class="tl-year">{m.year}</span>
                 <strong>{m.title}</strong>
-                <p>{m.note}</p>
+                <p>{m.note}{m.sourceUrl && <> · <a href={m.sourceUrl} target="_blank" rel="noopener noreferrer">出处 ↗</a></>}</p>
               </li>
             ))}
           </ul>

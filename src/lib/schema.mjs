@@ -77,6 +77,9 @@ export const mediaItemSchema = z
       .string()
       .regex(/^people\/[a-z0-9-]+\/[a-z0-9-]+-\{w\}\.webp$/, 'r2Key 须形如 people/<slug>/<name>-{w}.webp')
       .optional(),
+    localKey: z.string()
+      .regex(/^people\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/, 'localKey 须形如 people/<slug>/<name>.webp')
+      .optional(),
     sourcePage: urlString('sourcePage 必须是可核对的来源页面 URL'),
     referenceUrl: urlString().optional(),
     photographer: z.string().optional(),
@@ -90,12 +93,15 @@ export const mediaItemSchema = z
   })
   .superRefine((item, ctx) => {
     const hostable = HOSTABLE_STATUSES.includes(item.license.status);
-    if (hostable && !item.r2Key) {
+    if (hostable && !item.r2Key && !item.localKey) {
       ctx.addIssue({
         code: 'custom',
         path: ['r2Key'],
-        message: '可托管状态为 cleared / permission / archival 的媒体必须提供 r2Key',
+        message: '可托管状态为 cleared / permission / archival 的媒体必须提供 r2Key 或 localKey',
       });
+    }
+    if (item.localKey && !['cleared', 'permission'].includes(item.license.status)) {
+      ctx.addIssue({ code: 'custom', path: ['localKey'], message: '本地影像必须具备开放许可或明确授权' });
     }
     if (!hostable && item.r2Key) {
       ctx.addIssue({

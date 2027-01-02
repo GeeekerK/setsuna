@@ -137,14 +137,13 @@ try {
   const mobileOverflow = await evaluate(overflowExpr);
   record('移动端首页无横向溢出', mobileOverflow.overflowPx <= 1, mobileOverflow);
 
-  // 3. 胶片手风琴点击切换
-  const filmClick = await evaluate(`(() => {
-    const panels = [...document.querySelectorAll('.film-panel')];
-    const target = panels[0];
-    target.click();
-    return { firstOpen: target.classList.contains('is-open'), openCount: document.querySelectorAll('.film-panel.is-open').length };
-  })()`);
-  record('胶片手风琴点击互斥展开', filmClick.firstOpen && filmClick.openCount === 1, filmClick);
+  // 3. 首页年代索引和精选人物链接
+  const homeNav = await evaluate(`({
+    chapters: document.querySelectorAll('.era-index-row').length,
+    featured: document.querySelectorAll('.person-card').length,
+    hero: document.querySelectorAll('.collage-grid > a').length,
+  })`);
+  record('首页五年代、六精选及四封面', homeNav.chapters === 5 && homeNav.featured === 6 && homeNav.hero === 4, homeNav);
 
   // 4. 主题切换（默认浅色 -> 月夜）
   const themeToggle = await evaluate(`(() => {
@@ -163,17 +162,25 @@ try {
     const input = document.querySelector('#filter-q') || document.querySelector('input[type="search"], .filter-top input');
     input.value = '中森明菜';
     input.dispatchEvent(new Event('input', { bubbles: true }));
-    const visible = [...document.querySelectorAll('.person-card')].filter((c) => !c.hidden && c.style.display !== 'none');
+    const visible = [...document.querySelectorAll('.person-card')].filter((c) => !c.hidden && !c.closest('[data-archive-chapter][hidden]'));
     return { visibleCount: visible.length, firstName: visible[0]?.getAttribute('data-name')?.slice(0, 12) || null, url: location.search };
   })()`);
   record('档案页关键词筛选“中森明菜”只显示 1 人', filterRes.visibleCount === 1, filterRes);
 
-  await navigate(BASE + '/archive/?era=bubble-apex');
-  const eraFilterRes = await evaluate(`(() => {
-    const visible = [...document.querySelectorAll('.person-card')].filter((c) => !c.hidden && c.style.display !== 'none');
-    return { count: visible.length };
+  const resetRes = await evaluate(`(() => {
+    document.querySelector('#reset-filters').click();
+    return { count: document.querySelector('#result-count').textContent,
+      chapters: document.querySelectorAll('[data-archive-chapter]:not([hidden])').length,
+      extras: document.querySelectorAll('#tag-group, #category-select, .sort-btn').length };
   })()`);
-  record('URL 参数 era=bubble-apex 直接筛出泡沫篇 6 人', eraFilterRes.count === 6, eraFilterRes);
+  record('恢复26位及5个年代，无多余筛选', resetRes.count === '26' && resetRes.chapters === 5 && resetRes.extras === 0, resetRes);
+
+  await navigate(BASE + '/archive/?era=bubble-apex');
+  const eraFilterRes = await evaluate(`({
+    count: document.querySelector('#bubble-apex').querySelectorAll('.person-card').length,
+    all: document.querySelectorAll('.person-card:not([hidden])').length
+  })`);
+  record('旧年代链接仍可访问且全部26位可见', eraFilterRes.count === 6 && eraFilterRes.all === 26, eraFilterRes);
 
   // 6. 人物详情页只呈现巅峰年份（页面不含后期人生内容）
   await navigate(BASE + '/people/nakamori-akina/');
@@ -184,6 +191,28 @@ try {
     specimenCount: document.querySelectorAll('.specimen-plate').length
   })`);
   record('人物页正常渲染且无“晚年”内容', personCheck.title === '中森明菜' && !personCheck.hasLateWord, personCheck);
+
+  // 7. R2 访问失败时保留可读的花谱；本地开放照片无需 R2
+  await send('Network.enable');
+  await send('Network.setBlockedURLs', { urls: ['*r2.dev/*'] });
+  await navigate(BASE + '/people/nakamori-akina/');
+  await sleep(800);
+  const inaccessible = await evaluate(`({
+    fallback: !document.querySelector('[data-portrait-fallback]').hidden,
+    photoHidden: document.querySelector('[data-portrait-photo]').hidden
+  })`);
+  record('R2 不可达时封面降级，不出现破图', inaccessible.fallback && inaccessible.photoHidden, inaccessible);
+
+  await navigate(BASE + '/people/hara-setsuko/');
+  const local = await evaluate(`({
+    loaded: document.querySelector('[data-portrait-image]').naturalWidth > 0,
+    local: new URL(document.querySelector('[data-portrait-image]').currentSrc).origin === location.origin,
+    gallery: !!document.querySelector('.portrait-gallery'),
+    corrected: document.body.innerText.includes('孝子'),
+    noGenericSearch: !document.querySelector('a[href*="google.com/search"]')
+  })`);
+  record('原节子本地肖像、影像拾遗及已更正角色', local.loaded && local.local && local.gallery && local.corrected && local.noGenericSearch, local);
+  await send('Network.setBlockedURLs', { urls: [] });
 
   // 7. 保存最终移动截图
   await setViewport(390, 2200);

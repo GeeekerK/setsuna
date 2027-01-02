@@ -72,7 +72,7 @@
     {
       "id": "shiraishi-mai-portrait-2014-htc",
       "kind": "portrait",
-      "caption": "2014 年 HTC 品牌联合活动肖像（台北）",
+      "caption": "2014 年 HTC 品牌联合活动肖像（台北）（裁切、WebP 转换）",
       "year": 2014,
       "r2Key": "people/shiraishi-mai/portrait-2014-htc-{w}.webp",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Mai_Shiraishi_Nogizaka46_HTC_event_20140903.jpg",
@@ -83,21 +83,8 @@
         "label": "CC BY-SA 4.0",
         "url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "status": "cleared"
-      }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "2014–2018 年巅峰肖像索引",
-      "year": 2017,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E9%BA%BB%E8%A1%A3",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E7%99%BD%E7%9F%B3%E9%BA%BB%E8%A1%A3%20%E3%82%A4%E3%83%B3%E3%83%95%E3%83%AB%E3%82%A8%E3%83%B3%E3%82%B5%E3%83%BC%202017%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
+      },
+      "localKey": "people/shiraishi-mai/commons-2014.webp"
     }
   ],
   "sources": [

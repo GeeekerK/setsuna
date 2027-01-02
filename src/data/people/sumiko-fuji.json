@@ -10,8 +10,8 @@
   "eraId": "seichou-screen",
   "category": "actress",
   "countryLabel": "日本",
-  "born": "1945-03-26",
-  "birthPlace": "东京都",
+  "born": "1945-12-01",
+  "birthPlace": "和歌山县",
   "peakYears": [
     1968,
     1971
@@ -44,10 +44,10 @@
       "note": "东映时代剧，开启女性主演的“绯牡丹”系列热潮。"
     },
     {
-      "year": 1970,
-      "title": "《日本女侠传》首作",
+      "year": 1969,
+      "title": "《日本女侠传 侠客艺者》（日本女俠伝 俠客芸者）",
       "type": "电影",
-      "note": "延续女侠复仇主线，造型凌厉华丽。"
+      "note": "山下耕作执导，饰博多艺妓信次。"
     }
   ],
   "milestones": [
@@ -57,9 +57,10 @@
       "note": "打破男性独占博徒片的格局，确立“东映女侠”新标杆。"
     },
     {
-      "year": 1970,
-      "title": "主演《日本女侠传》系列",
-      "note": "将古典和服美学与硬核动作戏融为一体。"
+      "year": 1969,
+      "title": "主演《日本女侠传 侠客艺者》",
+      "note": "以博多艺妓信次为主角，结合和服美学与时代剧表达。",
+      "sourceUrl": "https://www.nfaj.go.jp/program/kinoshita-2016-4-50/"
     },
     {
       "year": 1971,
@@ -80,20 +81,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1968 年《绯牡丹博徒》时期剧照索引",
-      "year": 1968,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%8F%B8%E7%B4%94%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%AF%8C%E5%8F%B8%E7%BA%AF%E5%AD%90%20%E7%B7%8B%E7%89%A1%E4%B8%B9%E5%8D%9A%E5%BE%92%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -101,6 +88,16 @@
       "title": "富司純子（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%8F%B8%E7%B4%94%E5%AD%90"
+    },
+    {
+      "title": "《日本女侠传 侠客艺者》作品资料",
+      "publisher": "日本国立电影档案馆",
+      "url": "https://www.nfaj.go.jp/program/kinoshita-2016-4-50/"
+    },
+    {
+      "title": "富司纯子演员介绍",
+      "publisher": "电影《椿の庭》官网",
+      "url": "https://www.bitters.co.jp/tsubaki/cast/"
     }
   ],
   "verification": "curated-draft"

@@ -11,7 +11,7 @@
   "category": "actress",
   "countryLabel": "日本",
   "born": "1973-10-13",
-  "birthPlace": "东京都世田谷区",
+  "birthPlace": "神奈川县横滨市",
   "peakYears": [
     1998,
     2000
@@ -40,7 +40,7 @@
       "year": 1998,
       "title": "《麻辣教师 GTO》（GTO）",
       "type": "电视剧",
-      "note": "富士台月九主演饰冬月梓，与反町隆史共演校园名剧。"
+      "note": "饰冬月梓，与反町隆史共演校园名剧。"
     },
     {
       "year": 1999,
@@ -58,8 +58,9 @@
   "milestones": [
     {
       "year": 1998,
-      "title": "主演《GTO》热播",
-      "note": "知性干净的老师形象一炮而红，成为新一代国民女神。"
+      "title": "出演《GTO》热播",
+      "note": "知性干净的老师形象一炮而红，成为新一代国民女神。",
+      "sourceUrl": "https://www.ktv.jp/gto/"
     },
     {
       "year": 1999,
@@ -85,20 +86,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1999 年巅峰期电视剧肖像索引",
-      "year": 1999,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B6%8B%E8%8F%9C%E3%80%85%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E6%9D%BE%E5%B2%9B%E8%8F%9C%E8%8F%9C%E5%AD%90%20%E9%AD%94%E5%A5%B3%E7%9A%84%E6%9D%A1%E4%BB%B6%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -106,6 +93,16 @@
       "title": "松嶋菜々子（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B6%8B%E8%8F%9C%E3%80%85%E5%AD%90"
+    },
+    {
+      "title": "《GTO》作品资料",
+      "publisher": "关西电视台",
+      "url": "https://www.ktv.jp/gto/"
+    },
+    {
+      "title": "松岛菜菜子人物介绍",
+      "publisher": "Seventh Avenue",
+      "url": "https://www.7th-avenue.co.jp/profile/detail_chinese.php?id=matsushima"
     }
   ],
   "verification": "curated-draft"

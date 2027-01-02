@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { eraSchema, personSchema, ERA_IDS, CATEGORY_IDS, PEAK_YEAR_MIN, PEAK_YEAR_MAX, HOSTABLE_STATUSES } from '../src/lib/schema.mjs';
@@ -82,6 +82,9 @@ for (const file of files) {
   catCounts[p.category] = (catCounts[p.category] || 0) + 1;
 
   for (const m of p.media) {
+    if (m.localKey && (!m.localKey.startsWith(`people/${p.slug}/`) || !existsSync(join(root, 'public', 'media', m.localKey)))) {
+      errors.push(`${file}: 本地影像缺失或路径不匹配: ${m.localKey}`);
+    }
     if (HOSTABLE_STATUSES.includes(m.license.status)) hostableCount++;
     else refOnlyCount++;
   }

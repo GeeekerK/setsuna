@@ -24,7 +24,7 @@
   "featured": true,
   "order": 1,
   "oneLine": "“永远的少女”：低眉时温柔如水，抬眸时辽阔如山，小津镜头里最深的留白。",
-  "summary": "原节子原名会田昌江，是战后日本电影最具国际声誉的女优之一。她与黑泽明、小津安二郎、成濑巳喜男等巨匠合作，尤以在《东京物语》《麦秋》《东京暮色》中塑造的“纪子”系列角色深入人心。她的面庞兼有西洋式的立体轮廓与东方的含蓄克制，被影评界誉为具有古典雕像般永恒感的存在。",
+  "summary": "原节子原名会田昌江，是战后日本电影最具国际声誉的女优之一。她与黑泽明、小津安二郎、成濑巳喜男等巨匠合作，尤以在《东京物语》《麦秋》中塑造的纪子，以及《东京暮色》中饰演的孝子深入人心。她的面庞兼有西洋式的立体轮廓与东方的含蓄克制，被影评界誉为具有古典雕像般永恒感的存在。",
   "eraContext": "1950 年代的日本刚从战争创伤中复苏，原节子以《麦秋》中独立选择婚姻的纪子和《东京物语》中温柔体谅亡夫父母的儿媳形象，恰好承载了战后日本社会对“新生活与新女性”的想象。在 1950 年代这段银幕巅峰期，她把属于一个时代的端庄与温柔留在了黑白胶片里。",
   "aestheticTags": [
     "dianya",
@@ -53,7 +53,7 @@
       "year": 1957,
       "title": "《东京暮色》",
       "type": "电影",
-      "note": "小津晚期黑白作品，展现深沉内敛的女性情感层次。"
+      "note": "小津安二郎执导，饰杉山家的长女沼田孝子。"
     }
   ],
   "milestones": [
@@ -69,11 +69,28 @@
     },
     {
       "year": 1957,
-      "title": "与小津继续黑白银幕合作",
-      "note": "在高度商业化的彩色片潮流中，她与小津坚守淡雅深沉的黑白长镜头美学。"
+      "title": "出演小津安二郎《东京暮色》",
+      "note": "饰带着孩子回到父亲家中的姐姐孝子，刻画家庭关系中的沉重情绪。",
+      "sourceUrl": "https://www.shochiku.co.jp/cinema/database/03078/"
     }
   ],
   "media": [
+    {
+      "caption": "原节子 · 1955 年《サンケイグラフ》肖像",
+      "year": 1955,
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hara-Setsuko-2.jpg",
+      "photographer": "摄影者未载",
+      "holder": "刊载：产经新闻社（公有领域）",
+      "license": {
+        "status": "cleared",
+        "spdx": "LicenseRef-PublicDomain",
+        "label": "公有领域（PD-Japan-oldphoto / PD-1996）",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-Japan-oldphoto"
+      },
+      "id": "commons-1955",
+      "kind": "portrait",
+      "localKey": "people/hara-setsuko/commons-1955.webp"
+    },
     {
       "id": "peak-portrait",
       "kind": "portrait",
@@ -85,20 +102,6 @@
         "spdx": "LicenseRef-Copyright-Original",
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
-      }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1953 年《东京物语》时期肖像索引（待开放授权原片入藏）",
-      "year": 1953,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%AF%80%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%8E%9F%E8%8A%82%E5%AD%90%201953%20%E6%9D%B1%E4%BA%AC%E7%89%A9%E8%AA%9E%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
       }
     }
   ],
@@ -112,6 +115,11 @@
       "title": "东京物语（影片资料）",
       "publisher": "日本映画データベース",
       "url": "https://www.japanese-cinema-db.jp/"
+    },
+    {
+      "title": "《东京暮色》作品资料",
+      "publisher": "松竹",
+      "url": "https://www.shochiku.co.jp/cinema/database/03078/"
     }
   ],
   "verification": "curated-draft"

@@ -1,5 +1,5 @@
 import { HOSTABLE_STATUSES } from './schema.mjs';
-import { mediaUrl } from './url';
+import { mediaUrl, withBase } from './url';
 
 export interface MediaItemData {
   id: string;
@@ -7,6 +7,7 @@ export interface MediaItemData {
   caption: string;
   year?: number;
   r2Key?: string;
+  localKey?: string;
   sourcePage: string;
   referenceUrl?: string;
   photographer?: string;
@@ -20,20 +21,29 @@ export interface MediaItemData {
 }
 
 export function isHostable(media: MediaItemData): boolean {
-  return HOSTABLE_STATUSES.includes(media.license.status) && Boolean(media.r2Key);
+  return HOSTABLE_STATUSES.includes(media.license.status) && Boolean(media.localKey || media.r2Key);
 }
 
 export function resolveMediaSrc(media: MediaItemData, width: 480 | 960 | 1440 = 960): string | null {
-  if (!isHostable(media) || !media.r2Key) return null;
-  return mediaUrl(media.r2Key.replace('{w}', String(width)));
+  if (!isHostable(media)) return null;
+  if (media.localKey) return withBase(`media/${media.localKey}`);
+  return media.r2Key ? mediaUrl(media.r2Key.replace('{w}', String(width))) : null;
 }
 
 export function resolveSrcSet(media: MediaItemData): string | undefined {
-  if (!isHostable(media) || !media.r2Key) return undefined;
-  const widths = [480, 960, 1440] as const;
-  return widths
-    .map((w) => `${mediaUrl(media.r2Key!.replace('{w}', String(w)))} ${w}w`)
+  if (!isHostable(media) || media.localKey) return undefined;
+  return ([480, 960, 1440] as const)
+    .map((w) => `${resolveMediaSrc(media, w)} ${w}w`)
     .join(', ');
+}
+
+export function resolveFallbacks(media: MediaItemData): string[] {
+  if (!isHostable(media)) return [];
+  const urls = ([480, 960, 1440] as const).map((w) => resolveMediaSrc(media, w)!);
+  if (media.localKey && media.r2Key) {
+    urls.push(...([480, 960, 1440] as const).map((w) => mediaUrl(media.r2Key!.replace('{w}', String(w)))));
+  }
+  return [...new Set(urls)];
 }
 
 export const LICENSE_STATUS_TEXT: Record<MediaItemData['license']['status'], string> = {

@@ -1,175 +1,88 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PersonCard from '../components/PersonCard.astro';
-import { people, eras, CATEGORY_LABELS } from '../lib/archive';
-import { AESTHETIC_TAGS } from '../lib/schema.mjs';
+import { people, eras, getPeopleByEra } from '../lib/archive';
+import { withBase } from '../lib/url';
 ---
-
-<BaseLayout title="盛放档案检索" description="检索日本战后 1949 后至令和前（1950–2018）出名女性的巅峰盛放切片。">
+<BaseLayout title="盛放档案" description="按年代浏览日本 1950–2018 的盛放切片。">
   <div class="container">
     <div class="page-intro">
-      <p class="eyebrow">ARCHIVE · 26 枚盛放切片</p>
+      <p class="eyebrow">ARCHIVE · {people.length} 枚盛放切片</p>
       <h1>盛放档案</h1>
-      <p>每一枚切片都属于日本的那个年代。用关键词、年代篇章或“清冽、明艳、英气”这样的美的坐标自由组合，还可以把筛选后的链接直接分享给朋友。</p>
+      <p>从战后银幕到平成末年，沿五个年代翻阅花鉴。也可以按名字直接找到她。</p>
     </div>
-
-    <div class="archive-toolbar" role="region" aria-label="档案筛选器">
-      <div class="filter-top">
+    <div class="archive-toolbar">
+      <div class="archive-simple">
         <div class="field">
-          <label for="archive-search">关键词（中文名 / 日文原名 / 罗马字 / 出生地）</label>
-          <input id="archive-search" class="search-input" type="search" placeholder="例如：明菜、百惠、Matsuda、横滨…" autocomplete="off" />
+          <label for="archive-search">按人物姓名查找</label>
+          <input id="archive-search" class="search-input" type="search" placeholder="中文名 / 日文原名 / 罗马字" autocomplete="off" />
         </div>
-        <div class="field">
-          <label for="era-select">年代篇章</label>
-          <select id="era-select" class="select-input">
-            <option value="">全部年代篇章（5 个）</option>
-            {eras.map((e) => <option value={e.id}>{e.nameZh}（{e.years[0]}–{e.years[1]}）</option>)}
-          </select>
-        </div>
-        <div class="field">
-          <label for="category-select">身份类别</label>
-          <select id="category-select" class="select-input">
-            <option value="">全部类别</option>
-            {Object.entries(CATEGORY_LABELS).map(([id, label]) => <option value={id}>{label}</option>)}
-          </select>
+        <div class="toolbar-status">
+          <span aria-live="polite"><strong id="result-count">{people.length}</strong> / {people.length} 位</span>
+          <button type="button" id="reset-filters" class="link-btn">查看全部</button>
         </div>
       </div>
-
-      <div class="chip-group" id="tag-group">
-        <span class="chip-group-label">美的坐标（单选，再次点击取消）</span>
-        {AESTHETIC_TAGS.map((t) => (
-          <button type="button" class="tag-btn" data-tag={t.id} aria-pressed="false" title={t.hint}>{t.label}</button>
-        ))}
-      </div>
-
-      <div class="chip-group" style="margin-bottom:0;">
-        <span class="chip-group-label">排序</span>
-        <button type="button" class="tag-btn sort-btn" data-sort="default" aria-pressed="true">策展年代默认</button>
-        <button type="button" class="tag-btn sort-btn" data-sort="peak-asc" aria-pressed="false">巅峰起点由早到晚</button>
-        <button type="button" class="tag-btn sort-btn" data-sort="peak-desc" aria-pressed="false">巅峰起点由晚到早</button>
-      </div>
-
-      <div class="toolbar-status">
-        <span>正在展示 <strong id="result-count" style="color:var(--clay)">{people.length}</strong> / {people.length} 位</span>
-        <button type="button" id="reset-filters" class="link-btn">清空全部筛选 ↺</button>
-      </div>
+      <nav class="decade-nav archive-chapter-nav" aria-label="跳转年代">
+        {eras.map((era) => <a href={`#${era.id}`}>{era.years[0]}–{era.years[1]}</a>)}
+      </nav>
     </div>
-
-    <div class="people-grid" id="archive-grid">
-      {people.map((person, index) => <PersonCard person={person} index={index} reveal={false} />)}
-    </div>
-
+    {eras.map((era) => (
+      <section class="archive-chapter" id={era.id} data-archive-chapter>
+        <div class="archive-chapter-heading" style={`--era-accent:${era.accent}`}>
+          <h2><a href={withBase(`/eras/${era.slug}/`)}>{era.nameZh}</a></h2>
+          <span class="muted mono">{era.years[0]}–{era.years[1]}</span>
+        </div>
+        <div class="people-grid">
+          {getPeopleByEra(era.id).map((person, index) => <PersonCard person={person} index={index} reveal={false} />)}
+        </div>
+      </section>
+    ))}
     <div class="empty-state" id="empty-state">
-      <p class="serif" style="font-size:24px; margin-bottom:10px;">没有找到这一组条件下的盛放切片</p>
-      <p class="small">试试放宽年代或取消标签；如果你有想推荐的日本时代美人，欢迎去 GitHub 提交采风提名。</p>
+      <p class="serif" style="font-size:24px; margin-bottom:10px;">未找到对应人物</p>
+      <p class="small">试试另一种姓名写法。</p>
     </div>
   </div>
-
   <script>
-    (function () {
-      function mustEl<T extends HTMLElement>(id: string): T {
-        const el = document.getElementById(id);
-        if (!el) throw new Error(`Missing element #${id}`);
-        return el as T;
-      }
-      const searchEl = mustEl<HTMLInputElement>('archive-search');
-      const eraEl = mustEl<HTMLSelectElement>('era-select');
-      const catEl = mustEl<HTMLSelectElement>('category-select');
-      const grid = mustEl<HTMLElement>('archive-grid');
-      const countEl = mustEl<HTMLElement>('result-count');
-      const emptyEl = mustEl<HTMLElement>('empty-state');
-      const resetBtn = document.getElementById('reset-filters');
-
-      const cards = Array.from(grid.querySelectorAll<HTMLElement>('.person-card'));
-      const originalOrder = new Map(cards.map((el, idx) => [el, idx]));
-      const tagBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('#tag-group .tag-btn'));
-      const sortBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('.sort-btn'));
-
-      let activeTag = '';
-      let sortMode = 'default';
-
-      function syncFromUrl() {
-        const params = new URLSearchParams(window.location.search);
-        searchEl.value = params.get('q') || '';
-        eraEl.value = params.get('era') || '';
-        catEl.value = params.get('cat') || '';
-        activeTag = params.get('tag') || '';
-        sortMode = params.get('sort') || 'default';
-        tagBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tag === activeTag)));
-        sortBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sort === sortMode)));
-      }
-
-      function apply(updateUrl = true) {
-        const q = searchEl.value.trim().toLowerCase();
-        const era = eraEl.value;
-        const cat = catEl.value;
+    const search = document.querySelector<HTMLInputElement>('#archive-search')!;
+    const reset = document.querySelector<HTMLButtonElement>('#reset-filters')!;
+    const count = document.querySelector<HTMLElement>('#result-count')!;
+    const empty = document.querySelector<HTMLElement>('#empty-state')!;
+    const chapters = Array.from(document.querySelectorAll<HTMLElement>('[data-archive-chapter]'));
+    const normalize = (value: string) => value.normalize('NFKC').toLowerCase().replace(/\s/g, '');
+    function apply(updateUrl = true) {
+      const query = normalize(search.value);
+      let total = 0;
+      for (const chapter of chapters) {
         let visible = 0;
-
-        for (const card of cards) {
-          const matchQ = !q || (card.dataset.name || '').includes(q);
-          const matchEra = !era || card.dataset.era === era;
-          const matchCat = !cat || card.dataset.category === cat;
-          const tags = (card.dataset.tags || '').split(',');
-          const matchTag = !activeTag || tags.includes(activeTag);
-          const show = matchQ && matchEra && matchCat && matchTag;
-          card.style.display = show ? '' : 'none';
-          if (show) visible++;
+        for (const card of chapter.querySelectorAll<HTMLElement>('.person-card')) {
+          card.hidden = !normalize(card.dataset.name || '').includes(query);
+          if (!card.hidden) visible++;
         }
-
-        const sorted = [...cards].sort((a, b) => {
-          if (sortMode === 'peak-asc') return Number(a.dataset.peakStart) - Number(b.dataset.peakStart);
-          if (sortMode === 'peak-desc') return Number(b.dataset.peakStart) - Number(a.dataset.peakStart);
-          return (originalOrder.get(a) ?? 0) - (originalOrder.get(b) ?? 0);
-        });
-        sorted.forEach((c) => grid.appendChild(c));
-
-        countEl.textContent = String(visible);
-        emptyEl.classList.toggle('show', visible === 0);
-
-        if (updateUrl) {
-          const params = new URLSearchParams();
-          if (q) params.set('q', q);
-          if (era) params.set('era', era);
-          if (cat) params.set('cat', cat);
-          if (activeTag) params.set('tag', activeTag);
-          if (sortMode !== 'default') params.set('sort', sortMode);
-          const qs = params.toString();
-          history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
-        }
+        chapter.hidden = visible === 0;
+        total += visible;
       }
-
-      searchEl.addEventListener('input', () => apply());
-      eraEl.addEventListener('change', () => apply());
-      catEl.addEventListener('change', () => apply());
-      tagBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const next = btn.dataset.tag || '';
-          activeTag = activeTag === next ? '' : next;
-          tagBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tag === activeTag)));
-          apply();
-        });
-      });
-      sortBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          sortMode = btn.dataset.sort || 'default';
-          sortBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-          apply();
-        });
-      });
-      resetBtn?.addEventListener('click', () => {
-        searchEl.value = '';
-        eraEl.value = '';
-        catEl.value = '';
-        activeTag = '';
-        sortMode = 'default';
-        tagBtns.forEach((b) => b.setAttribute('aria-pressed', 'false'));
-        sortBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sort === 'default')));
-        apply();
-      });
-      window.addEventListener('popstate', () => { syncFromUrl(); apply(false); });
-
-      syncFromUrl();
+      count.textContent = String(total);
+      empty.classList.toggle('show', total === 0);
+      if (updateUrl) {
+        const url = new URL(location.href);
+        url.search = '';
+        if (search.value.trim()) url.searchParams.set('q', search.value.trim());
+        history.replaceState(null, '', url);
+      }
+    }
+    function readUrl() {
+      const params = new URLSearchParams(location.search);
+      search.value = params.get('q') || '';
       apply(false);
-    })();
+      // Older shared era links still navigate to their chapter.
+      const era = params.get('era');
+      if (era && !location.hash && !search.value && chapters.some(c => c.id === era)) {
+        document.getElementById(era)?.scrollIntoView();
+      }
+    }
+    search.addEventListener('input', () => apply());
+    reset.addEventListener('click', () => { search.value = ''; apply(); });
+    addEventListener('popstate', readUrl);
+    readUrl();
   </script>
 </BaseLayout>

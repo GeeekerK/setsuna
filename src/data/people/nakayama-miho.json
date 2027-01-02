@@ -48,7 +48,7 @@
       "year": 1995,
       "title": "《情书》（Love Letter）",
       "type": "电影",
-      "note": "岩井俊二执导，饰渡边博子与少年藤井树的同名少女，成为亚洲纯爱电影标杆。"
+      "note": "岩井俊二执导，饰成年渡边博子及成年女性藤井树，成为亚洲纯爱电影经典。"
     }
   ],
   "milestones": [
@@ -65,7 +65,8 @@
     {
       "year": 1996,
       "title": "凭《情书》获电影大奖最佳女主角",
-      "note": "获得日本电影学院奖最优秀主演女优赏，演技获得权威加冕。"
+      "note": "凭此片获蓝丝带奖、报知电影奖等主演女演员奖。",
+      "sourceUrl": "https://www.loveletter4k.jp/"
     }
   ],
   "media": [
@@ -81,20 +82,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1995 年《情书》时期剧照索引",
-      "year": 1995,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%BE%8E%E7%A9%82",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E4%B8%AD%E5%B1%B1%E7%BE%8E%E7%A9%97%20Love%20Letter%201995%20%E5%B0%8F%E6%A8%BD%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -102,6 +89,11 @@
       "title": "中山美穂（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%BE%8E%E7%A9%82"
+    },
+    {
+      "title": "《情书》4K修复版作品资料",
+      "publisher": "电影发行方",
+      "url": "https://www.loveletter4k.jp/"
     }
   ],
   "verification": "curated-draft"

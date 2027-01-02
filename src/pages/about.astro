@@ -67,12 +67,12 @@ import { withBase } from '../lib/url';
       <section class="prose-section" id="copyright">
         <h2>四、Cloudflare R2 托管与版权边界</h2>
         <p>
-          代码与策展文字托管在 GitHub <a href={SITE_META.repoUrl} target="_blank" rel="noopener noreferrer" style="color:var(--clay); text-decoration:underline;">GeeekerK/setsuna</a>；展示用图片统一转码为 3:4 响应式 WebP 后存放于 Cloudflare R2。当前 26 位入藏人物<strong>全部展示其巅峰期真实肖像或经典剧照</strong>，其中 3 张为 Wikimedia Commons 开放许可（cleared），23 张为公开网络采集的时代档案引用（archival，非开放许可）。
+          代码与策展文字托管在 GitHub <a href={SITE_META.repoUrl} target="_blank" rel="noopener noreferrer" style="color:var(--clay); text-decoration:underline;">GeeekerK/setsuna</a>；影像以 WebP 展示。已核验开放许可或公有领域的影像优先从站点本地加载，其余既有档案影像仍由 Cloudflare R2 提供。当前 26 位人物均配置封面；开放许可或公有领域影像共有 6 张，既有非开放许可档案影像 23 张。图片暂时无法加载时，会显示原创花谱版画，并保留明确的出处与许可信息。
         </p>
         <ul>
           <li><strong>cleared / permission：</strong>Public Domain、CC0、CC BY、CC BY-SA 或已取得权利人明确书面授权的素材，标注摄影师、来源页与许可协议链接。</li>
-          <li><strong>archival（档案引用 · 非开放许可）：</strong>来自公开网络渠道的巅峰期剧照、杂志写真或唱片封面肖像，经人工逐张筛选（严格排除晚年与近况照），裁去边角媒体水印后仅作时代文化档案记录与美学评论展示；每张均注明来源页，版权归属原摄影师、片厂、事务所或收藏机构所有。年份仅在来源明确给出时标注，绝不编造。</li>
-          <li><strong>reference-only / pending：</strong>未上传原图、仅保留出处索引或等待许可核验的条目，前台以原创植物花谱版画呈现。</li>
+          <li><strong>archival（档案引用 · 非开放许可）：</strong>来自公开网络渠道的巅峰期剧照、杂志写真或唱片封面肖像，经人工逐张筛选（严格排除晚年与近况照），仅作为原有时代文化档案记录与美学评论展示；每张均注明来源页，版权归属原摄影师、片厂、事务所或收藏机构所有。年份仅在来源明确给出时标注，绝不编造。</li>
+          <li><strong>reference-only / pending：</strong>未获得授权的新增影像仅在有具体出处时记录；不以泛化图片搜索链接代替照片。</li>
           <li><strong>下架承诺：</strong>若您是图片权利人、相关人物本人或代理人，认为条目构成侵权或事实失实，请提交 GitHub「版权/肖像异议」Issue。核实后将在 24–48 小时内从 R2 删除对象并下架条目（紧急情况可先删后审）。</li>
         </ul>
         <div class="callout">

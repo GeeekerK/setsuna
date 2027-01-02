@@ -9,7 +9,7 @@
   "eraId": "seichou-screen",
   "category": "actress",
   "countryLabel": "日本",
-  "born": "1945-08-13",
+  "born": "1945-03-13",
   "birthPlace": "东京都涩谷区",
   "peakYears": [
     1960,
@@ -40,7 +40,7 @@
       "year": 1962,
       "title": "《いつでも夢を》（与桥幸夫合唱）",
       "type": "单曲唱片",
-      "note": "传唱度极高的青春对唱名曲，拿下当年日本唱片大赏重要奖项。"
+      "note": "与桥幸夫合唱，获1962年日本唱片大赏大奖。"
     },
     {
       "year": 1963,
@@ -58,7 +58,8 @@
     {
       "year": 1962,
       "title": "合唱曲《いつでも夢を》大热",
-      "note": "歌谣与银幕双重发力，稳坐全民初恋偶像位置。"
+      "note": "歌谣与银幕双重发力，稳坐全民初恋偶像位置。",
+      "sourceUrl": "https://www.tbsradio.jp/personality/yoshinaga-sayuri/"
     },
     {
       "year": 1963,
@@ -79,20 +80,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1963 年《伊豆的舞女》时期肖像索引",
-      "year": 1963,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%B0%B8%E5%B0%8F%E7%99%BE%E5%90%88",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%90%89%E6%B0%B8%E5%B0%8F%E7%99%BE%E5%90%88%20%E4%BC%8A%E8%B1%86%E3%81%AE%E8%B8%8A%E5%AD%90%201963%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -100,6 +87,11 @@
       "title": "吉永小百合（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%B0%B8%E5%B0%8F%E7%99%BE%E5%90%88"
+    },
+    {
+      "title": "吉永小百合人物资料",
+      "publisher": "TBS Radio",
+      "url": "https://www.tbsradio.jp/personality/yoshinaga-sayuri/"
     }
   ],
   "verification": "curated-draft"

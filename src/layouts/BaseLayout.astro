@@ -44,6 +44,33 @@ const desc = description ?? `${SITE_META.epigraph} 刹那花鉴记录日本战�
         }
       })();
     </script>
+    <script is:inline>
+      (function () {
+        function retry(img) {
+          if (!img.matches('[data-portrait-image]')) return;
+          var frame = img.closest('.portrait-box');
+          if (!frame || frame.querySelector('[data-portrait-photo]').hidden) return;
+          var tried = img.dataset.tried ? JSON.parse(img.dataset.tried) : [];
+          var failed = img.currentSrc || img.src;
+          tried.push(failed);
+          var urls = JSON.parse(img.dataset.fallbacks || '[]');
+          var next = urls.find(function (url) {
+            return !tried.includes(new URL(url, document.baseURI).href);
+          });
+          img.dataset.tried = JSON.stringify(tried);
+          if (next) {
+            img.removeAttribute('srcset');
+            img.src = next;
+          } else {
+            frame.querySelector('[data-portrait-photo]').hidden = true;
+            frame.querySelector('[data-portrait-fallback]').hidden = false;
+          }
+        }
+        document.addEventListener('error', function (event) {
+          if (event.target instanceof HTMLImageElement) retry(event.target);
+        }, true);
+      })();
+    </script>
   </head>
   <body>
     <div class="aurora-bg" aria-hidden="true">

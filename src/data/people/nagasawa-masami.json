@@ -51,10 +51,10 @@
       "note": "富士台月九主演饰吉田礼，与山下智久共演穿越初恋神剧。"
     },
     {
-      "year": 2010,
-      "title": "《月之恋人》（月の恋人）",
+      "year": 2009,
+      "title": "《弯曲吧！汤匙》（曲がれ！スプーン）",
       "type": "电视剧",
-      "note": "主演职场女性二木玲子，展现更成熟的都会气质。"
+      "note": "主演电视节目工作人员樱井米，展现轻盈的喜剧表演。"
     }
   ],
   "milestones": [
@@ -69,9 +69,10 @@
       "note": "“礼”一角成为平成青春校园剧不可磨灭的符号。"
     },
     {
-      "year": 2010,
-      "title": "担纲《月之恋人》女主",
-      "note": "从国民初恋少女平滑过渡至成熟都会女性形象。"
+      "year": 2009,
+      "title": "主演《弯曲吧！汤匙》",
+      "note": "在奇幻喜剧中探索不同于纯爱作品的演技。",
+      "sourceUrl": "https://www.fujitv.co.jp/movie/01movie/20090000_11_M00.html"
     }
   ],
   "media": [
@@ -88,20 +89,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "2004–2007 年巅峰期肖像索引",
-      "year": 2007,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%BE%A4%E3%81%BE%E3%81%95%E3%81%BF",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E9%95%BF%E6%B3%BD%E9%9B%85%E7%BE%8E%20%E4%B8%96%E7%95%8C%E3%81%AE%E4%B8%AD%E5%BF%83%E3%81%A7%E6%84%9B%E3%82%92%E3%81%95%E3%81%91%E3%81%B6%202004%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -109,6 +96,11 @@
       "title": "長澤まさみ（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%BE%A4%E3%81%BE%E3%81%95%E3%81%BF"
+    },
+    {
+      "title": "《曲がれ！スプーン》作品资料",
+      "publisher": "富士电视台",
+      "url": "https://www.fujitv.co.jp/movie/01movie/20090000_11_M00.html"
     }
   ],
   "verification": "curated-draft"

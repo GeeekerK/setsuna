@@ -379,6 +379,17 @@ p { margin: 0; }
 .palette-dots i { width: 11px; height: 11px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, 0.1); box-shadow: 0 1px 2px rgba(0,0,0,0.12); }
 
 .photo-frame { margin: 0; height: 100%; }
+.portrait-box [hidden], .archive-chapter[hidden], .person-card[hidden] { display: none !important; }
+.archive-chapter { margin: 36px 0 60px; scroll-margin-top: 100px; }
+.archive-chapter-heading { display:flex; align-items: baseline; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:22px; }
+.archive-chapter-heading h2 { font-size:clamp(25px,3vw,34px); }
+.archive-simple { display:flex; align-items:end; gap:18px; flex-wrap:wrap; }
+.archive-simple .field { flex: 1 1 240px; max-width: 550px; }
+.archive-simple .toolbar-status { flex:1 1 170px; border: 0; padding: 0 0 12px; }
+.archive-chapter-nav { margin:18px 0 0; }
+.portrait-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:20px; }
+.portrait-gallery .gallery-item { min-width:0; max-width:320px; }
+.gallery-item .small { margin-top:8px; }
 .photo-frame img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; display: block; }
 .photo-caption { font-size: 12px; color: var(--muted); padding: 8px 2px 0; line-height: 1.6; }
 

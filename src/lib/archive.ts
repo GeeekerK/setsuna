@@ -1,6 +1,6 @@
 import erasRaw from '../data/eras.json';
 import { eraSchema, personSchema, AESTHETIC_TAGS, CATEGORY_LABELS } from './schema.mjs';
-import type { MediaItemData } from './media';
+import { isHostable, type MediaItemData } from './media';
 
 export type Person = ReturnType<typeof personSchema.parse>;
 export type Era = ReturnType<typeof eraSchema.parse>;
@@ -58,7 +58,7 @@ export function getPersonBySlug(slug: string): Person | undefined {
 export function findCoverMedia(person: Person): MediaItemData | undefined {
   return (
     person.media.find(
-      (m) => (m.kind === 'portrait' || m.kind === 'still') && m.r2Key,
+      (m) => (m.kind === 'portrait' || m.kind === 'still') && isHostable(m),
     ) ??
     person.media.find((m) => m.kind === 'portrait' || m.kind === 'still')
   );

@@ -14,18 +14,13 @@ const { person, index, eager = false, reveal = true } = Astro.props;
 const era = getEra(person.eraId);
 const cover = findCoverMedia(person);
 const no = index !== undefined ? String(index + 1).padStart(2, '0') : person.slug.slice(0, 4).toUpperCase();
-const searchText = [person.nameZh, person.nameOriginal, person.nameEn, person.aliases.join(' '), person.birthPlace].join(' ').toLowerCase();
+const searchText = [person.nameZh, person.nameOriginal, person.nameEn, person.aliases.join(' ')].join(' ').toLowerCase();
 ---
 
 <article
   class={`person-card${reveal ? ' reveal' : ''}`}
   data-era={person.eraId}
-  data-category={person.category}
-  data-tags={person.aestheticTags.join(',')}
   data-name={searchText}
-  data-peak-start={person.peakYears[0]}
-  data-peak-end={person.peakYears[1]}
-  data-featured={person.featured ? '1' : '0'}
   style={`--card-accent:${era.accent};--card-secondary:${era.secondary};`}
 >
   <a class="card-link" href={withBase(`/people/${person.slug}/`)}>

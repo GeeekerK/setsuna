@@ -78,7 +78,7 @@
     {
       "id": "ishihara-satomi-portrait-2016-premiere",
       "kind": "portrait",
-      "caption": "2016 年《新哥斯拉》全球首映礼红毯",
+      "caption": "2016 年《新哥斯拉》全球首映礼红毯（裁切、WebP 转换）",
       "year": 2016,
       "r2Key": "people/ishihara-satomi/portrait-2016-premiere-{w}.webp",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Godzilla_Resurgence_World_Premiere_Red_Carpet-_Ishihara_Satomi.jpg",
@@ -89,21 +89,8 @@
         "label": "CC BY 2.0",
         "url": "https://creativecommons.org/licenses/by/2.0/",
         "status": "cleared"
-      }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "2015–2018 年巅峰期肖像索引",
-      "year": 2018,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%8E%9F%E3%81%95%E3%81%A8%E3%81%BF",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E7%9F%B3%E5%8E%9F%E9%87%8C%E7%BE%8E%20%E3%82%A2%E3%83%B3%E3%83%8A%E3%83%81%E3%83%A5%E3%83%A9%E3%83%AB%202018%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
+      },
+      "localKey": "people/ishihara-satomi/commons-2016.webp"
     }
   ],
   "sources": [

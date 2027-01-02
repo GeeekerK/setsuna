@@ -10,7 +10,7 @@
   "eraId": "bubble-apex",
   "category": "idol",
   "countryLabel": "日本",
-  "born": "1970-04-07",
+  "born": "1970-04-14",
   "birthPlace": "东京都西多摩郡瑞穗町",
   "peakYears": [
     1987,
@@ -24,7 +24,7 @@
   "featured": false,
   "order": 15,
   "oneLine": "小恶魔般的俏皮眼神、天鹅颈与纤细手腕——猫系时尚偶像的巅峰范本。",
-  "summary": "工藤静香 1986 年通过偶像组合“小猫俱乐部”（おニャン子クラブ）出道并迅速人气登顶，1987 年独立发行的单曲《禁断のテレパシー》夺得公信榜冠军。她拥有极具辨识度的微沙漏嗓音（しゃがれ声）、精致小巧的五官与纤细修长的颈部线条，标志性的“もこもこヘア”与小恶魔系短裙穿搭成为泡沫末期少女争相模仿的风尚。",
+  "summary": "工藤静香 1986 年加入偶像组合“小猫俱乐部”（おニャン子クラブ）并迅速人气登顶，1987 年独立发行的单曲《禁断のテレパシー》夺得公信榜冠军。她拥有极具辨识度的微沙漏嗓音（しゃがれ声）、精致小巧的五官与纤细修长的颈部线条，标志性的“もこもこヘア”与小恶魔系短裙穿搭成为泡沫末期少女争相模仿的风尚。",
   "eraContext": "1980 年代末期日本少女文化高度成熟，偶像不再满足于“被长辈宠爱”的乖顺设定，而是像猫一样独立、俏皮、偶尔任性。工藤静香在时尚上的大胆（唇色、发饰、迷你裙与露肩装）精准契合泡沫期年轻女孩想要张扬个性的心理，连后来她本人的时尚选择都成为街头潮流的风向标。",
   "aestheticTags": [
     "modeng",
@@ -80,20 +80,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1990 年前后舞台造型索引",
-      "year": 1990,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E9%9D%99%E9%A6%99",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%B7%A5%E8%97%A4%E9%9D%99%E9%A6%99%20%E3%81%8F%E3%81%A1%E3%81%B3%E3%82%8B%E3%81%8B%E3%82%89%E5%AA%9A%E8%96%AC%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -101,6 +87,16 @@
       "title": "工藤静香（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E9%9D%99%E9%A6%99"
+    },
+    {
+      "title": "工藤静香官方履历",
+      "publisher": "本人官网",
+      "url": "https://sp.shizuka-kudo.com/artist_info/biography.php"
+    },
+    {
+      "title": "工藤静香演艺履历",
+      "publisher": "Pony Canyon",
+      "url": "https://news.ponycanyon.co.jp/2020/08/40383"
     }
   ],
   "verification": "curated-draft"

@@ -47,7 +47,7 @@
       "year": 1970,
       "title": "《家族》（山田洋次执导）",
       "type": "电影",
-      "note": "饰演为家庭操劳的母亲阿春，演技真挚动人。"
+      "note": "饰随一家人从长崎迁居北海道的母亲风见民子。"
     }
   ],
   "milestones": [
@@ -59,7 +59,8 @@
     {
       "year": 1970,
       "title": "主演电影《家族》",
-      "note": "与笠智众等老戏骨共演，展现朴素而厚重的家庭剧张力。"
+      "note": "与笠智众等老戏骨共演，展现朴素而厚重的家庭剧张力。",
+      "sourceUrl": "https://www.shochiku.co.jp/cinema/database/03877/"
     },
     {
       "year": 1973,
@@ -80,20 +81,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1970 年前后银幕肖像索引",
-      "year": 1970,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%80%8D%E8%B3%9E%E5%8D%83%E6%81%B5%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%80%8D%E8%B5%8F%E5%8D%83%E6%83%A0%E5%AD%90%20%E7%94%B7%E3%81%AF%E3%81%A4%E3%82%89%E3%81%84%E3%82%88%20%E3%81%95%E3%81%8F%E3%82%89%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -101,6 +88,11 @@
       "title": "倍賞千恵子（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E5%80%8D%E8%B3%9E%E5%8D%83%E6%81%B5%E5%AD%90"
+    },
+    {
+      "title": "《家族》作品资料",
+      "publisher": "松竹",
+      "url": "https://www.shochiku.co.jp/cinema/database/03877/"
     }
   ],
   "verification": "curated-draft"

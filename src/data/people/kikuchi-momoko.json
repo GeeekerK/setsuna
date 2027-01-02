@@ -10,8 +10,8 @@
   "eraId": "bubble-apex",
   "category": "idol",
   "countryLabel": "日本",
-  "born": "1969-05-04",
-  "birthPlace": "神奈川县茅崎市",
+  "born": "1968-05-04",
+  "birthPlace": "东京都",
   "peakYears": [
     1984,
     1987
@@ -24,7 +24,7 @@
   "featured": false,
   "order": 16,
   "oneLine": "盛夏海边冰汽水里的一颗青柠，酸酸甜甜的青春气泡感。",
-  "summary": "菊池桃子出身湘南海岸，1985 年以单曲《SUMMER EYES》《卒業 -グラジュエーション-》迅速跻身顶级偶像行列。她拥有极为匀称修长的四肢、干净清透的肤质与毫无阴霾的笑容，演唱风格清新明快，充满湘南夏日的海风气息。她那首《卒業 -グラジュエーション-》至今仍是日本毕业季不可替代的背景音乐。",
+  "summary": "菊池桃子1984 年以《青春のいじわる》出道，随后推出《SUMMER EYES》（1984）与《卒業 -グラジュエーション-》（1985），以清新风格受到关注。她拥有极为匀称修长的四肢、干净清透的肤质与毫无阴霾的笑容，演唱风格清新明快，充满湘南夏日的海风气息。她那首《卒業 -グラジュエーション-》至今仍是日本毕业季不可替代的背景音乐。",
   "eraContext": "1980 年代中期泡沫景气初启，日本青少年开始热衷湘南冲浪、海边音乐节与度假文化。菊池桃子的美是典型的“健康透明系”：晒不黑似的白皙通透肌肤、跳跃的海蓝色系服装与自然露齿笑，与浓艳的都市歌姬风形成清新对照，承包了泡沫前夜最明快的青春底色。",
   "aestheticTags": [
     "minglang",
@@ -38,10 +38,10 @@
   ],
   "works": [
     {
-      "year": 1985,
+      "year": 1984,
       "title": "《SUMMER EYES》",
       "type": "单曲唱片",
-      "note": "由松本隆作词、充满夏日海风气息的代表单曲。"
+      "note": "充满夏日海风气息的代表单曲。"
     },
     {
       "year": 1985,
@@ -53,13 +53,15 @@
   "milestones": [
     {
       "year": 1984,
-      "title": "艺能界崭露头角",
-      "note": "以清新健康的高挑身姿与透明感进入大众视野。"
+      "title": "出道并发行《SUMMER EYES》",
+      "note": "以清新明朗的偶像风格受到关注。",
+      "sourceUrl": "https://momoko-kikuchi.com/disco"
     },
     {
       "year": 1985,
-      "title": "两张代表单曲接连大热",
-      "note": "同时成为夏日海边与毕业季校园的文化符号。"
+      "title": "发行《卒業 -グラジュエーション-》",
+      "note": "以毕业季的青春情感留下经典作品。",
+      "sourceUrl": "https://momoko-kikuchi.com/disco"
     },
     {
       "year": 1987,
@@ -80,20 +82,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1985 年夏日单曲时期肖像索引",
-      "year": 1985,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%A1%83%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E8%8F%8A%E6%B1%A0%E6%A1%83%E5%AD%90%20SUMMER%20EYES%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -101,6 +89,16 @@
       "title": "菊池桃子（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E6%A1%83%E5%AD%90"
+    },
+    {
+      "title": "菊池桃子唱片目录",
+      "publisher": "本人官网",
+      "url": "https://momoko-kikuchi.com/disco"
+    },
+    {
+      "title": "菊池桃子人物介绍",
+      "publisher": "本人官网",
+      "url": "https://momoko-kikuchi.com/profile"
     }
   ],
   "verification": "curated-draft"

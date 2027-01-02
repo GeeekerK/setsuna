@@ -24,8 +24,8 @@
   "featured": false,
   "order": 3,
   "oneLine": "若狭的迷离、杨贵妃的华贵——东方式神秘美学的银幕化身。",
-  "summary": "京町子出身宝塚歌剧团（1939 年入学宝塚音乐学校歌剧学校，后成为宝塚歌剧团娘役明星），1949 年加入大映。她在黑泽明《罗生门》中塑造的“真砂”兼具脆弱、情欲与幽深不可测的内心；在沟口健二《雨月物语》中饰演幽灵贵妇若狭，将日本古典幽玄之美呈现得淋漓尽致。",
-  "eraContext": "战后日本电影急于向世界证明自己的艺术独立与东方身份，沟口健二的《雨月物语》（1953）与衣笠贞之助的彩色片正需要一位能承载古典“幽玄”气质的女优。京町子宝塚出身的舞台形体训练、细长的凤眼与纤细颈线，恰好成为沟口长卷轴镜头里最动人的一笔。",
+  "summary": "京町子出身大阪松竹歌剧团，1949 年加入大映。她在黑泽明《罗生门》中塑造的“真砂”兼具脆弱、情欲与幽深不可测的内心；在沟口健二《雨月物语》中饰演幽灵贵妇若狭，将日本古典幽玄之美呈现得淋漓尽致。",
+  "eraContext": "战后日本电影急于向世界证明自己的艺术独立与东方身份，沟口健二的《雨月物语》（1953）与衣笠贞之助的彩色片正需要一位能承载古典“幽玄”气质的女优。京町子大阪松竹歌剧团出身的舞台形体训练、细长的凤眼与纤细颈线，恰好成为沟口长卷轴镜头里最动人的一笔。",
   "aestheticTags": [
     "kongling",
     "aiyu",
@@ -41,7 +41,7 @@
       "year": 1950,
       "title": "《罗生门》（羅生門）",
       "type": "电影",
-      "note": "黑泽明执导，饰“真砂”，影片获威尼斯国际电影节金狮奖。"
+      "note": "黑泽明执导，饰真砂；影片于1951年获威尼斯国际电影节金狮奖。"
     },
     {
       "year": 1953,
@@ -60,7 +60,8 @@
     {
       "year": 1950,
       "title": "出演黑泽明《罗生门》",
-      "note": "影片于威尼斯影展获奖后，京町子成为最早被世界影坛认识的大映女星之一。"
+      "note": "影片于1951年在威尼斯影展获金狮奖后，她成为最早获世界影坛关注的大映女星之一。",
+      "sourceUrl": "https://www.labiennale.org/en/history-venice-film-festival"
     },
     {
       "year": 1953,
@@ -70,10 +71,26 @@
     {
       "year": 1955,
       "title": "大映古装巨片《杨贵妃》主演",
-      "note": "将宝塚训练出的身段与华服造型结合，尽显古典宫廷美。"
+      "note": "将戏剧舞台训练出的身段与华服造型结合，呈现古典宫廷美。"
     }
   ],
   "media": [
+    {
+      "caption": "京町子 · 1954 年《每日画报》肖像",
+      "year": 1954,
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Machiko_Kyo_01.jpg",
+      "photographer": "二村次郎；每日新闻社",
+      "holder": "二村次郎；每日新闻社",
+      "license": {
+        "status": "cleared",
+        "spdx": "LicenseRef-PublicDomain",
+        "label": "公有领域（PD-Japan-oldphoto / PD-1996）",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-Japan-oldphoto"
+      },
+      "id": "commons-1954",
+      "kind": "portrait",
+      "localKey": "people/kyo-machiko/commons-1954.webp"
+    },
     {
       "id": "peak-portrait",
       "kind": "portrait",
@@ -86,20 +103,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1953 年《雨月物语》时期肖像索引",
-      "year": 1953,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E3%83%9E%E3%83%81%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E4%BA%AC%E7%94%BA%E5%AD%90%20%E9%9B%A8%E6%9C%88%E7%89%A9%E8%AA%9E%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -107,6 +110,16 @@
       "title": "京マチ子（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E3%83%9E%E3%83%81%E5%AD%90"
+    },
+    {
+      "title": "京町子生平与作品",
+      "publisher": "日本国立电影档案馆",
+      "url": "https://www.nfaj.go.jp/film-program/yukeru202106/"
+    },
+    {
+      "title": "威尼斯电影节历史与获奖记录",
+      "publisher": "威尼斯双年展",
+      "url": "https://www.labiennale.org/en/history-venice-film-festival"
     }
   ],
   "verification": "curated-draft"

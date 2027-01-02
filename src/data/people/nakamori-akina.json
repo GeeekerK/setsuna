@@ -88,20 +88,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1987 年《CROSS MY PALM》时期造型索引",
-      "year": 1987,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%A3%AE%E6%98%8E%E8%8F%9C",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E4%B8%AD%E6%A3%AE%E6%98%8E%E8%8F%9C%20CROSS%20MY%20PALM%201987%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [

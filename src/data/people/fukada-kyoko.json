@@ -41,13 +41,13 @@
       "year": 1998,
       "title": "《神啊！请多给我一点时间》（神様、もう少しだけ）",
       "type": "电视剧",
-      "note": "与金城武共演富士台月九档纯爱名剧，人气急升。"
+      "note": "富士台火曜21时纯爱剧，与金城武共演。"
     },
     {
-      "year": 2001,
-      "title": "《水男孩》（ウォーターボーイズ）",
+      "year": 2004,
+      "title": "《下妻物语》（下妻物語）",
       "type": "电影",
-      "note": "矢口史靖执导，在充满少年活力的青春电影里展现明朗风采。"
+      "note": "中岛哲也执导，饰热爱洛丽塔时装的少女龙崎桃子。"
     },
     {
       "year": 2005,
@@ -63,9 +63,10 @@
       "note": "纯爱剧大热让她一跃成为一线青春女演员。"
     },
     {
-      "year": 2001,
-      "title": "出演矢口史靖《水男孩》",
-      "note": "明朗清爽的形象成为平成青春片经典记忆。"
+      "year": 2004,
+      "title": "主演《下妻物语》",
+      "note": "以龙崎桃子一角展现鲜明的个人风格。",
+      "sourceUrl": "https://jfdb.jp/title/202"
     },
     {
       "year": 2005,
@@ -86,20 +87,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1998–2005 年巅峰肖像索引",
-      "year": 1998,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%94%B0%E6%81%AD%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E6%B7%B1%E7%94%B0%E6%81%AD%E5%AD%90%20%E7%A5%9E%E6%A7%98%20%E3%82%82%E3%81%86%E5%B0%91%E3%81%97%E3%81%A0%E3%81%91%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -107,6 +94,16 @@
       "title": "深田恭子（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%94%B0%E6%81%AD%E5%AD%90"
+    },
+    {
+      "title": "《下妻物语》作品资料",
+      "publisher": "JFDB",
+      "url": "https://jfdb.jp/title/202"
+    },
+    {
+      "title": "深田恭子演艺履历",
+      "publisher": "Horipro",
+      "url": "https://www.horipro.co.jp/fukadakyoko/?MD=2"
     }
   ],
   "verification": "curated-draft"

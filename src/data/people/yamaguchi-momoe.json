@@ -86,20 +86,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1977 年前后歌谣活动肖像索引",
-      "year": 1977,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E7%99%BE%E6%81%B5",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%B1%B1%E5%8F%A3%E7%99%BE%E6%83%A0%20%E7%A7%8B%E6%A1%9C%201977%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [

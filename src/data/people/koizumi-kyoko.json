@@ -64,7 +64,7 @@
     {
       "year": 1991,
       "title": "完成向都会轻熟风格的蜕变",
-      "note": "为即将开启的平成时代奠定“独立都会女性”审美基调。"
+      "note": "在平成初期展现独立都会女性形象。"
     }
   ],
   "media": [
@@ -79,20 +79,6 @@
         "spdx": "LicenseRef-Copyright-Original",
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
-      }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1986 年前后唱片视觉肖像索引",
-      "year": 1986,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B3%89%E4%BB%8A%E6%97%A5%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E5%B0%8F%E6%B3%89%E4%BB%8A%E6%97%A5%E5%AD%90%20%E6%9C%A8%E6%9E%AF%E3%82%89%E3%81%97%E3%81%AB%E6%8A%B1%E3%81%8B%E3%82%8C%E3%81%A6%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
       }
     }
   ],

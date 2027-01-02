@@ -16,6 +16,7 @@
      制片厂、唱片公司、经纪事务所或其他合法权利人所有。
    - 第三方影像不适用本仓库的 MIT 或 CC BY 4.0 许可。每张展示的图片必须附带
      独立的授权/开放许可标注（`license.spdx`、`license.label`、`holder`）。
+   - 随站点发布的开放许可影像位于 public/media/，独立署名与许可清单见 docs/LOCAL-MEDIA.md。
    - 仅记录出处（`reference-only`）或待确认（`pending`）的影像绝不上传至
      Cloudflare R2，也不在页面上热链展示。
 
@@ -24,4 +25,4 @@
      请通过 GitHub Issues 提交「版权 / 肖像下架申请」（Takedown）：
      https://github.com/GeeekerK/setsuna/issues/new/choose
    - 维护者承诺在收到完整通知后 24–48 小时内移除对应页面图片、R2 存储对象
-     及相关引用链接。
+     、本地发布文件及相关引用链接。

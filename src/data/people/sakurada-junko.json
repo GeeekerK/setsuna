@@ -11,7 +11,7 @@
   "category": "idol",
   "countryLabel": "日本",
   "born": "1958-04-14",
-  "birthPlace": "秋田县大馆市",
+  "birthPlace": "秋田县秋田市",
   "peakYears": [
     1973,
     1977
@@ -24,7 +24,7 @@
   "featured": false,
   "order": 9,
   "oneLine": "水手服领口系着蝴蝶结的明快节奏，像春日午后穿过教室窗的风。",
-  "summary": "樱田淳子 1973 年通过选秀节目《スター誕生!》以高分夺冠出道，与山口百惠、森昌子并称“花之三人组”（花の三人組）。她的声线清亮高亢，舞台动作元气饱满，代表作《私の青い鳥》以少女对未来的憧憬为主题，唱出了昭和偶像最纯粹明朗的一面。",
+  "summary": "樱田淳子 1972 年通过选秀节目《スター誕生!》崭露头角，1973 年正式出道，与山口百惠、森昌子并称“花之三人组”（花の三人組）。她的声线清亮高亢，舞台动作元气饱满，代表作《わたしの青い鳥》以少女对未来的憧憬为主题，唱出了昭和偶像最纯粹明朗的一面。",
   "eraContext": "1973 年是昭和偶像工业批量生产的元年，少女们第一次通过电视选秀看见“普通人也能成为明星”的通道。樱田淳子圆亮的大眼睛、饱满的苹果肌与富有弹性的舞台步伐，完美契合当时日本家庭对“健康活泼好女儿”的理想投射。",
   "aestheticTags": [
     "minglang",
@@ -39,27 +39,29 @@
   "works": [
     {
       "year": 1973,
-      "title": "《天使の初体験》",
+      "title": "《天使も夢みる》",
       "type": "单曲唱片",
-      "note": "出道代表作之一，助力获得当年唱片大赏新人奖肯定。"
+      "note": "1973 年正式出道单曲。"
     },
     {
-      "year": 1974,
-      "title": "《私の青い鳥》",
+      "year": 1973,
+      "title": "《わたしの青い鳥》",
       "type": "单曲唱片",
-      "note": "轻快上口的少女励志名曲，成为其标志性作品。"
+      "note": "获第15回日本唱片大赏最优秀新人奖。"
     }
   ],
   "milestones": [
     {
       "year": 1973,
-      "title": "选秀节目夺冠并正式出道",
-      "note": "凭清亮歌声与舞台表现力获年度唱片新人奖。"
+      "title": "发行出道单曲《天使も夢みる》",
+      "note": "正式开始唱片歌手生涯。",
+      "sourceUrl": "https://www.jvcmusic.co.jp/-/Profile/A000348.html"
     },
     {
-      "year": 1974,
-      "title": "《私の青い鳥》发行热销",
-      "note": "奠定清纯明朗的偶像路线。"
+      "year": 1973,
+      "title": "《わたしの青い鳥》获奖",
+      "note": "获第15回日本唱片大赏最优秀新人奖。",
+      "sourceUrl": "https://www.jvcmusic.co.jp/-/Profile/A000348.html"
     },
     {
       "year": 1977,
@@ -81,20 +83,6 @@
         "label": "版权归属原权利人（档案引用）",
         "status": "archival"
       }
-    },
-    {
-      "id": "ref-portrait-1",
-      "kind": "portrait",
-      "caption": "1974 年前后舞台肖像索引",
-      "year": 1974,
-      "sourcePage": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E7%94%B0%E6%B7%B3%E5%AD%90",
-      "referenceUrl": "https://www.google.com/search?tbm=isch&q=%E6%A8%B1%E7%94%B0%E6%B7%B3%E5%AD%90%20%E7%A7%81%E3%81%AE%E9%9D%92%E3%81%84%E9%B3%A5%20%E5%86%99%E7%9C%9F%20%E5%87%BA%E5%85%B8",
-      "holder": "原摄影师 / 所属事务所 / 片厂（版权归属以来源页为准）",
-      "license": {
-        "spdx": "LicenseRef-Proprietary",
-        "label": "版权归原权利人所有（仅记录出处，不上传转载）",
-        "status": "reference-only"
-      }
     }
   ],
   "sources": [
@@ -102,6 +90,16 @@
       "title": "桜田淳子（日文维基百科）",
       "publisher": "Wikipedia",
       "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E7%94%B0%E6%B7%B3%E5%AD%90"
+    },
+    {
+      "title": "樱田淳子官方介绍",
+      "publisher": "Victor Entertainment",
+      "url": "https://www.jvcmusic.co.jp/-/Profile/A000348.html"
+    },
+    {
+      "title": "樱田淳子人物资料",
+      "publisher": "KINENOTE",
+      "url": "https://www.kinenote.com/main/public/cinema/person.aspx?person_id=94937"
     }
   ],
   "verification": "curated-draft"
