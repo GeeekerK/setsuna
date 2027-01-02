@@ -62,7 +62,7 @@ const flowerLabel = flowerLabelMap[person.flower] || era.flowerLabel;
             </p>
             <p style="margin-top:8px;" class="small">
               {cover.license.status === 'archival'
-                ? '本图采集自公开网络渠道并托管于 Cloudflare R2，仅作时代文化档案记录与美学评论之用，版权归原作者或机构所有（非开放许可）；如需补充署名或申请撤下，欢迎提交 Issue。'
+                ? '本图为既有档案影像，源文件托管于 Cloudflare R2，站点构建时可提供同源副本，仅作时代文化档案记录与美学评论之用，版权归原作者或机构所有（非开放许可）；如需补充署名或申请撤下，欢迎提交 Issue。'
                 : isHostable(cover)
                   ? '响应式 WebP 影像，按来源标注摄影师、权利归属与许可协议。'
                   : '未获开放许可或授权的原片一律不上传 R2、不热链展示；当前用原创花谱版画作为象征卡片。'}

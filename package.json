@@ -16,7 +16,8 @@
     "validate": "node scripts/validate-data.mjs",
     "ingest:media": "node scripts/ingest-media.mjs",
     "smoke": "node scripts/smoke-test.mjs",
-    "check:all": "pnpm validate && astro check && astro build"
+    "check:all": "pnpm validate && pnpm test:media && astro check && astro build",
+    "test:media": "node --test scripts/prepare-media-cache.test.mjs"
   },
   "dependencies": {
     "astro": "7.5.3",

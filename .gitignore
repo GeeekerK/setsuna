@@ -16,3 +16,7 @@ media-inbox/*
 
 # 未配置 R2 时的本地预览图（也不入仓库）
 public/media-preview/
+
+# 构建期间同步的既有 R2 影像，不写入 Git（包括非开放许可素材）
+public/media-cache/
+.media-cache-tmp-*/

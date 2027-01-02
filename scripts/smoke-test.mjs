@@ -68,6 +68,9 @@ async function connect(url) {
       pending.delete(msg.id);
       if (msg.error) reject(new Error(JSON.stringify(msg.error)));
       else resolve(msg.result);
+    } else if (msg.method === 'Fetch.requestPaused') {
+      // Patterns are installed only for the failure-injection checks below.
+      send('Fetch.failRequest', { requestId: msg.params.requestId, errorReason: 'BlockedByClient' }).catch(() => {});
     } else if (msg.method === 'Page.loadEventFired') {
       while (loadedWaiters.length) loadedWaiters.shift()();
     }
@@ -192,17 +195,48 @@ try {
   })`);
   record('人物页正常渲染且无“晚年”内容', personCheck.title === '中森明菜' && !personCheck.hasLateWord, personCheck);
 
-  // 7. R2 访问失败时保留可读的花谱；本地开放照片无需 R2
+  // 7. 构建同源图片时，阻断 R2 不能影响正常封面加载。
   await send('Network.enable');
-  await send('Network.setBlockedURLs', { urls: ['*r2.dev/*'] });
-  await navigate(BASE + '/people/nakamori-akina/');
-  await sleep(800);
-  const inaccessible = await evaluate(`({
-    fallback: !document.querySelector('[data-portrait-fallback]').hidden,
-    photoHidden: document.querySelector('[data-portrait-photo]').hidden
-  })`);
-  record('R2 不可达时封面降级，不出现破图', inaccessible.fallback && inaccessible.photoHidden, inaccessible);
+  await send('Network.setCacheDisabled', { cacheDisabled: true });
+  await send('Fetch.enable', { patterns: [{ urlPattern: '*r2.dev/*', resourceType: 'Image' }] });
+  await navigate(BASE + '/archive/');
+  const archivePhotos = await evaluate(`(async () => {
+    const imgs = [...document.querySelectorAll('[data-portrait-image]')];
+    imgs.forEach(i => i.loading = 'eager');
+    await Promise.all(imgs.map(i => i.decode().catch(() => {})));
+    return {
+      all: imgs.length,
+      loaded: imgs.filter(i => i.naturalWidth > 0).length,
+      sameOrigin: imgs.filter(i => i.naturalWidth > 0 && new URL(i.currentSrc).origin === location.origin).length
+    };
+  })()`);
+  if (process.env.EXPECT_SAME_ORIGIN === '1') {
+    record('R2 不可达时全部26位封面仍从本站解码', archivePhotos.all === 26 && archivePhotos.loaded === 26 && archivePhotos.sameOrigin === 26, archivePhotos);
+  } else {
+    record('R2 不可达时六张内置开放肖像仍可解码', archivePhotos.all === 26 && archivePhotos.sameOrigin >= 6, archivePhotos);
+  }
 
+  // 8. 同站缓存和 R2 同时失败时仍可安全降级。
+  await send('Fetch.disable');
+  await send('Network.clearBrowserCache');
+  await send('Fetch.enable', { patterns: [
+    { urlPattern: '*r2.dev/*', resourceType: 'Image' },
+    { urlPattern: '*media-cache/people/nakamori-akina/*', resourceType: 'Image' }
+  ] });
+  await navigate(BASE + '/people/nakamori-akina/');
+  let inaccessible;
+  for (let i = 0; i < 32; i++) {
+    inaccessible = await evaluate(`({
+      fallback: !document.querySelector('[data-portrait-fallback]').hidden,
+      photoHidden: document.querySelector('[data-portrait-photo]').hidden
+    })`);
+    if (inaccessible.fallback && inaccessible.photoHidden) break;
+    await sleep(250);
+  }
+  record('本站缓存与 R2 均失败时仍然降级', inaccessible.fallback && inaccessible.photoHidden, inaccessible);
+
+  await send('Fetch.disable');
+  await send('Fetch.enable', { patterns: [{ urlPattern: '*r2.dev/*', resourceType: 'Image' }] });
   await navigate(BASE + '/people/hara-setsuko/');
   const local = await evaluate(`({
     loaded: document.querySelector('[data-portrait-image]').naturalWidth > 0,
@@ -212,9 +246,9 @@ try {
     noGenericSearch: !document.querySelector('a[href*="google.com/search"]')
   })`);
   record('原节子本地肖像、影像拾遗及已更正角色', local.loaded && local.local && local.gallery && local.corrected && local.noGenericSearch, local);
-  await send('Network.setBlockedURLs', { urls: [] });
+  await send('Fetch.disable');
 
-  // 7. 保存最终移动截图
+  // 9. 保存最终移动截图
   await setViewport(390, 2200);
   await navigate(BASE + '/');
   const shotMobile = await send('Page.captureScreenshot', { format: 'png' });
@@ -223,8 +257,8 @@ try {
   fs.writeFileSync(path.join(shotDir, 'mobile-fixed.png'), Buffer.from(shotMobile.data, 'base64'));
   console.log('Mobile screenshot saved to', path.join(shotDir, 'mobile-fixed.png'));
 
-  await send('Browser.close');
-  await sleep(1000);
+  await Promise.race([send('Browser.close'), sleep(400)]);
+  await sleep(400);
 } catch (err) {
   console.error('冒烟测试执行异常:', err);
   try { proc.kill(); } catch {}

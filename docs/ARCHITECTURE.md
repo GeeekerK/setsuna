@@ -8,7 +8,7 @@
     ▼
 GitHub Pages (静态站点，https://geeekerk.github.io/setsuna/)
     ├── 页面 HTML / CSS / 少量原生 JS / SVG 花谱   ← Git 仓库构建产物（Actions 部署）
-    └── 人物照片 <img src="https://<R2域名>/people/...">
+    └── 人物照片 <img src="/setsuna/media-cache/people/...">（构建时同步）
             │
             ▼
     Cloudflare R2 (setsuna-media 桶 + 自定义域名 CDN 缓存)
@@ -18,9 +18,11 @@ GitHub Pages (静态站点，https://geeekerk.github.io/setsuna/)
 
 **为什么这样拆？**
 
-1. Git 仓库只存纯文本与矢量代码，体积极小（< 1 MB），clone、fork、PR diff 都非常清爽；
+1. Git 仓库保存代码、结构化数据和少量已核验开放许可影像，构建镜像目录被忽略；
 2. 高分辨率原图体积大，放在 Git 里会让仓库迅速膨胀；放到 Cloudflare R2 有全球边缘缓存，且流量成本低、无 GitHub LFS 带宽配额烦恼；
-3. **版权隔离**：文本可以随时开源（MIT / CC BY 4.0），图片版权各不相同、需要单独下架清理——把图片隔离在 R2 桶里，下架只需删一个对象前缀，不必重写 Git 历史。
+3. **版权隔离**：文本可以随时开源（MIT / CC BY 4.0），图片版权各不相同、需要单独下架清理——既有非开放档案影像仍以 R2 为源；构建时的同源副本不进入 Git 历史。下架需删除 R2 对象、移除媒体记录并重新发布。
+
+生产构建时，Astro 的 `astro:build:start` 钩子将既有 R2 展示图片同步到 `public/media-cache/`，浏览器优先读取本站同源地址；缺失时尝试 R2 原地址，最终显示花谱。无需额外的前端服务或第三方图片代理。
 
 ## 2. 渲染与数据流
 
@@ -32,11 +34,11 @@ GitHub Pages (静态站点，https://geeekerk.github.io/setsuna/)
 
 ## 3. 媒体三级状态机
 
-`src/lib/media.ts` 的 `isHostable(media)` 只在 `license.status` 属于 `HOSTABLE_STATUSES`（`cleared` / `permission`）时返回 `true`。
+`src/lib/media.ts` 的 `isHostable(media)` 仅当许可状态属于 `HOSTABLE_STATUSES`（`cleared` / `permission` / 既有 `archival`）且拥有本地或 R2 key 时返回 `true`。
 
 | 状态 | `r2Key` | 前端行为 |
 | --- | --- | --- |
-| `cleared` / `permission` | 必填（Schema `superRefine` 强制） | 输出 `<img>`，`src` 指向 `PUBLIC_MEDIA_BASE_URL`（未配置时回退 `public/media-preview/` 本地预览路径），`srcset` 自动附带 480/960/1440 三档 WebP |
+| `cleared` / `permission` / 既有 `archival` | 需有 `r2Key` 或适用许可的 `localKey` | 优先本地开放影像，其次构建期 R2 同源副本，最后才是 R2 地址；三档 WebP 自适应加载。 |
 | `reference-only` / `pending` | 禁止出现 | 不输出任何 `<img>`，渲染原创内联 SVG 花谱卡（`BotanicalPortrait.astro`）与来源页外链 |
 
 URL 模板中 `{w}` 占位符由 `resolveMediaSrc(media, width)` 替换为 `480` / `960` / `1440`。
